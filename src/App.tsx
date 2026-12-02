@@ -1,54 +1,95 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import {
+  Activity,
+  AlertCircle,
   Briefcase,
+  CalendarClock,
+  Check,
   CheckCircle2,
-  Clock,
   ExternalLink,
   FileText,
+  GripVertical,
+  LayoutGrid,
   Linkedin,
   Mail,
   Plus,
   RefreshCw,
+  Search,
   Send,
   Sparkles,
   Trash2,
   Upload,
-  AlertCircle,
-  CalendarClock,
-  Check,
   X,
 } from 'lucide-react';
 import type { JobStatus, TrackedJob, TrackerState } from './types/tracker';
 
-type TabId = 'queue' | 'pipeline' | 'resume' | 'automation';
+type NavId = 'kanban' | 'queue' | 'resume' | 'automation';
+
+const KANBAN_COLUMNS: {
+  id: JobStatus;
+  title: string;
+  accent: string;
+  badge: string;
+}[] = [
+  {
+    id: 'pending_approval',
+    title: 'Pending 9AM',
+    accent: 'border-t-amber-400',
+    badge: 'bg-amber-500/15 text-amber-300',
+  },
+  {
+    id: 'applied',
+    title: 'Applied',
+    accent: 'border-t-emerald-400',
+    badge: 'bg-emerald-500/15 text-emerald-300',
+  },
+  {
+    id: 'hr_action',
+    title: 'HR Took Action',
+    accent: 'border-t-cyan-400',
+    badge: 'bg-cyan-500/15 text-cyan-300',
+  },
+  {
+    id: 'interviewing',
+    title: 'Interview',
+    accent: 'border-t-violet-400',
+    badge: 'bg-violet-500/15 text-violet-300',
+  },
+  {
+    id: 'offer',
+    title: 'Offer',
+    accent: 'border-t-gold',
+    badge: 'bg-gold/20 text-gold',
+  },
+  {
+    id: 'rejected',
+    title: 'Rejected',
+    accent: 'border-t-rose-400',
+    badge: 'bg-rose-500/15 text-rose-300',
+  },
+];
 
 const STATUS_LABELS: Record<JobStatus, string> = {
   discovered: 'Discovered (<24h)',
-  pending_approval: 'Pending Approval',
+  pending_approval: 'Pending 9AM',
   approved: 'Approved',
   applied: 'Applied',
   hr_action: 'HR Took Action',
-  interviewing: 'Converted to Interview',
+  interviewing: 'Interview',
   offer: 'Offer',
   rejected: 'Rejected',
-};
-
-const STATUS_STYLES: Record<JobStatus, string> = {
-  discovered: 'bg-zinc-800 text-zinc-300 border-zinc-700',
-  pending_approval: 'bg-amber-500/15 text-amber-300 border-amber-500/30',
-  approved: 'bg-sky-500/15 text-sky-300 border-sky-500/30',
-  applied: 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30',
-  hr_action: 'bg-cyan-500/15 text-cyan-300 border-cyan-500/30',
-  interviewing: 'bg-violet-500/15 text-violet-300 border-violet-500/30',
-  offer: 'bg-gold/20 text-gold border-gold/40',
-  rejected: 'bg-rose-500/15 text-rose-300 border-rose-500/30',
 };
 
 export default function App() {
   const [state, setState] = useState<TrackerState | null>(null);
   const [loading, setLoading] = useState(true);
-  const [activeTab, setActiveTab] = useState<TabId>('queue');
+  const [activeNav, setActiveNav] = useState<NavId>('kanban');
+  const [searchQuery, setSearchQuery] = useState('');
+  const [selectedJobId, setSelectedJobId] = useState<string | null>(null);
+  const [draggedJobId, setDraggedJobId] = useState<string | null>(null);
+  const [dragOverCol, setDragOverCol] = useState<JobStatus | null>(null);
   const [toast, setToast] = useState<string | null>(null);
+  const [showLogs, setShowLogs] = useState(false);
 
   // Resume form
   const [resumeName, setResumeName] = useState('');
@@ -57,9 +98,7 @@ export default function App() {
   const [resumeText, setResumeText] = useState('');
   const [savingResume, setSavingResume] = useState(false);
 
-  // Pipeline filter & add modal
-  const [statusFilter, setStatusFilter] = useState<JobStatus | 'all'>('all');
-  const [searchQuery, setSearchQuery] = useState('');
+  // Add job modal
   const [showAddJob, setShowAddJob] = useState(false);
   const [newJob, setNewJob] = useState({
     title: '',
@@ -67,15 +106,13 @@ export default function App() {
     location: '',
     linkedinUrl: '',
     hiringManagerName: '',
-    hiringManagerTitle: 'Hiring Manager',
     hiringManagerEmail: '',
     description: '',
-    easyApply: true,
   });
 
   const notify = useCallback((msg: string) => {
     setToast(msg);
-    setTimeout(() => setToast(null), 4000);
+    setTimeout(() => setToast(null), 3500);
   }, []);
 
   const fetchState = useCallback(async () => {
@@ -103,25 +140,94 @@ export default function App() {
       } catch {
         // ignore
       }
-      notify('Could not reach Tracker API on port 3001.');
     } finally {
       setLoading(false);
     }
-  }, [notify]);
+  }, []);
 
   useEffect(() => {
     fetchState();
-    const timer = setInterval(fetchState, 3000);
+    const timer = setInterval(fetchState, 5000);
     return () => clearInterval(timer);
   }, [fetchState]);
+
+  const handlePatchJob = async (
+    id: string,
+    patch: Record<string, unknown>,
+    message?: string
+  ) => {
+    // Optimistic local update (also works seamlessly on static GitHub Pages)
+    setState((prev) => {
+      if (!prev) return prev;
+      return {
+        ...prev,
+        jobs: prev.jobs.map((j) =>
+          j.id === id
+            ? {
+                ...j,
+                ...patch,
+                alignment: patch.alignment
+                  ? { ...j.alignment, ...(patch.alignment as object) }
+                  : j.alignment,
+                coldEmail: patch.coldEmail
+                  ? { ...j.coldEmail, ...(patch.coldEmail as object) }
+                  : j.coldEmail,
+              }
+            : j
+        ),
+      };
+    });
+    if (message) notify(message);
+
+    try {
+      const res = await fetch(`/api/jobs/${id}`, {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(patch),
+      });
+      if (res.ok) {
+        const data = await res.json();
+        setState(data.state);
+      }
+    } catch {
+      // Static hosting mode: keep optimistic update
+    }
+  };
+
+  const handleDeleteJob = async (id: string) => {
+    setState((prev) =>
+      prev ? { ...prev, jobs: prev.jobs.filter((j) => j.id !== id) } : prev
+    );
+    if (selectedJobId === id) setSelectedJobId(null);
+    notify('Job removed.');
+    try {
+      await fetch(`/api/jobs/${id}`, { method: 'DELETE' });
+    } catch {
+      // ignore in static mode
+    }
+  };
+
+  const handleSaveGmailDraft = async (id: string) => {
+    try {
+      const res = await fetch(`/api/jobs/${id}/gmail-draft`, { method: 'POST' });
+      const data = await res.json();
+      if (res.ok) {
+        setState(data.state);
+        notify('Cold email saved to Gmail Drafts!');
+      } else {
+        notify(data.error || 'Run local API server to push Gmail drafts.');
+      }
+    } catch {
+      notify('Gmail draft sync requires the local API server (`npm run dev:api`).');
+    }
+  };
 
   const handleResumeFile = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (!file) return;
     setResumeName(file.name);
-    const text = await file.text();
-    setResumeText(text);
-    notify(`Loaded ${file.name}. Click "Save Resume Profile" to extract skills.`);
+    setResumeText(await file.text());
+    notify(`Loaded ${file.name}.`);
   };
 
   const handleSaveResume = async (e: React.FormEvent) => {
@@ -139,9 +245,14 @@ export default function App() {
           rawText: resumeText,
         }),
       });
-      const data = (await res.json()) as TrackerState;
-      setState(data);
-      notify('Resume saved and skills extracted.');
+      if (res.ok) {
+        setState(await res.json());
+        notify('Resume profile saved.');
+      } else {
+        notify('Could not reach local API server.');
+      }
+    } catch {
+      notify('Resume editing requires the local API server (`npm run dev:api`).');
     } finally {
       setSavingResume(false);
     }
@@ -149,13 +260,56 @@ export default function App() {
 
   const handleAddJob = async (e: React.FormEvent) => {
     e.preventDefault();
-    const res = await fetch('/api/jobs', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(newJob),
-    });
-    const data = await res.json();
-    setState(data.state);
+    try {
+      const res = await fetch('/api/jobs', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(newJob),
+      });
+      if (res.ok) {
+        const data = await res.json();
+        setState(data.state);
+        notify('Job added & tailored.');
+      }
+    } catch {
+      const now = new Date().toISOString();
+      const localJob: TrackedJob = {
+        id: `job_${Date.now()}`,
+        title: newJob.title,
+        company: newJob.company,
+        location: newJob.location || 'Remote',
+        postedAgo: 'Just now',
+        postedAt: now,
+        linkedinUrl: newJob.linkedinUrl || 'https://www.linkedin.com/jobs/',
+        easyApply: false,
+        description: newJob.description,
+        status: 'pending_approval',
+        alignment: {
+          matchScore: 78,
+          alignedSkills: state?.resume?.skills.slice(0, 4) ?? [],
+          missingKeywords: [],
+          tailoredSummary: `Tailored for ${newJob.title} at ${newJob.company}.`,
+          tailoredBullets: [],
+          approvalStatus: 'pending',
+        },
+        coldEmail: {
+          to: newJob.hiringManagerEmail,
+          hiringManagerName: newJob.hiringManagerName || 'Hiring Team',
+          hiringManagerTitle: 'Hiring Manager',
+          emailSource: 'Manual entry',
+          subject: `${newJob.title} at ${newJob.company}`,
+          body: `Hi ${newJob.hiringManagerName || 'Team'},\n\nI'm reaching out regarding the ${newJob.title} role at ${newJob.company}.`,
+          approvalStatus: 'pending',
+        },
+        notes: '',
+        createdAt: now,
+        updatedAt: now,
+      };
+      setState((prev) =>
+        prev ? { ...prev, jobs: [localJob, ...prev.jobs] } : prev
+      );
+      notify('Job added to board.');
+    }
     setShowAddJob(false);
     setNewJob({
       title: '',
@@ -163,70 +317,35 @@ export default function App() {
       location: '',
       linkedinUrl: '',
       hiringManagerName: '',
-      hiringManagerTitle: 'Hiring Manager',
       hiringManagerEmail: '',
       description: '',
-      easyApply: true,
     });
-    notify('Job added & tailored for 9:00 AM approval.');
-  };
-
-  const handlePatchJob = async (id: string, patch: Record<string, unknown>, message?: string) => {
-    const res = await fetch(`/api/jobs/${id}`, {
-      method: 'PATCH',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(patch),
-    });
-    const data = await res.json();
-    setState(data.state);
-    if (message) notify(message);
-  };
-
-  const handleTailorJob = async (id: string) => {
-    const res = await fetch(`/api/jobs/${id}/tailor`, { method: 'POST' });
-    const data = await res.json();
-    if (res.ok) {
-      setState(data.state);
-      notify('Resume alignment & cold email refreshed.');
-    } else {
-      notify(data.error || 'Upload a resume first.');
-    }
-  };
-
-  const handleSaveGmailDraft = async (id: string) => {
-    const res = await fetch(`/api/jobs/${id}/gmail-draft`, { method: 'POST' });
-    const data = await res.json();
-    if (res.ok) {
-      setState(data.state);
-      notify('Cold email saved to Gmail Drafts!');
-    } else {
-      notify(data.error || 'Could not create Gmail draft.');
-    }
-  };
-
-  const handleDeleteJob = async (id: string) => {
-    const res = await fetch(`/api/jobs/${id}`, { method: 'DELETE' });
-    const data = await res.json();
-    setState(data);
-    notify('Job removed.');
   };
 
   const handleToggleAutomation = async () => {
     if (!state) return;
-    const res = await fetch('/api/integrations', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        automation: { enabled: !state.integrations.automation.enabled },
-      }),
-    });
-    const data = await res.json();
-    setState(data);
-    notify(
-      data.integrations.automation.enabled
-        ? 'Daily 9:00 AM automation enabled.'
-        : 'Daily automation paused.'
+    const nextEnabled = !state.integrations.automation.enabled;
+    setState((prev) =>
+      prev
+        ? {
+            ...prev,
+            integrations: {
+              ...prev.integrations,
+              automation: { ...prev.integrations.automation, enabled: nextEnabled },
+            },
+          }
+        : prev
     );
+    notify(nextEnabled ? 'Daily 9:00 AM automation active.' : 'Automation paused.');
+    try {
+      await fetch('/api/integrations', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ automation: { enabled: nextEnabled } }),
+      });
+    } catch {
+      // ignore in static mode
+    }
   };
 
   const stats = useMemo(() => {
@@ -239,715 +358,560 @@ export default function App() {
       ['interviewing', 'offer'].includes(j.status)
     ).length;
     const rejected = jobs.filter((j) => j.status === 'rejected').length;
+    const pending = jobs.filter((j) =>
+      ['discovered', 'pending_approval', 'approved'].includes(j.status)
+    ).length;
     return {
       total: jobs.length,
-      pending: jobs.filter(
-        (j) =>
-          j.status === 'pending_approval' ||
-          j.alignment.approvalStatus === 'pending' ||
-          j.coldEmail.approvalStatus === 'pending'
-      ).length,
-      drafts: jobs.filter((j) => Boolean(j.coldEmail.gmailDraftId)).length,
       applied,
       hrAction,
       interviewing,
       rejected,
-      interviewRate: applied > 0 ? Math.round((interviewing / applied) * 100) : 0,
+      pending,
+      drafts: jobs.filter((j) => Boolean(j.coldEmail.gmailDraftId)).length,
+      rate: applied > 0 ? Math.round((interviewing / applied) * 100) : 0,
     };
   }, [state]);
 
-  const pendingJobs = useMemo(
-    () =>
-      (state?.jobs ?? []).filter(
-        (j) =>
-          j.status === 'pending_approval' ||
-          j.alignment.approvalStatus === 'pending' ||
-          j.coldEmail.approvalStatus === 'pending'
-      ),
-    [state]
-  );
-
   const filteredJobs = useMemo(() => {
-    return (state?.jobs ?? []).filter((j) => {
-      const matchesStatus = statusFilter === 'all' || j.status === statusFilter;
-      const q = searchQuery.toLowerCase();
-      const matchesQuery =
+    const q = searchQuery.trim().toLowerCase();
+    return (state?.jobs ?? []).filter(
+      (j) =>
         !q ||
         j.title.toLowerCase().includes(q) ||
         j.company.toLowerCase().includes(q) ||
-        j.location.toLowerCase().includes(q);
-      return matchesStatus && matchesQuery;
-    });
-  }, [state, statusFilter, searchQuery]);
+        j.location.toLowerCase().includes(q)
+    );
+  }, [state, searchQuery]);
+
+  const selectedJob = useMemo(
+    () => (state?.jobs ?? []).find((j) => j.id === selectedJobId) ?? null,
+    [state, selectedJobId]
+  );
+
+  const normalizeColumnStatus = (s: JobStatus): JobStatus => {
+    if (s === 'discovered' || s === 'approved') return 'pending_approval';
+    return s;
+  };
 
   if (loading) {
     return (
       <div className="min-h-screen bg-obsidian text-ivory flex items-center justify-center">
-        <div className="flex items-center gap-3 text-sand">
-          <RefreshCw className="w-5 h-5 animate-spin text-gold" />
-          <span>Loading CareerPilot Tracker...</span>
-        </div>
+        <RefreshCw className="w-5 h-5 animate-spin text-gold mr-2" />
+        <span className="text-sm text-sand">Loading CareerPilot Kanban...</span>
       </div>
     );
   }
 
   return (
-    <div className="min-h-screen bg-obsidian text-ivory">
+    <div className="min-h-screen bg-obsidian text-ivory flex flex-col md:flex-row">
       {toast && (
-        <div className="fixed bottom-5 right-5 z-50 bg-surface2 border border-gold/40 text-ivory px-4 py-3 rounded-xl shadow-2xl text-sm flex items-center gap-2">
+        <div className="fixed bottom-5 right-5 z-50 bg-surface2 border border-gold/40 text-ivory px-4 py-2.5 rounded-xl shadow-2xl text-xs flex items-center gap-2">
           <Sparkles className="w-4 h-4 text-gold shrink-0" />
           <span>{toast}</span>
         </div>
       )}
 
-      {/* Header */}
-      <header className="border-b border-carbon bg-surface/80 backdrop-blur sticky top-0 z-30">
-        <div className="max-w-7xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4">
-          <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-gold/15 border border-gold/30 flex items-center justify-center">
-              <Briefcase className="w-5 h-5 text-gold" />
+      {/* Compact Left Sidebar */}
+      <aside className="w-full md:w-64 shrink-0 border-b md:border-b-0 md:border-r border-carbon bg-surface flex flex-col justify-between">
+        <div className="p-4 space-y-6">
+          <div className="flex items-center gap-2.5">
+            <div className="w-9 h-9 rounded-xl bg-gold/15 border border-gold/30 flex items-center justify-center">
+              <Briefcase className="w-4 h-4 text-gold" />
             </div>
             <div>
-              <h1 className="font-display font-bold text-lg tracking-tight">
-                CareerPilot <span className="gold-text">Job Tracker</span>
+              <h1 className="font-display font-bold text-base leading-tight">
+                Career<span className="gold-text">Pilot</span>
               </h1>
-              <p className="text-xs text-sand">
-                24h LinkedIn Scan • Resume Alignment • 9:00 AM Cold Email Approval
-              </p>
+              <p className="text-[11px] text-sand">Job Kanban &amp; Bot</p>
             </div>
           </div>
 
-          {/* Integration Pills */}
-          <div className="flex flex-wrap items-center gap-2 text-xs">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald/10 border border-emerald/30 text-emerald">
-              <Mail className="w-3.5 h-3.5" />
-              Gmail: {state?.integrations.gmail.email}
-            </span>
-            <span
-              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border ${
-                state?.integrations.linkedin.connected
-                  ? 'bg-sky-500/10 border-sky-500/30 text-sky-300'
-                  : 'bg-amber-500/10 border-amber-500/30 text-amber-300'
-              }`}
-            >
-              <Linkedin className="w-3.5 h-3.5" />
-              LinkedIn:{' '}
-              {state?.integrations.linkedin.connected
-                ? 'Connected'
-                : 'Sign in via Browser'}
-            </span>
-            <button
-              onClick={handleToggleAutomation}
-              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border cursor-pointer transition ${
-                state?.integrations.automation.enabled
-                  ? 'bg-gold/15 border-gold/40 text-gold'
-                  : 'bg-carbon border-zinc-700 text-sand'
-              }`}
-            >
-              <CalendarClock className="w-3.5 h-3.5" />
-              Daily {state?.integrations.automation.dailyTime} IST:{' '}
-              {state?.integrations.automation.enabled ? 'Active' : 'Paused'}
-            </button>
-          </div>
-        </div>
-
-        {/* Navigation Tabs */}
-        <div className="max-w-7xl mx-auto px-6 flex gap-1 overflow-x-auto">
-          {(
-            [
-              { id: 'queue', label: `9:00 AM Approval Queue (${pendingJobs.length})` },
-              { id: 'pipeline', label: `All Applications (${stats.total})` },
-              { id: 'resume', label: state?.resume ? 'Resume & Skills ✓' : 'Upload Resume !' },
-              { id: 'automation', label: 'Daily Automation' },
-            ] as { id: TabId; label: string }[]
-          ).map((tab) => (
-            <button
-              key={tab.id}
-              onClick={() => setActiveTab(tab.id)}
-              className={`px-4 py-2.5 text-sm font-medium border-b-2 transition cursor-pointer whitespace-nowrap ${
-                activeTab === tab.id
-                  ? 'border-gold text-gold'
-                  : 'border-transparent text-sand hover:text-ivory'
-              }`}
-            >
-              {tab.label}
-            </button>
-          ))}
-        </div>
-      </header>
-
-      <main className="max-w-7xl mx-auto px-6 py-8 space-y-8">
-        {/* Application Funnel Dashboard */}
-        <section className="space-y-4">
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-            <div className="bg-surface border border-carbon rounded-2xl p-4">
-              <p className="text-xs text-sand">Jobs Applied</p>
-              <p className="text-2xl font-display font-bold mt-1 text-emerald">
-                {stats.applied}
-              </p>
-              <p className="text-[11px] text-sand mt-1">Submitted total</p>
-            </div>
-            <div className="bg-surface border border-carbon rounded-2xl p-4">
-              <p className="text-xs text-sand">HR Took Action</p>
-              <p className="text-2xl font-display font-bold mt-1 text-cyan-300">
-                {stats.hrAction}
-              </p>
-              <p className="text-[11px] text-sand mt-1">Viewed / Shortlisted</p>
-            </div>
-            <div className="bg-surface border border-carbon rounded-2xl p-4">
-              <p className="text-xs text-sand">Converted to Interview</p>
-              <p className="text-2xl font-display font-bold mt-1 text-violet-300">
-                {stats.interviewing}
-              </p>
-              <p className="text-[11px] text-sand mt-1">
-                {stats.interviewRate}% conversion
-              </p>
-            </div>
-            <div className="bg-surface border border-carbon rounded-2xl p-4">
-              <p className="text-xs text-sand">Rejected</p>
-              <p className="text-2xl font-display font-bold mt-1 text-rose-300">
-                {stats.rejected}
-              </p>
-              <p className="text-[11px] text-sand mt-1">Closed applications</p>
-            </div>
-            <div className="bg-surface border border-carbon rounded-2xl p-4">
-              <p className="text-xs text-sand">Pending 9 AM Approval</p>
-              <p className="text-2xl font-display font-bold mt-1 text-amber-300">
-                {stats.pending}
-              </p>
-              <p className="text-[11px] text-sand mt-1">Found in &lt;24h: {stats.total}</p>
-            </div>
-            <div className="bg-surface border border-carbon rounded-2xl p-4">
-              <p className="text-xs text-sand">Gmail Drafts Ready</p>
-              <p className="text-2xl font-display font-bold mt-1 text-sky-300">
-                {stats.drafts}
-              </p>
-              <p className="text-[11px] text-sand mt-1">Cold emails queued</p>
-            </div>
-          </div>
-
-          {/* Live Bot Status: What's Applying Now */}
-          <div className="bg-surface border border-carbon rounded-2xl p-5 space-y-3">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <div className="flex items-center gap-2.5">
-                <span
-                  className={`w-2.5 h-2.5 rounded-full ${
-                    state?.bot?.status === 'applying' || state?.bot?.status === 'scanning'
-                      ? 'bg-emerald animate-pulse'
-                      : state?.bot?.status === 'waiting_user_input'
-                        ? 'bg-amber-400 animate-pulse'
-                        : 'bg-zinc-500'
+          <nav className="flex md:flex-col gap-1 overflow-x-auto">
+            {[
+              { id: 'kanban' as NavId, label: 'Kanban Board', icon: LayoutGrid, count: stats.total },
+              { id: 'queue' as NavId, label: '9AM Approval', icon: Mail, count: stats.pending },
+              { id: 'resume' as NavId, label: 'Resume Profile', icon: FileText },
+              { id: 'automation' as NavId, label: 'Bot & Schedule', icon: CalendarClock },
+            ].map((item) => {
+              const Icon = item.icon;
+              const active = activeNav === item.id;
+              return (
+                <button
+                  key={item.id}
+                  onClick={() => setActiveNav(item.id)}
+                  className={`flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-xs font-medium transition cursor-pointer whitespace-nowrap ${
+                    active
+                      ? 'bg-gold/15 text-gold border border-gold/30'
+                      : 'text-sand hover:text-ivory hover:bg-surface2 border border-transparent'
                   }`}
-                />
-                <h2 className="text-sm font-display font-bold uppercase tracking-wider text-ivory">
-                  Live Bot Monitor — What&apos;s Applying Now
-                </h2>
-                <span className="text-xs px-2.5 py-0.5 rounded-full bg-carbon text-gold capitalize">
-                  {(state?.bot?.status || 'idle').replace(/_/g, ' ')}
-                </span>
+                >
+                  <span className="flex items-center gap-2">
+                    <Icon className="w-4 h-4" />
+                    {item.label}
+                  </span>
+                  {item.count !== undefined && (
+                    <span className="px-1.5 py-0.5 rounded-md bg-obsidian text-[11px] font-mono">
+                      {item.count}
+                    </span>
+                  )}
+                </button>
+              );
+            })}
+          </nav>
+        </div>
+
+        {/* Sidebar Footer: Integrations */}
+        <div className="hidden md:block p-4 border-t border-carbon space-y-2.5 text-[11px]">
+          <div className="flex items-center justify-between text-emerald">
+            <span className="flex items-center gap-1.5">
+              <Mail className="w-3.5 h-3.5" /> Gmail Connected
+            </span>
+            <span className="w-2 h-2 rounded-full bg-emerald" />
+          </div>
+          <div className="flex items-center justify-between text-sky-300">
+            <span className="flex items-center gap-1.5">
+              <Linkedin className="w-3.5 h-3.5" /> LinkedIn Active
+            </span>
+            <span className="w-2 h-2 rounded-full bg-sky-400" />
+          </div>
+          <button
+            onClick={handleToggleAutomation}
+            className="w-full mt-1 px-3 py-2 rounded-xl bg-obsidian border border-carbon flex items-center justify-between hover:border-gold/40 cursor-pointer"
+          >
+            <span className="text-sand">9:00 AM IST Cron</span>
+            <span className={state?.integrations.automation.enabled ? 'text-gold font-semibold' : 'text-zinc-500'}>
+              {state?.integrations.automation.enabled ? 'Active' : 'Paused'}
+            </span>
+          </button>
+        </div>
+      </aside>
+
+      {/* Main Content */}
+      <div className="flex-1 min-w-0 flex flex-col">
+        {/* Top Bar */}
+        <header className="border-b border-carbon bg-surface/60 backdrop-blur px-5 py-3 flex flex-wrap items-center justify-between gap-3">
+          <div className="relative flex-1 max-w-sm">
+            <Search className="w-4 h-4 text-sand absolute left-3 top-1/2 -translate-y-1/2" />
+            <input
+              type="text"
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              placeholder="Filter roles, companies, locations..."
+              className="w-full bg-obsidian border border-carbon rounded-xl pl-9 pr-3 py-1.5 text-xs text-ivory placeholder:text-sand/60"
+            />
+          </div>
+          <div className="flex items-center gap-2">
+            <button
+              onClick={() => setShowLogs((v) => !v)}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-surface2 border border-carbon text-xs text-ivory hover:border-gold/40 cursor-pointer"
+            >
+              <Activity className="w-3.5 h-3.5 text-emerald" />
+              Bot: {(state?.bot?.status || 'idle').replace(/_/g, ' ')}
+            </button>
+            <button
+              onClick={() => setShowAddJob(true)}
+              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-gold text-black text-xs font-semibold hover:bg-gold-hover cursor-pointer"
+            >
+              <Plus className="w-3.5 h-3.5" />
+              Add Job
+            </button>
+          </div>
+        </header>
+
+        <main className="p-5 space-y-5 flex-1 overflow-x-hidden">
+          {/* Funnel Metrics Strip */}
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+            {[
+              { label: 'Jobs Applied', val: stats.applied, color: 'text-emerald' },
+              { label: 'HR Took Action', val: stats.hrAction, color: 'text-cyan-300' },
+              { label: 'Interviews', val: `${stats.interviewing} (${stats.rate}%)`, color: 'text-violet-300' },
+              { label: 'Rejected', val: stats.rejected, color: 'text-rose-300' },
+              { label: 'Pending 9AM', val: stats.pending, color: 'text-amber-300' },
+              { label: 'Gmail Drafts', val: stats.drafts, color: 'text-sky-300' },
+            ].map((m) => (
+              <div
+                key={m.label}
+                className="bg-surface border border-carbon rounded-xl px-3.5 py-2.5"
+              >
+                <p className="text-[11px] text-sand">{m.label}</p>
+                <p className={`text-lg font-display font-bold mt-0.5 ${m.color}`}>
+                  {m.val}
+                </p>
               </div>
-              {state?.bot?.updatedAt && (
-                <span className="text-xs text-sand">
-                  Updated {new Date(state.bot.updatedAt).toLocaleTimeString()}
+            ))}
+          </div>
+
+          {/* Expandable Live Bot Monitor */}
+          {(showLogs || state?.bot?.currentJobTitle) && (
+            <div className="bg-surface border border-carbon rounded-xl p-4 space-y-2.5">
+              <div className="flex items-center justify-between text-xs">
+                <span className="font-semibold text-ivory flex items-center gap-2">
+                  <span
+                    className={`w-2 h-2 rounded-full ${
+                      state?.bot?.status === 'applying'
+                        ? 'bg-emerald animate-pulse'
+                        : 'bg-gold'
+                    }`}
+                  />
+                  Live Bot Activity
                 </span>
+                <button
+                  onClick={() => setShowLogs((v) => !v)}
+                  className="text-sand hover:text-ivory cursor-pointer"
+                >
+                  {showLogs ? 'Hide Logs' : 'Show Logs'}
+                </button>
+              </div>
+              {state?.bot?.currentJobTitle ? (
+                <p className="text-xs text-amber-300">
+                  Working on: <strong>{state.bot.currentJobTitle}</strong> ({state.bot.currentCompany}) — {state.bot.currentStep}
+                </p>
+              ) : (
+                <p className="text-xs text-sand">
+                  Bot idle — latest action:{' '}
+                  <span className="text-ivory">
+                    {state?.bot?.logs?.[0]?.action || 'Ready for next 9:00 AM IST scan'}
+                  </span>
+                </p>
+              )}
+              {showLogs && state?.bot?.logs && (
+                <div className="space-y-1 pt-1 max-h-36 overflow-y-auto">
+                  {state.bot.logs.map((log) => (
+                    <div
+                      key={log.id}
+                      className="text-[11px] flex justify-between gap-2 bg-obsidian px-2.5 py-1.5 rounded-lg border border-carbon/70"
+                    >
+                      <span>
+                        <strong className="text-ivory">{log.action}</strong>{' '}
+                        {log.company ? <span className="text-gold">({log.company})</span> : null}{' '}
+                        — <span className="text-sand">{log.detail}</span>
+                      </span>
+                      <span className="text-sand shrink-0">
+                        {new Date(log.timestamp).toLocaleTimeString()}
+                      </span>
+                    </div>
+                  ))}
+                </div>
               )}
             </div>
+          )}
 
-            {state?.bot?.currentJobTitle ? (
-              <div className="bg-obsidian border border-carbon rounded-xl p-3.5 flex flex-wrap items-center justify-between gap-3">
-                <div>
-                  <p className="text-sm font-semibold text-ivory">
-                    {state.bot.currentJobTitle}{' '}
-                    <span className="text-sand font-normal">
-                      at {state.bot.currentCompany}
-                    </span>
-                  </p>
-                  <p className="text-xs text-amber-300 mt-0.5">
-                    Step: {state.bot.currentStep}
-                    {state.bot.blockerMessage ? ` — ${state.bot.blockerMessage}` : ''}
-                  </p>
-                </div>
-                {state.bot.currentUrl && (
-                  <a
-                    href={state.bot.currentUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-sky-500/15 border border-sky-500/30 text-sky-300 text-xs font-medium"
-                  >
-                    <ExternalLink className="w-3.5 h-3.5" />
-                    Open Job
-                  </a>
-                )}
-              </div>
-            ) : (
-              <p className="text-xs text-sand">
-                Bot is currently idle. Next automated 24h scan runs at 9:00 AM IST.
-              </p>
-            )}
+          {/* VIEW 1: KANBAN BOARD */}
+          {activeNav === 'kanban' && (
+            <div className="overflow-x-auto pb-4">
+              <div className="grid grid-cols-6 gap-3 min-w-[1140px]">
+                {KANBAN_COLUMNS.map((col) => {
+                  const colJobs = filteredJobs.filter(
+                    (j) => normalizeColumnStatus(j.status) === col.id
+                  );
+                  const isOver = dragOverCol === col.id;
+                  return (
+                    <div
+                      key={col.id}
+                      onDragOver={(e) => {
+                        e.preventDefault();
+                        setDragOverCol(col.id);
+                      }}
+                      onDragLeave={() => setDragOverCol(null)}
+                      onDrop={(e) => {
+                        e.preventDefault();
+                        setDragOverCol(null);
+                        if (draggedJobId) {
+                          handlePatchJob(
+                            draggedJobId,
+                            { status: col.id },
+                            `Moved to ${col.title}`
+                          );
+                          setDraggedJobId(null);
+                        }
+                      }}
+                      className={`bg-surface/70 border border-carbon border-t-2 ${col.accent} rounded-xl p-2.5 min-h-[440px] flex flex-col gap-2.5 transition ${
+                        isOver ? 'ring-2 ring-gold/60 bg-surface2' : ''
+                      }`}
+                    >
+                      <div className="flex items-center justify-between px-1 py-0.5">
+                        <span className="text-xs font-display font-bold text-ivory">
+                          {col.title}
+                        </span>
+                        <span className={`text-[11px] px-2 py-0.5 rounded-full font-mono ${col.badge}`}>
+                          {colJobs.length}
+                        </span>
+                      </div>
 
-            {state?.bot?.logs && state.bot.logs.length > 0 && (
-              <div className="space-y-1.5 pt-1 max-h-36 overflow-y-auto">
-                {state.bot.logs.slice(0, 5).map((log) => (
-                  <div
-                    key={log.id}
-                    className="text-xs flex items-start justify-between gap-3 bg-obsidian/60 px-3 py-1.5 rounded-lg border border-carbon/60"
-                  >
-                    <div>
-                      <span className="font-medium text-ivory">{log.action}</span>
-                      {log.company ? (
-                        <span className="text-gold"> ({log.company})</span>
-                      ) : null}
-                      <span className="text-sand"> — {log.detail}</span>
-                    </div>
-                    <span className="text-[11px] text-sand shrink-0">
-                      {new Date(log.timestamp).toLocaleTimeString()}
-                    </span>
-                  </div>
-                ))}
-              </div>
-            )}
-          </div>
-        </section>
-
-        {/* Resume Warning Banner */}
-        {!state?.resume && activeTab !== 'resume' && (
-          <div className="bg-amber-500/10 border border-amber-500/30 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-4">
-            <div className="flex items-center gap-3">
-              <AlertCircle className="w-5 h-5 text-amber-300 shrink-0" />
-              <div>
-                <p className="text-sm font-semibold text-amber-200">
-                  No Resume Uploaded Yet
-                </p>
-                <p className="text-xs text-amber-200/80">
-                  Upload or paste your resume so we can match 24h LinkedIn jobs and tailor your bullets + cold emails.
-                </p>
-              </div>
-            </div>
-            <button
-              onClick={() => setActiveTab('resume')}
-              className="px-4 py-2 rounded-xl bg-gold text-black text-xs font-semibold hover:bg-gold-hover cursor-pointer"
-            >
-              Upload Resume Now
-            </button>
-          </div>
-        )}
-
-        {/* TAB 1: 9:00 AM APPROVAL QUEUE */}
-        {activeTab === 'queue' && (
-          <section className="space-y-4">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <div>
-                <h2 className="text-xl font-display font-bold">
-                  9:00 AM Morning Approval Queue
-                </h2>
-                <p className="text-sm text-sand">
-                  Review resume alignments for mismatched JDs and approve cold emails before sending.
-                </p>
-              </div>
-              <button
-                onClick={() => setShowAddJob(true)}
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-gold text-black text-sm font-semibold hover:bg-gold-hover cursor-pointer"
-              >
-                <Plus className="w-4 h-4" />
-                Add Job Manually
-              </button>
-            </div>
-
-            {pendingJobs.length === 0 ? (
-              <div className="bg-surface border border-carbon rounded-2xl p-10 text-center space-y-3">
-                <Clock className="w-10 h-10 text-sand mx-auto opacity-60" />
-                <p className="text-base font-medium">
-                  No jobs waiting for approval right now.
-                </p>
-                <p className="text-sm text-sand max-w-lg mx-auto">
-                  Upload your resume, sign into LinkedIn in the Antigravity Browser, or add a job manually to preview resume alignment and cold email drafting.
-                </p>
-              </div>
-            ) : (
-              <div className="space-y-6">
-                {pendingJobs.map((job) => (
-                  <JobApprovalCard
-                    key={job.id}
-                    job={job}
-                    onPatch={handlePatchJob}
-                    onTailor={handleTailorJob}
-                    onSaveGmailDraft={handleSaveGmailDraft}
-                  />
-                ))}
-              </div>
-            )}
-          </section>
-        )}
-
-        {/* TAB 2: ALL APPLICATIONS PIPELINE */}
-        {activeTab === 'pipeline' && (
-          <section className="space-y-4">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <div className="flex flex-wrap items-center gap-3">
-                <input
-                  type="text"
-                  value={searchQuery}
-                  onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="Search role, company, location..."
-                  className="bg-surface border border-carbon rounded-xl px-3.5 py-2 text-sm text-ivory placeholder:text-sand/60 w-64"
-                />
-                <select
-                  value={statusFilter}
-                  onChange={(e) => setStatusFilter(e.target.value as JobStatus | 'all')}
-                  className="bg-surface border border-carbon rounded-xl px-3.5 py-2 text-sm text-ivory"
-                >
-                  <option value="all">All Statuses</option>
-                  {Object.entries(STATUS_LABELS).map(([k, label]) => (
-                    <option key={k} value={k}>
-                      {label}
-                    </option>
-                  ))}
-                </select>
-              </div>
-              <button
-                onClick={() => setShowAddJob(true)}
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-gold text-black text-sm font-semibold hover:bg-gold-hover cursor-pointer"
-              >
-                <Plus className="w-4 h-4" />
-                Add Job
-              </button>
-            </div>
-
-            <div className="bg-surface border border-carbon rounded-2xl overflow-hidden">
-              <div className="overflow-x-auto">
-                <table className="w-full text-left text-sm">
-                  <thead className="border-b border-carbon text-xs text-sand uppercase">
-                    <tr>
-                      <th className="px-4 py-3">Role & Company</th>
-                      <th className="px-4 py-3">Posted</th>
-                      <th className="px-4 py-3">Match</th>
-                      <th className="px-4 py-3">Hiring Manager</th>
-                      <th className="px-4 py-3">Status</th>
-                      <th className="px-4 py-3 text-right">Actions</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-carbon">
-                    {filteredJobs.length === 0 ? (
-                      <tr>
-                        <td colSpan={6} className="px-4 py-8 text-center text-sand">
-                          No matching applications found.
-                        </td>
-                      </tr>
-                    ) : (
-                      filteredJobs.map((job) => (
-                        <tr key={job.id} className="hover:bg-surface2/60">
-                          <td className="px-4 py-3">
-                            <div className="font-semibold text-ivory">{job.title}</div>
-                            <div className="text-xs text-sand">
-                              {job.company} • {job.location}
-                            </div>
-                          </td>
-                          <td className="px-4 py-3 text-xs text-sand">{job.postedAgo}</td>
-                          <td className="px-4 py-3">
-                            <span className="font-mono text-xs px-2 py-1 rounded bg-carbon text-gold">
-                              {job.alignment.matchScore}%
-                            </span>
-                          </td>
-                          <td className="px-4 py-3 text-xs">
-                            <div>{job.coldEmail.hiringManagerName}</div>
-                            <div className="text-sand">{job.coldEmail.to || 'No email yet'}</div>
-                          </td>
-                          <td className="px-4 py-3">
-                            <select
-                              value={job.status}
-                              onChange={(e) =>
-                                handlePatchJob(
-                                  job.id,
-                                  { status: e.target.value },
-                                  `Status updated to ${STATUS_LABELS[e.target.value as JobStatus]}`
-                                )
-                              }
-                              className={`text-xs px-2.5 py-1 rounded-full border bg-transparent ${
-                                STATUS_STYLES[job.status]
-                              }`}
+                      <div className="space-y-2 flex-1">
+                        {colJobs.length === 0 ? (
+                          <div className="border border-dashed border-carbon rounded-lg p-4 text-center text-[11px] text-sand/60">
+                            Drop card here
+                          </div>
+                        ) : (
+                          colJobs.map((job) => (
+                            <div
+                              key={job.id}
+                              draggable
+                              onDragStart={() => setDraggedJobId(job.id)}
+                              onDragEnd={() => {
+                                setDraggedJobId(null);
+                                setDragOverCol(null);
+                              }}
+                              onClick={() => setSelectedJobId(job.id)}
+                              className="bg-obsidian border border-carbon hover:border-gold/50 rounded-xl p-3 space-y-2 cursor-pointer transition group"
                             >
-                              {Object.entries(STATUS_LABELS).map(([k, label]) => (
-                                <option key={k} value={k} className="bg-surface text-ivory">
-                                  {label}
-                                </option>
-                              ))}
-                            </select>
-                          </td>
-                          <td className="px-4 py-3 text-right">
-                            <div className="inline-flex items-center gap-2">
-                              <a
-                                href={job.linkedinUrl}
-                                target="_blank"
-                                rel="noreferrer"
-                                className="p-1.5 rounded-lg hover:bg-carbon text-sand hover:text-ivory"
-                                title="Open on LinkedIn"
-                              >
-                                <ExternalLink className="w-4 h-4" />
-                              </a>
-                              <button
-                                onClick={() => handleDeleteJob(job.id)}
-                                className="p-1.5 rounded-lg hover:bg-rose-500/20 text-sand hover:text-rose-300 cursor-pointer"
-                                title="Delete"
-                              >
-                                <Trash2 className="w-4 h-4" />
-                              </button>
+                              <div className="flex items-start justify-between gap-1">
+                                <p className="text-xs font-semibold text-ivory leading-snug group-hover:text-gold">
+                                  {job.title}
+                                </p>
+                                <GripVertical className="w-3.5 h-3.5 text-sand/40 shrink-0 mt-0.5" />
+                              </div>
+                              <p className="text-[11px] text-sand truncate">
+                                {job.company} • {job.location}
+                              </p>
+                              <div className="flex items-center justify-between text-[10px] pt-1">
+                                <span className="font-mono px-1.5 py-0.5 rounded bg-surface2 text-gold">
+                                  {job.alignment.matchScore}% match
+                                </span>
+                                {job.coldEmail.gmailDraftId ? (
+                                  <span className="text-emerald flex items-center gap-1">
+                                    <CheckCircle2 className="w-3 h-3" /> Draft
+                                  </span>
+                                ) : (
+                                  <span className="text-sand">{job.postedAgo}</span>
+                                )}
+                              </div>
                             </div>
-                          </td>
-                        </tr>
-                      ))
-                    )}
-                  </tbody>
-                </table>
+                          ))
+                        )}
+                      </div>
+                    </div>
+                  );
+                })}
               </div>
             </div>
-          </section>
-        )}
+          )}
 
-        {/* TAB 3: RESUME & SKILLS */}
-        {activeTab === 'resume' && (
-          <section className="grid md:grid-cols-3 gap-6">
+          {/* VIEW 2: 9AM APPROVAL QUEUE */}
+          {activeNav === 'queue' && (
+            <div className="space-y-4">
+              <h2 className="text-base font-display font-bold">
+                9:00 AM Morning Approval Queue ({stats.pending})
+              </h2>
+              {filteredJobs.filter((j) =>
+                ['discovered', 'pending_approval', 'approved'].includes(j.status)
+              ).length === 0 ? (
+                <div className="bg-surface border border-carbon rounded-xl p-8 text-center text-sm text-sand">
+                  All caught up! No pending approvals right now.
+                </div>
+              ) : (
+                <div className="grid md:grid-cols-2 gap-4">
+                  {filteredJobs
+                    .filter((j) =>
+                      ['discovered', 'pending_approval', 'approved'].includes(j.status)
+                    )
+                    .map((job) => (
+                      <div
+                        key={job.id}
+                        className="bg-surface border border-carbon rounded-xl p-4 space-y-3"
+                      >
+                        <div className="flex items-start justify-between gap-2">
+                          <div>
+                            <h3 className="text-sm font-bold">{job.title}</h3>
+                            <p className="text-xs text-sand">
+                              {job.company} • {job.location}
+                            </p>
+                          </div>
+                          <span className="text-xs font-mono px-2 py-0.5 rounded bg-gold/15 text-gold">
+                            {job.alignment.matchScore}%
+                          </span>
+                        </div>
+                        <p className="text-xs text-ivory/85">
+                          {job.alignment.tailoredSummary}
+                        </p>
+                        <div className="flex flex-wrap gap-2 pt-1">
+                          <button
+                            onClick={() => setSelectedJobId(job.id)}
+                            className="px-3 py-1.5 rounded-lg bg-gold text-black text-xs font-semibold cursor-pointer"
+                          >
+                            Review &amp; Edit Draft
+                          </button>
+                          <button
+                            onClick={() =>
+                              handlePatchJob(
+                                job.id,
+                                { status: 'applied' },
+                                'Marked as Applied'
+                              )
+                            }
+                            className="px-3 py-1.5 rounded-lg bg-emerald/15 border border-emerald/30 text-emerald text-xs cursor-pointer"
+                          >
+                            Mark Applied
+                          </button>
+                        </div>
+                      </div>
+                    ))}
+                </div>
+              )}
+            </div>
+          )}
+
+          {/* VIEW 3: RESUME */}
+          {activeNav === 'resume' && (
             <form
               onSubmit={handleSaveResume}
-              className="md:col-span-2 bg-surface border border-carbon rounded-2xl p-6 space-y-4"
+              className="bg-surface border border-carbon rounded-xl p-5 max-w-3xl space-y-4"
             >
               <div className="flex items-center justify-between">
-                <h2 className="text-lg font-display font-bold flex items-center gap-2">
-                  <FileText className="w-5 h-5 text-gold" />
-                  Your Master Resume
-                </h2>
-                <label className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-carbon hover:bg-zinc-700 text-xs font-medium cursor-pointer">
+                <h2 className="text-base font-display font-bold">Master Resume</h2>
+                <label className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-carbon text-xs cursor-pointer">
                   <Upload className="w-3.5 h-3.5 text-gold" />
-                  Upload .txt / .md
+                  Upload .txt/.md
                   <input
                     type="file"
-                    accept=".txt,.md,.text"
+                    accept=".txt,.md"
                     onChange={handleResumeFile}
                     className="hidden"
                   />
                 </label>
               </div>
-
-              <div className="grid sm:grid-cols-2 gap-4">
-                <div>
-                  <label className="block text-xs text-sand mb-1">Full Name</label>
-                  <input
-                    type="text"
-                    value={fullName}
-                    onChange={(e) => setFullName(e.target.value)}
-                    placeholder="e.g. Ritik Mandal"
-                    className="w-full bg-obsidian border border-carbon rounded-xl px-3 py-2 text-sm"
-                  />
-                </div>
-                <div>
-                  <label className="block text-xs text-sand mb-1">Target Role</label>
-                  <input
-                    type="text"
-                    value={targetRole}
-                    onChange={(e) => setTargetRole(e.target.value)}
-                    placeholder="e.g. Full-Stack Engineer"
-                    className="w-full bg-obsidian border border-carbon rounded-xl px-3 py-2 text-sm"
-                  />
-                </div>
-              </div>
-
-              <div>
-                <label className="block text-xs text-sand mb-1">
-                  Resume Content (paste text or upload file above)
-                </label>
-                <textarea
-                  rows={12}
-                  value={resumeText}
-                  onChange={(e) => setResumeText(e.target.value)}
-                  placeholder="Paste your full resume text here..."
-                  className="w-full bg-obsidian border border-carbon rounded-xl p-3 text-sm font-mono"
+              <div className="grid sm:grid-cols-2 gap-3">
+                <input
+                  value={fullName}
+                  onChange={(e) => setFullName(e.target.value)}
+                  placeholder="Full Name"
+                  className="bg-obsidian border border-carbon rounded-lg px-3 py-2 text-xs"
+                />
+                <input
+                  value={targetRole}
+                  onChange={(e) => setTargetRole(e.target.value)}
+                  placeholder="Target Role"
+                  className="bg-obsidian border border-carbon rounded-lg px-3 py-2 text-xs"
                 />
               </div>
-
+              <textarea
+                rows={10}
+                value={resumeText}
+                onChange={(e) => setResumeText(e.target.value)}
+                className="w-full bg-obsidian border border-carbon rounded-lg p-3 text-xs font-mono"
+              />
               <button
                 type="submit"
                 disabled={savingResume}
-                className="px-5 py-2.5 rounded-xl bg-gold text-black text-sm font-semibold hover:bg-gold-hover cursor-pointer disabled:opacity-50"
+                className="px-4 py-2 rounded-lg bg-gold text-black text-xs font-semibold cursor-pointer"
               >
                 {savingResume ? 'Saving...' : 'Save Resume Profile'}
               </button>
             </form>
+          )}
 
-            <div className="bg-surface border border-carbon rounded-2xl p-6 space-y-4">
-              <h3 className="text-base font-display font-bold">Extracted Profile</h3>
-              {state?.resume ? (
-                <>
-                  <div className="text-xs text-sand space-y-1">
-                    <p>
-                      <span className="text-ivory font-medium">File:</span>{' '}
-                      {state.resume.fileName}
-                    </p>
-                    <p>
-                      <span className="text-ivory font-medium">Updated:</span>{' '}
-                      {new Date(state.resume.updatedAt).toLocaleString()}
-                    </p>
-                  </div>
-                  <div>
-                    <p className="text-xs text-sand mb-2">Detected Skills</p>
-                    <div className="flex flex-wrap gap-1.5">
-                      {state.resume.skills.map((skill) => (
-                        <span
-                          key={skill}
-                          className="text-xs px-2.5 py-1 rounded-full bg-gold/10 border border-gold/30 text-gold"
-                        >
-                          {skill}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                </>
-              ) : (
-                <p className="text-sm text-sand">
-                  Save your resume to automatically extract skills for 24-hour LinkedIn job matching.
-                </p>
-              )}
-            </div>
-          </section>
-        )}
-
-        {/* TAB 4: AUTOMATION */}
-        {activeTab === 'automation' && (
-          <section className="grid md:grid-cols-2 gap-6">
-            <div className="bg-surface border border-carbon rounded-2xl p-6 space-y-4">
-              <h2 className="text-lg font-display font-bold flex items-center gap-2">
-                <CalendarClock className="w-5 h-5 text-gold" />
-                Daily 9:00 AM Automation Loop
+          {/* VIEW 4: AUTOMATION */}
+          {activeNav === 'automation' && (
+            <div className="bg-surface border border-carbon rounded-xl p-5 max-w-2xl space-y-3 text-xs text-sand">
+              <h2 className="text-base font-display font-bold text-ivory">
+                Open-Source Cloud Automation (9:00 AM IST)
               </h2>
-              <ol className="space-y-3 text-sm text-sand list-decimal list-inside">
-                <li>
-                  <span className="text-ivory font-medium">LinkedIn 24h Scan:</span>{' '}
-                  Searches LinkedIn jobs posted in the last 24 hours matching your resume & target location.
-                </li>
-                <li>
-                  <span className="text-ivory font-medium">Resume Alignment Check:</span>{' '}
-                  Compares each JD against your master resume; if keywords/bullets don&apos;t align, generates tailored edits for approval.
-                </li>
-                <li>
-                  <span className="text-ivory font-medium">Hiring Manager Cold Emails:</span>{' '}
-                  Identifies the job poster/hiring manager, resolves their email ID, and drafts a personalized cold email.
-                </li>
-                <li>
-                  <span className="text-ivory font-medium">9:00 AM Review & Send:</span>{' '}
-                  Drafts wait in this dashboard and in your Gmail Drafts ({state?.integrations.gmail.email}) until you approve & send.
-                </li>
-                <li>
-                  <span className="text-ivory font-medium">Runs Until Hired:</span>{' '}
-                  Repeats daily at 9:00 AM IST until you mark an application as <span className="text-gold">Offer</span>.
-                </li>
-              </ol>
-            </div>
-
-            <div className="bg-surface border border-carbon rounded-2xl p-6 space-y-4">
-              <h2 className="text-lg font-display font-bold">Connected Accounts</h2>
-              <div className="space-y-3 text-sm">
-                <div className="p-3.5 rounded-xl bg-obsidian border border-carbon flex items-center justify-between">
-                  <div>
-                    <p className="font-medium text-ivory">Gmail (Antigravity Plugin)</p>
-                    <p className="text-xs text-sand">{state?.integrations.gmail.email}</p>
-                  </div>
-                  <span className="text-xs px-2.5 py-1 rounded-full bg-emerald/15 text-emerald border border-emerald/30">
-                    Connected
-                  </span>
-                </div>
-                <div className="p-3.5 rounded-xl bg-obsidian border border-carbon flex items-center justify-between">
-                  <div>
-                    <p className="font-medium text-ivory">LinkedIn Session</p>
-                    <p className="text-xs text-sand">
-                      Sign in via Antigravity Browser when prompted
-                    </p>
-                  </div>
-                  <span className="text-xs px-2.5 py-1 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">
-                    {state?.integrations.linkedin.connected ? 'Active' : 'Awaiting Login'}
-                  </span>
-                </div>
+              <p>
+                Runs daily via GitHub Actions (<code className="text-gold">scripts/daily_job_runner.py</code>) even when your laptop is off—scanning 24h jobs, aligning your resume, and preparing Gmail drafts until you mark an <strong className="text-gold">Offer</strong>.
+              </p>
+              <div className="p-3 rounded-lg bg-obsidian border border-carbon text-ivory">
+                Gmail: {state?.integrations.gmail.email} • Schedule: {state?.integrations.automation.dailyTime} {state?.integrations.automation.timezone}
               </div>
             </div>
-          </section>
-        )}
-      </main>
+          )}
+        </main>
+      </div>
+
+      {/* Slide-over Job Detail Drawer */}
+      {selectedJob && (
+        <JobDrawer
+          job={selectedJob}
+          onClose={() => setSelectedJobId(null)}
+          onPatch={handlePatchJob}
+          onDelete={handleDeleteJob}
+          onSaveGmailDraft={handleSaveGmailDraft}
+        />
+      )}
 
       {/* Add Job Modal */}
       {showAddJob && (
         <div className="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
           <form
             onSubmit={handleAddJob}
-            className="bg-surface border border-carbon rounded-2xl max-w-xl w-full p-6 space-y-4 max-h-[90vh] overflow-y-auto"
+            className="bg-surface border border-carbon rounded-2xl max-w-lg w-full p-5 space-y-3"
           >
             <div className="flex items-center justify-between">
-              <h3 className="text-lg font-display font-bold">Add Job for Tailoring & Draft</h3>
+              <h3 className="text-sm font-display font-bold">Add Job to Board</h3>
               <button
                 type="button"
                 onClick={() => setShowAddJob(false)}
-                className="p-1 text-sand hover:text-ivory cursor-pointer"
+                className="text-sand hover:text-ivory cursor-pointer"
               >
-                <X className="w-5 h-5" />
+                <X className="w-4 h-4" />
               </button>
             </div>
-            <div className="grid sm:grid-cols-2 gap-3">
+            <div className="grid sm:grid-cols-2 gap-2.5 text-xs">
               <input
                 required
                 placeholder="Job Title *"
                 value={newJob.title}
                 onChange={(e) => setNewJob({ ...newJob, title: e.target.value })}
-                className="bg-obsidian border border-carbon rounded-xl px-3 py-2 text-sm"
+                className="bg-obsidian border border-carbon rounded-lg px-3 py-2"
               />
               <input
                 required
                 placeholder="Company *"
                 value={newJob.company}
                 onChange={(e) => setNewJob({ ...newJob, company: e.target.value })}
-                className="bg-obsidian border border-carbon rounded-xl px-3 py-2 text-sm"
+                className="bg-obsidian border border-carbon rounded-lg px-3 py-2"
               />
               <input
-                placeholder="Location (e.g. Goa, Remote)"
+                placeholder="Location"
                 value={newJob.location}
                 onChange={(e) => setNewJob({ ...newJob, location: e.target.value })}
-                className="bg-obsidian border border-carbon rounded-xl px-3 py-2 text-sm"
+                className="bg-obsidian border border-carbon rounded-lg px-3 py-2"
               />
               <input
-                placeholder="LinkedIn Job URL"
+                placeholder="LinkedIn URL"
                 value={newJob.linkedinUrl}
                 onChange={(e) => setNewJob({ ...newJob, linkedinUrl: e.target.value })}
-                className="bg-obsidian border border-carbon rounded-xl px-3 py-2 text-sm"
+                className="bg-obsidian border border-carbon rounded-lg px-3 py-2"
               />
               <input
                 placeholder="Hiring Manager Name"
                 value={newJob.hiringManagerName}
-                onChange={(e) => setNewJob({ ...newJob, hiringManagerName: e.target.value })}
-                className="bg-obsidian border border-carbon rounded-xl px-3 py-2 text-sm"
+                onChange={(e) =>
+                  setNewJob({ ...newJob, hiringManagerName: e.target.value })
+                }
+                className="bg-obsidian border border-carbon rounded-lg px-3 py-2"
               />
               <input
                 placeholder="Hiring Manager Email"
                 value={newJob.hiringManagerEmail}
-                onChange={(e) => setNewJob({ ...newJob, hiringManagerEmail: e.target.value })}
-                className="bg-obsidian border border-carbon rounded-xl px-3 py-2 text-sm"
+                onChange={(e) =>
+                  setNewJob({ ...newJob, hiringManagerEmail: e.target.value })
+                }
+                className="bg-obsidian border border-carbon rounded-lg px-3 py-2"
               />
             </div>
             <textarea
-              rows={5}
+              rows={4}
               required
-              placeholder="Paste Job Description *"
+              placeholder="Job Description *"
               value={newJob.description}
               onChange={(e) => setNewJob({ ...newJob, description: e.target.value })}
-              className="w-full bg-obsidian border border-carbon rounded-xl p-3 text-sm"
+              className="w-full bg-obsidian border border-carbon rounded-lg p-3 text-xs"
             />
             <div className="flex justify-end gap-2">
               <button
                 type="button"
                 onClick={() => setShowAddJob(false)}
-                className="px-4 py-2 rounded-xl bg-carbon text-sm cursor-pointer"
+                className="px-3 py-1.5 rounded-lg bg-carbon text-xs cursor-pointer"
               >
                 Cancel
               </button>
               <button
                 type="submit"
-                className="px-4 py-2 rounded-xl bg-gold text-black text-sm font-semibold hover:bg-gold-hover cursor-pointer"
+                className="px-4 py-1.5 rounded-lg bg-gold text-black text-xs font-semibold cursor-pointer"
               >
-                Add & Tailor
+                Add to Board
               </button>
             </div>
           </form>
@@ -957,201 +921,172 @@ export default function App() {
   );
 }
 
-function JobApprovalCard({
+function JobDrawer({
   job,
+  onClose,
   onPatch,
-  onTailor,
+  onDelete,
   onSaveGmailDraft,
 }: {
   job: TrackedJob;
+  onClose: () => void;
   onPatch: (id: string, patch: Record<string, unknown>, message?: string) => Promise<void>;
-  onTailor: (id: string) => Promise<void>;
+  onDelete: (id: string) => Promise<void>;
   onSaveGmailDraft: (id: string) => Promise<void>;
 }) {
-  const [emailTo, setEmailTo] = useState(job.coldEmail.to);
-  const [emailSubject, setEmailSubject] = useState(job.coldEmail.subject);
-  const [emailBody, setEmailBody] = useState(job.coldEmail.body);
+  const [to, setTo] = useState(job.coldEmail.to);
+  const [subject, setSubject] = useState(job.coldEmail.subject);
+  const [body, setBody] = useState(job.coldEmail.body);
 
   useEffect(() => {
-    setEmailTo(job.coldEmail.to);
-    setEmailSubject(job.coldEmail.subject);
-    setEmailBody(job.coldEmail.body);
-  }, [job.coldEmail.to, job.coldEmail.subject, job.coldEmail.body]);
+    setTo(job.coldEmail.to);
+    setSubject(job.coldEmail.subject);
+    setBody(job.coldEmail.body);
+  }, [job]);
 
   return (
-    <div className="bg-surface border border-carbon rounded-2xl p-6 space-y-5">
-      <div className="flex flex-wrap items-start justify-between gap-4 border-b border-carbon pb-4">
-        <div>
-          <div className="flex flex-wrap items-center gap-2">
-            <h3 className="text-lg font-display font-bold">{job.title}</h3>
-            <span className="text-xs px-2.5 py-0.5 rounded-full bg-gold/15 text-gold border border-gold/30 font-mono">
-              {job.alignment.matchScore}% Match
-            </span>
-            <span className="text-xs px-2.5 py-0.5 rounded-full bg-carbon text-sand">
-              {job.postedAgo}
-            </span>
+    <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex justify-end">
+      <div className="w-full max-w-lg bg-surface border-l border-carbon h-full overflow-y-auto p-5 space-y-5">
+        <div className="flex items-start justify-between gap-3 border-b border-carbon pb-4">
+          <div>
+            <h3 className="text-base font-display font-bold">{job.title}</h3>
+            <p className="text-xs text-sand mt-0.5">
+              {job.company} • {job.location} • {job.postedAgo}
+            </p>
           </div>
-          <p className="text-sm text-sand mt-0.5">
-            {job.company} • {job.location}
-          </p>
+          <button
+            onClick={onClose}
+            className="p-1.5 rounded-lg hover:bg-carbon text-sand hover:text-ivory cursor-pointer"
+          >
+            <X className="w-4 h-4" />
+          </button>
         </div>
 
-        <div className="flex items-center gap-2">
-          <button
-            onClick={() => onTailor(job.id)}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-carbon hover:bg-zinc-700 text-xs font-medium cursor-pointer"
+        <div className="flex flex-wrap items-center gap-2">
+          <select
+            value={job.status}
+            onChange={(e) =>
+              onPatch(job.id, { status: e.target.value }, 'Stage updated')
+            }
+            className="bg-obsidian border border-carbon rounded-lg px-3 py-1.5 text-xs text-ivory"
           >
-            <RefreshCw className="w-3.5 h-3.5 text-gold" />
-            Re-Tailor
-          </button>
+            {Object.entries(STATUS_LABELS).map(([k, label]) => (
+              <option key={k} value={k}>
+                {label}
+              </option>
+            ))}
+          </select>
           <a
             href={job.linkedinUrl}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-sky-500/15 border border-sky-500/30 text-sky-300 text-xs font-medium"
+            className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-sky-500/15 border border-sky-500/30 text-sky-300 text-xs"
           >
             <ExternalLink className="w-3.5 h-3.5" />
             LinkedIn Post
           </a>
+          <button
+            onClick={() => onDelete(job.id)}
+            className="ml-auto inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg hover:bg-rose-500/20 text-rose-300 text-xs cursor-pointer"
+          >
+            <Trash2 className="w-3.5 h-3.5" />
+            Delete
+          </button>
         </div>
-      </div>
 
-      <div className="grid lg:grid-cols-2 gap-6">
-        {/* Left: Resume Alignment */}
-        <div className="bg-obsidian border border-carbon rounded-xl p-4 space-y-3">
-          <div className="flex items-center justify-between">
-            <h4 className="text-sm font-semibold flex items-center gap-2">
-              <FileText className="w-4 h-4 text-gold" />
-              Resume Alignment
-            </h4>
-            <span className="text-xs text-sand capitalize">
-              Status: {job.alignment.approvalStatus}
+        {/* Resume Alignment */}
+        <div className="bg-obsidian border border-carbon rounded-xl p-4 space-y-2.5">
+          <div className="flex items-center justify-between text-xs">
+            <span className="font-semibold flex items-center gap-1.5">
+              <FileText className="w-3.5 h-3.5 text-gold" />
+              Resume Alignment ({job.alignment.matchScore}%)
             </span>
-          </div>
-
-          {job.alignment.missingKeywords.length > 0 && (
-            <div>
-              <p className="text-xs text-amber-300 mb-1">Missing JD Keywords:</p>
-              <div className="flex flex-wrap gap-1.5">
-                {job.alignment.missingKeywords.map((kw) => (
-                  <span
-                    key={kw}
-                    className="text-xs px-2 py-0.5 rounded bg-amber-500/15 text-amber-300 border border-amber-500/30"
-                  >
-                    {kw}
-                  </span>
-                ))}
-              </div>
-            </div>
-          )}
-
-          {job.alignment.tailoredSummary && (
-            <div>
-              <p className="text-xs text-sand mb-1">Tailored Summary:</p>
-              <p className="text-xs text-ivory/90 leading-relaxed">
-                {job.alignment.tailoredSummary}
-              </p>
-            </div>
-          )}
-
-          {job.alignment.tailoredBullets.length > 0 && (
-            <ul className="space-y-1.5 text-xs text-ivory/85 list-disc list-inside">
-              {job.alignment.tailoredBullets.map((b, i) => (
-                <li key={i}>{b}</li>
-              ))}
-            </ul>
-          )}
-
-          <div className="flex items-center gap-2 pt-2">
             <button
               onClick={() =>
                 onPatch(
                   job.id,
-                  {
-                    alignment: { approvalStatus: 'approved' },
-                    status:
-                      job.coldEmail.approvalStatus === 'approved'
-                        ? 'approved'
-                        : 'pending_approval',
-                  },
-                  'Tailored resume approved!'
+                  { alignment: { approvalStatus: 'approved' } },
+                  'Resume alignment approved'
                 )
               }
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald/15 border border-emerald/30 text-emerald text-xs font-medium cursor-pointer"
+              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-emerald/15 text-emerald cursor-pointer"
             >
-              <Check className="w-3.5 h-3.5" />
-              Approve Resume
+              <Check className="w-3 h-3" />
+              {job.alignment.approvalStatus === 'approved' ? 'Approved' : 'Approve'}
             </button>
           </div>
+          {job.alignment.missingKeywords.length > 0 && (
+            <div className="flex flex-wrap gap-1">
+              {job.alignment.missingKeywords.map((kw) => (
+                <span
+                  key={kw}
+                  className="text-[10px] px-2 py-0.5 rounded bg-amber-500/15 text-amber-300"
+                >
+                  Gap: {kw}
+                </span>
+              ))}
+            </div>
+          )}
+          <p className="text-xs text-ivory/90 leading-relaxed">
+            {job.alignment.tailoredSummary}
+          </p>
+          <ul className="space-y-1 text-xs text-sand list-disc list-inside">
+            {job.alignment.tailoredBullets.map((b, i) => (
+              <li key={i}>{b}</li>
+            ))}
+          </ul>
         </div>
 
-        {/* Right: Cold Email Draft */}
-        <div className="bg-obsidian border border-carbon rounded-xl p-4 space-y-3">
-          <div className="flex items-center justify-between">
-            <h4 className="text-sm font-semibold flex items-center gap-2">
-              <Mail className="w-4 h-4 text-gold" />
-              Cold Email to {job.coldEmail.hiringManagerName}
-            </h4>
+        {/* Cold Email */}
+        <div className="bg-obsidian border border-carbon rounded-xl p-4 space-y-2.5">
+          <div className="flex items-center justify-between text-xs">
+            <span className="font-semibold flex items-center gap-1.5">
+              <Mail className="w-3.5 h-3.5 text-gold" />
+              Cold Email ({job.coldEmail.hiringManagerName})
+            </span>
             {job.coldEmail.gmailDraftId && (
-              <span className="inline-flex items-center gap-1 text-xs text-emerald">
-                <CheckCircle2 className="w-3.5 h-3.5" />
-                In Gmail Drafts
+              <span className="text-emerald flex items-center gap-1">
+                <CheckCircle2 className="w-3.5 h-3.5" /> In Gmail
               </span>
             )}
           </div>
-
-          <div className="space-y-2 text-xs">
-            <input
-              type="email"
-              value={emailTo}
-              onChange={(e) => setEmailTo(e.target.value)}
-              placeholder="Hiring manager email (e.g. name@company.com)"
-              className="w-full bg-surface border border-carbon rounded-lg px-2.5 py-1.5 text-ivory"
-            />
-            <input
-              type="text"
-              value={emailSubject}
-              onChange={(e) => setEmailSubject(e.target.value)}
-              placeholder="Email Subject"
-              className="w-full bg-surface border border-carbon rounded-lg px-2.5 py-1.5 text-ivory"
-            />
-            <textarea
-              rows={5}
-              value={emailBody}
-              onChange={(e) => setEmailBody(e.target.value)}
-              className="w-full bg-surface border border-carbon rounded-lg p-2.5 text-ivory font-sans leading-relaxed"
-            />
-          </div>
-
-          <div className="flex flex-wrap items-center gap-2 pt-1">
+          <input
+            value={to}
+            onChange={(e) => setTo(e.target.value)}
+            placeholder="Hiring manager email"
+            className="w-full bg-surface border border-carbon rounded-lg px-2.5 py-1.5 text-xs"
+          />
+          <input
+            value={subject}
+            onChange={(e) => setSubject(e.target.value)}
+            placeholder="Subject"
+            className="w-full bg-surface border border-carbon rounded-lg px-2.5 py-1.5 text-xs"
+          />
+          <textarea
+            rows={5}
+            value={body}
+            onChange={(e) => setBody(e.target.value)}
+            className="w-full bg-surface border border-carbon rounded-lg p-2.5 text-xs leading-relaxed"
+          />
+          <div className="flex flex-wrap gap-2">
             <button
-              onClick={async () => {
-                await onPatch(
+              onClick={() =>
+                onPatch(
                   job.id,
-                  {
-                    coldEmail: {
-                      to: emailTo,
-                      subject: emailSubject,
-                      body: emailBody,
-                      approvalStatus: 'approved',
-                    },
-                  },
-                  'Cold email changes saved & approved.'
-                );
-              }}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald/15 border border-emerald/30 text-emerald text-xs font-medium cursor-pointer"
+                  { coldEmail: { to, subject, body, approvalStatus: 'approved' } },
+                  'Cold email approved'
+                )
+              }
+              className="px-3 py-1.5 rounded-lg bg-emerald/15 border border-emerald/30 text-emerald text-xs cursor-pointer"
             >
-              <Check className="w-3.5 h-3.5" />
               Approve Email
             </button>
             <button
               onClick={async () => {
-                await onPatch(job.id, {
-                  coldEmail: { to: emailTo, subject: emailSubject, body: emailBody },
-                });
+                await onPatch(job.id, { coldEmail: { to, subject, body } });
                 await onSaveGmailDraft(job.id);
               }}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gold text-black text-xs font-semibold hover:bg-gold-hover cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gold text-black text-xs font-semibold cursor-pointer"
             >
               <Send className="w-3.5 h-3.5" />
               Save to Gmail Drafts
