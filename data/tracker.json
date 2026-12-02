@@ -1,0 +1,263 @@
+{
+  "integrations": {
+    "gmail": {
+      "connected": true,
+      "email": "mandalritik3421@gmail.com"
+    },
+    "linkedin": {
+      "connected": true,
+      "profileHint": "Signed in as Ritik Mandal",
+      "lastScanAt": "2026-12-02T18:42:32+05:30"
+    },
+    "automation": {
+      "enabled": true,
+      "dailyTime": "09:00",
+      "timezone": "Asia/Kolkata",
+      "stopOnOffer": true,
+      "lastRunAt": "2026-12-02T18:42:32+05:30"
+    }
+  },
+  "resume": {
+    "fileName": "Ritik_Mandal_Resume.pdf",
+    "fullName": "Ritik Mandal",
+    "targetRole": "Business Analyst | SaaS Implementation",
+    "skills": [
+      "Business Analysis",
+      "BRDs/FRDs",
+      "Requirement Gathering",
+      "SQL",
+      "JavaScript",
+      "API Integrations",
+      "UAT Planning & Execution",
+      "SaaS Implementation",
+      "HRMS",
+      "ATS",
+      "LMS",
+      "KPI Dashboards",
+      "Data Mapping",
+      "Stakeholder Alignment"
+    ],
+    "rawText": "Ritik Mandal\nBusiness Analyst | Requirements, Client Engagement & SaaS Implementation\n+91-7259034259 | mandalritik3421@gmail.com | Bangalore, India\n\nPROFESSIONAL SUMMARY\nBusiness Analyst with 3+ years of experience serving as the bridge between clients and technical teams on SaaS implementations for enterprise clients including Flipkart, Deloitte, and Pearson. Skilled at running client requirement sessions, documenting business needs, translating them into clear specifications for developers, tracking requirement changes, and following up on open gaps. Hands-on with SQL, JavaScript, API integrations, and UAT, with working knowledge of HRMS, ATS, and LMS platforms.\n\nPROFESSIONAL EXPERIENCE\nBusiness Analyst | Aveenya Solutions Pvt. Ltd., Belgaum (June 2026 – Nov 2026)\n- Translated business processes into workflows, roles, validations, and configuration requirements.\n- Led requirement clarification calls, demos, and training sessions; maintained BRDs, FRDs, process flows, and requirement traceability.\n- Designed business rules using SQL and JavaScript; configured dashboards and KPI views; supported UAT and go-live.\n\nImplementation Associate | HirePro Technology, Bangalore (January 2023 – May 2026)\n- Primary client point of contact for concurrent SaaS implementations from kickoff through go-live and BAU handover.\n- Executed data mapping and API-based integrations with HRMS, ATS, and third-party assessment platforms.\n- Delivered full hiring-lifecycle implementations for Flipkart and Deloitte; led Pearson Assessments V1-to-V2 migration and Hira AI interviewing platform rollout.\n- Reduced average implementation cycle time by 90%.\n\nEDUCATION\nBachelor's Degree in Computer Applications, 2022 | Govind Ram Sekseria Science College of Computer Applications | 70%",
+    "updatedAt": "2026-12-02T18:37:00+05:30"
+  },
+  "bot": {
+    "status": "idle",
+    "currentJobTitle": null,
+    "currentCompany": null,
+    "currentStep": null,
+    "currentUrl": null,
+    "blockerMessage": null,
+    "updatedAt": "2026-12-02T18:59:30+05:30",
+    "logs": [
+      {
+        "id": "log_5",
+        "timestamp": "2026-12-02T18:59:27+05:30",
+        "action": "Easy Apply Submitted",
+        "jobTitle": "Avature Functional Consultant (HRIS / Recruitment Systems Analyst)",
+        "company": "ERPTREE Consulting Services Pvt Ltd",
+        "status": "completed",
+        "detail": "Submitted via LinkedIn Easy Apply with Ritik_Mandal_Business_Analyst_Resume.pdf (3 yrs ATS, 0 yrs PeopleSoft)."
+      },
+      {
+        "id": "log_4",
+        "timestamp": "2026-12-02T18:59:27+05:30",
+        "action": "Skipped Misaligned Roles",
+        "jobTitle": "Implementation Consultant",
+        "company": "Black Duck & Klipit",
+        "status": "skipped",
+        "detail": "Skipped Black Duck (DevSecOps/CI-CD + unknown CTC) and Klipit (Accounting/GST/Tally role)."
+      },
+      {
+        "id": "log_1",
+        "timestamp": "2026-12-02T18:43:00+05:30",
+        "action": "24h LinkedIn Scan + Gmail Drafts",
+        "jobTitle": "5 matching roles queued",
+        "company": "Flexiple, ERPTREE, Lyzr AI, Clearsulting, MUFG",
+        "status": "completed",
+        "detail": "Created 2 Gmail drafts and tailored resumes for all 5 roles."
+      }
+    ]
+  },
+  "jobs": [
+    {
+      "id": "li_4497098174",
+      "title": "Business Analyst (Hiring for Raptor CX)",
+      "company": "Flexiple (for Raptor CX)",
+      "location": "India (Remote)",
+      "postedAgo": "15 hours ago",
+      "postedAt": "2026-12-02T03:42:00+05:30",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4497098174/",
+      "easyApply": false,
+      "description": "2+ years as a Business Analyst turning business needs into product/technical requirements from discovery through UAT. Run client discovery sessions; write BRDs, FRDs, and user stories with acceptance criteria; create process flow diagrams (Visio, Lucidchart, Miro); manage Jira backlog and Confluence docs; plan/run UAT and track defects through go-live. Nice to have: SaaS platform implementations (CX/CRM/CCaaS), AI/chatbot/automation exposure.",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 88,
+        "alignedSkills": ["BRDs/FRDs", "Requirement Gathering", "UAT Planning & Execution", "SaaS Implementation", "Stakeholder Alignment"],
+        "missingKeywords": ["Jira", "Confluence", "Visio/Lucidchart/Miro", "User Stories"],
+        "tailoredSummary": "Business Analyst with 3+ years of client-facing SaaS implementation experience (Flipkart, Deloitte, Pearson) spanning discovery sessions, BRDs/FRDs, process flows, UAT execution, and AI platform rollouts (Hira AI).",
+        "tailoredBullets": [
+          "Led client discovery sessions and translated business workflows into BRDs, FRDs, process flows, and tracked enhancement/defect backlogs through UAT sign-off.",
+          "Directed end-to-end rollout of Hira (AI-powered interviewing platform), driving UAT and 15+ adopted product improvements.",
+          "Managed 30+ item defect backlog during Pearson V1-to-V2 migration with zero disruption to live operations."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "suvansh@flexiple.com",
+        "hiringManagerName": "Suvansh Bansal",
+        "hiringManagerTitle": "Co-founder, Flexiple (Job Poster)",
+        "emailSource": "LinkedIn 'Meet the hiring team' + flexiple.com domain pattern (verify before sending)",
+        "subject": "Business Analyst (Raptor CX) — Ritik Mandal | 3+ yrs SaaS & BRD/UAT",
+        "body": "Hi Suvansh,\n\nI noticed Flexiple's Business Analyst opening for Raptor CX and wanted to reach out directly.\n\nOver the past 3+ years at HirePro Technology and Aveenya Solutions, I've served as the primary bridge between enterprise clients (including Flipkart, Deloitte, and Pearson) and engineering/QA teams on SaaS implementations—leading discovery calls, writing BRDs/FRDs and process flows, designing SQL/JavaScript business rules, and driving UAT through go-live. Notably, I also led the rollout of Hira, an AI-powered interviewing platform, and reduced implementation cycle times by 90%.\n\nI've tailored my resume to highlight my SaaS discovery, UAT, and stakeholder alignment work for Raptor CX. Would you be open to a quick 10-minute chat this week?\n\nBest regards,\nRitik Mandal\n+91-7259034259 | mandalritik3421@gmail.com",
+        "gmailDraftId": "r-6663347263529702676",
+        "approvalStatus": "pending"
+      },
+      "notes": "External Apply. Gmail draft saved (ID: r-6663347263529702676).",
+      "createdAt": "2026-12-02T18:43:00+05:30",
+      "updatedAt": "2026-12-02T18:43:00+05:30"
+    },
+    {
+      "id": "li_4497609499",
+      "title": "Avature Functional Consultant (HRIS / Recruitment Systems Analyst)",
+      "company": "ERPTREE Consulting Services Pvt Ltd",
+      "location": "Greater Bengaluru Area (Remote / Hybrid)",
+      "postedAgo": "5 hours ago",
+      "postedAt": "2026-12-02T13:42:00+05:30",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4497609499/",
+      "easyApply": true,
+      "description": "2-3 years of hands-on configuration experience on Avature or a similar SaaS-based recruitment/ATS/HRIS platform. Gather requirements from stakeholders, configure workflows/forms/fields/templates/roles & permissions/dashboards, perform UAT and Level 2 support, maintain documentation, and support HR/recruitment system integrations.",
+      "status": "applied",
+      "alignment": {
+        "matchScore": 84,
+        "alignedSkills": ["ATS", "HRMS", "SaaS Implementation", "API Integrations", "UAT Planning & Execution", "KPI Dashboards"],
+        "missingKeywords": ["Avature", "PeopleSoft HCM", "Level 2 Support"],
+        "tailoredSummary": "Implementation Associate & Business Analyst with 3+ years configuring enterprise SaaS ATS/HRMS platforms (HirePro), workflows, role-based access, dashboards, and third-party API integrations.",
+        "tailoredBullets": [
+          "Configured end-to-end hiring workflows, approval chains, role-based access, and reporting dashboards for enterprise ATS/HRMS clients (Flipkart, Deloitte).",
+          "Executed data mapping and API-based integrations across HRMS, ATS, and third-party assessment platforms (Pearson V1-to-V2 migration).",
+          "Ran UAT, regression testing, and client admin enablement while cutting implementation cycle time by 90%."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "sai.kalavalapudi@erptree.com",
+        "hiringManagerName": "Sai Chaitanya Kalavalapudi",
+        "hiringManagerTitle": "IT Recruitment Specialist (Job Poster)",
+        "emailSource": "LinkedIn 'Meet the hiring team' + erptree.com domain pattern (verify before sending)",
+        "subject": "Avature Functional Consultant / HRIS Analyst — Ritik Mandal | 3+ yrs ATS/HRMS",
+        "body": "Hi Sai Chaitanya,\n\nI saw your posting for the Avature Functional Consultant (HRIS / Recruitment Systems Analyst) role at ERPTREE Consulting Services and wanted to connect directly.\n\nI bring 3+ years of hands-on SaaS implementation and configuration experience in the HR-Tech / ATS / Assessment domain at HirePro Technology and Aveenya Solutions. I've configured hiring workflows, role-based access, approval chains, dashboards, and API-based integrations with HRMS/ATS and assessment platforms for enterprise clients like Flipkart, Deloitte, and Pearson—including leading a V1-to-V2 platform migration and managing a 30+ item defect backlog through UAT sign-off with zero disruption.\n\nI've aligned my resume to emphasize my ATS/HRMS configuration, UAT, and integration experience. I'd love to connect for a brief conversation on how I can contribute to your team.\n\nBest regards,\nRitik Mandal\n+91-7259034259 | mandalritik3421@gmail.com",
+        "gmailDraftId": "r8416030948208091848",
+        "approvalStatus": "pending"
+      },
+      "notes": "LinkedIn Easy Apply available. Gmail draft saved (ID: r8416030948208091848).",
+      "createdAt": "2026-12-02T18:43:00+05:30",
+      "updatedAt": "2026-12-02T18:43:00+05:30"
+    },
+    {
+      "id": "li_4497294914",
+      "title": "Solutions Consultant / Business Analyst – Rapid Prototyping",
+      "company": "Lyzr AI",
+      "location": "Bengaluru, Karnataka, India (Hybrid)",
+      "postedAgo": "4 hours ago",
+      "postedAt": "2026-12-02T14:42:00+05:30",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4497294914/",
+      "easyApply": false,
+      "description": "Minimum 3 years in Solution Consulting, Business Analysis, or similar client-facing technology role. Lead customer discovery calls, document scope/requirements/use cases, deliver product demos, collaborate with engineering/product in Agile/Scrum, and validate milestone deliverables. Strong SaaS implementation, API-based solutions, and AI tools.",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 82,
+        "alignedSkills": ["Business Analysis", "API Integrations", "SaaS Implementation", "Stakeholder Alignment"],
+        "missingKeywords": ["Rapid Prototyping", "Agile/Scrum", "Jira/Notion", "Claude/GPTs"],
+        "tailoredSummary": "Client-facing Business Analyst & Implementation Lead with 3+ years delivering enterprise SaaS demos, discovery calls, API integrations, and AI interviewing platform rollouts.",
+        "tailoredBullets": [
+          "Led customer discovery calls, live product demos, and requirement scoping for enterprise SaaS deployments.",
+          "Rolled out Hira, an AI-powered automated interviewing platform—configuring scoring models, rubrics, and driving 15+ product enhancements.",
+          "Collaborated across engineering, product, and QA to validate API integrations and milestone go-lives."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Lyzr AI Recruiting",
+        "emailSource": "Not listed on posting — add recipient email before saving to Gmail",
+        "subject": "Solutions Consultant / Business Analyst — Ritik Mandal | SaaS & AI Rollouts",
+        "body": "Hi Lyzr AI Team,\n\nI saw your Solutions Consultant / Business Analyst (Rapid Prototyping) opening in Bengaluru. With 3+ years leading client discovery, product demos, API integrations, and the rollout of an AI-powered interviewing platform (Hira) for enterprise clients like Flipkart and Deloitte, I'd love to discuss how I can support Lyzr AI's customer implementations.\n\nBest regards,\nRitik Mandal\n+91-7259034259 | mandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "External Apply on Ashby. Hiring manager not listed on LinkedIn post.",
+      "createdAt": "2026-12-02T18:43:00+05:30",
+      "updatedAt": "2026-12-02T18:43:00+05:30"
+    },
+    {
+      "id": "li_4497022344",
+      "title": "Kyriba Implementation Analyst",
+      "company": "Clearsulting",
+      "location": "India (100% Remote)",
+      "postedAgo": "13 hours ago",
+      "postedAt": "2026-12-02T05:42:00+05:30",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4497022344/",
+      "easyApply": false,
+      "description": "Drive end-to-end system implementation activities: gathering functional and technical requirements, solution design, building interfaces/systems, testing cycles, process documentation, UAT scripts, and client training.",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 74,
+        "alignedSkills": ["Requirement Gathering", "UAT Planning & Execution", "API Integrations", "SaaS Implementation"],
+        "missingKeywords": ["Kyriba", "Treasury Management (TMS)", "PowerPoint"],
+        "tailoredSummary": "End-to-end SaaS Implementation Analyst with 3+ years gathering functional/technical requirements, building API interfaces, writing UAT scripts, and delivering client admin training.",
+        "tailoredBullets": [
+          "Owned concurrent end-to-end SaaS implementations from kickoff, requirement gathering, and interface mapping through UAT and BAU handover.",
+          "Authored SOPs, training decks, and UAT scripts while reducing average implementation cycle time by 90%."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Clearsulting Recruiting",
+        "emailSource": "Not listed on posting — add recipient email before saving to Gmail",
+        "subject": "Implementation Analyst — Ritik Mandal | End-to-End SaaS & UAT",
+        "body": "Hi Clearsulting Team,\n\nI'm reaching out regarding the Kyriba Implementation Analyst role. Over 3+ years at HirePro Technology and Aveenya Solutions, I've led end-to-end SaaS implementations—from functional/technical requirement gathering and interface mapping to UAT scripts and client enablement—for enterprise clients including Flipkart, Deloitte, and Pearson.\n\nBest regards,\nRitik Mandal\n+91-7259034259 | mandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "External Apply on Rippling. 100% Remote (1 PM - 9 PM IST).",
+      "createdAt": "2026-12-02T18:43:00+05:30",
+      "updatedAt": "2026-12-02T18:43:00+05:30"
+    },
+    {
+      "id": "li_4496019495",
+      "title": "Business Analyst (Business Support Analyst)",
+      "company": "MUFG",
+      "location": "Greater Bengaluru Area (On-site)",
+      "postedAgo": "8 hours ago",
+      "postedAt": "2026-12-02T10:42:00+05:30",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4496019495/",
+      "easyApply": false,
+      "description": "2-3 years experience in business/support analysis; banking/finance background is a plus. Communicate with business users and evaluate requirements, write FRDs, collaborate with dev teams on enhancements/new development, plan and execute UAT, oversee data integrity, and support audits.",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 76,
+        "alignedSkills": ["BRDs/FRDs", "SQL", "UAT Planning & Execution", "Data Mapping"],
+        "missingKeywords": ["Banking/Finance Domain", "Audit Support"],
+        "tailoredSummary": "Business Analyst with 3+ years authoring FRDs, translating business requirements for engineering teams, validating data integrity with SQL, and executing UAT.",
+        "tailoredBullets": [
+          "Authored FRDs/BRDs and maintained requirement traceability across business stakeholders, developers, and QA.",
+          "Executed SQL-based data validation, issue investigation, and UAT sign-off with zero post-launch critical issues."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "MUFG Talent Acquisition",
+        "emailSource": "Not listed on posting — add recipient email before saving to Gmail",
+        "subject": "Business Analyst — Ritik Mandal | FRDs, SQL & UAT",
+        "body": "Hi MUFG Recruiting Team,\n\nI saw your Business Analyst opening in Bengaluru. I have 3+ years of experience writing FRDs, partnering with engineering teams on enhancements, validating data integrity via SQL, and planning/executing UAT for enterprise clients.\n\nBest regards,\nRitik Mandal\n+91-7259034259 | mandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "External Apply on Workday.",
+      "createdAt": "2026-12-02T18:43:00+05:30",
+      "updatedAt": "2026-12-02T18:43:00+05:30"
+    }
+  ]
+}

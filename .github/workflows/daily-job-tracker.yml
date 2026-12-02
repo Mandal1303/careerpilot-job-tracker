@@ -1,0 +1,42 @@
+name: Daily 9AM Job Application Tracker
+
+on:
+  schedule:
+    # 03:30 UTC = 09:00 AM IST every day
+    - cron: '30 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scan-and-draft:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install open-source dependencies
+        run: |
+          pip install --no-cache-dir python-jobspy google-genai google-api-python-client google-auth-oauthlib
+
+      - name: Run 24h job scan & resume alignment
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GMAIL_CLIENT_ID: ${{ secrets.GMAIL_CLIENT_ID }}
+          GMAIL_CLIENT_SECRET: ${{ secrets.GMAIL_CLIENT_SECRET }}
+          GMAIL_REFRESH_TOKEN: ${{ secrets.GMAIL_REFRESH_TOKEN }}
+        run: python scripts/daily_job_runner.py
+
+      - name: Commit updated tracker.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/tracker.json
+          git diff --staged --quiet || git commit -m "chore: daily 9AM job scan update"
+          git push
