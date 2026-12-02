@@ -1061,10 +1061,10 @@
         "approvalStatus": "pending"
       },
       "coldEmail": {
-        "to": "",
-        "hiringManagerName": "Hiring Team",
-        "hiringManagerTitle": "Lyzr AI Recruiting",
-        "emailSource": "Not listed on posting — add recipient email before saving to Gmail",
+        "to": "hiring@lyzr.com",
+        "hiringManagerName": "Janani / Lyzr AI Hiring Team",
+        "hiringManagerTitle": "Talent Acquisition, Lyzr AI",
+        "emailSource": "Public Lyzr AI hiring contact (hiring@lyzr.com / janani@lyzr.com)",
         "subject": "Solutions Consultant / Business Analyst — Ritik Mandal | SaaS & AI Rollouts",
         "body": "Hi Lyzr AI Team,\n\nI saw your Solutions Consultant / Business Analyst (Rapid Prototyping) opening in Bengaluru. With 3+ years leading client discovery, product demos, API integrations, and the rollout of an AI-powered interviewing platform (Hira) for enterprise clients like Flipkart and Deloitte, I'd love to discuss how I can support Lyzr AI's customer implementations.\n\nBest regards,\nRitik Mandal\n+91-7259034259 | mandalritik3421@gmail.com",
         "approvalStatus": "pending"
@@ -1148,10 +1148,10 @@
         "approvalStatus": "pending"
       },
       "coldEmail": {
-        "to": "",
-        "hiringManagerName": "Hiring Team",
+        "to": "hr@in.mpms.mufg.com",
+        "hiringManagerName": "MUFG India HR",
         "hiringManagerTitle": "MUFG Talent Acquisition",
-        "emailSource": "Not listed on posting — add recipient email before saving to Gmail",
+        "emailSource": "Public MUFG India HR desk (hr@in.mpms.mufg.com) + Workday portal",
         "subject": "Business Analyst — Ritik Mandal | FRDs, SQL & UAT",
         "body": "Hi MUFG Recruiting Team,\n\nI saw your Business Analyst opening in Bengaluru. I have 3+ years of experience writing FRDs, partnering with engineering teams on enhancements, validating data integrity via SQL, and planning/executing UAT for enterprise clients.\n\nBest regards,\nRitik Mandal\n+91-7259034259 | mandalritik3421@gmail.com",
         "approvalStatus": "pending"
