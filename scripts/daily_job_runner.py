@@ -8,7 +8,10 @@ Dependencies (all open-source & free):
 
 import json
 import os
+import re
 import base64
+import urllib.parse
+import urllib.request
 from datetime import datetime, timezone
 from email.mime.text import MIMEText
 from pathlib import Path
@@ -121,6 +124,82 @@ def tailor_with_gemini_or_fallback(
     return alignment, cold_email
 
 
+def resolve_hiring_email(
+    company: str, description: str, scraped_emails: Any = None
+) -> tuple[str, str, str]:
+    """
+    Resolve hiring/recruiting email using:
+    1) Emails already present in the JD / jobspy output
+    2) Optional Hunter.io free-tier API (HUNTER_API_KEY)
+    3) Open-source public company website crawler (/careers, /contact)
+    """
+    if scraped_emails and isinstance(scraped_emails, (list, tuple)) and len(scraped_emails) > 0:
+        first = str(scraped_emails[0]).strip()
+        if "@" in first:
+            return first, f"{company} Hiring Team", "Extracted from job posting"
+
+    jd_matches = re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", description)
+    for email in jd_matches:
+        if not email.lower().endswith(("example.com", "sentry.io", "wixpress.com")):
+            return email, f"{company} Hiring Team", "Found in job description"
+
+    hunter_key = os.getenv("HUNTER_API_KEY", "").strip()
+    if hunter_key and company:
+        try:
+            q = urllib.parse.urlencode({"company": company, "api_key": hunter_key, "limit": 5})
+            req = urllib.request.Request(
+                f"https://api.hunter.io/v2/domain-search?{q}",
+                headers={"User-Agent": "CareerPilot-OSS/1.0"},
+            )
+            with urllib.request.urlopen(req, timeout=8) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+                emails = data.get("data", {}).get("emails", [])
+                # Prefer HR / recruiting / management contacts
+                emails_sorted = sorted(
+                    emails,
+                    key=lambda e: 0
+                    if any(
+                        k in (e.get("position") or "").lower()
+                        for k in ("recruit", "talent", "hr", "hiring", "people", "founder")
+                    )
+                    else 1,
+                )
+                if emails_sorted:
+                    best = emails_sorted[0]
+                    name = " ".join(
+                        p for p in [best.get("first_name"), best.get("last_name")] if p
+                    ).strip() or f"{company} Hiring Team"
+                    return best["value"], name, "Hunter.io Domain Search (Free Tier)"
+        except Exception as exc:
+            print(f"Hunter.io lookup skipped for {company}: {exc}")
+
+    # Open-source public website fallback
+    slug = re.sub(r"[^a-z0-9]", "", company.lower().split("pvt")[0].split("ltd")[0].split("inc")[0])
+    if len(slug) >= 3:
+        for tld in ("com", "in", "ai", "io"):
+            for path in ("/contact", "/careers", ""):
+                url = f"https://{slug}.{tld}{path}"
+                try:
+                    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+                    with urllib.request.urlopen(req, timeout=4) as resp:
+                        html = resp.read(150000).decode("utf-8", errors="ignore")
+                        found = re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", html)
+                        preferred = [
+                            e
+                            for e in found
+                            if any(
+                                k in e.lower()
+                                for k in ("career", "job", "hr", "talent", "recruit", "hiring", "contact", "info")
+                            )
+                        ]
+                        if preferred:
+                            return preferred[0], f"{company} Hiring Team", f"Public company site ({url})"
+                except Exception:
+                    continue
+
+    return "", f"{company} Hiring Team", "No public email found — apply via LinkedIn/Careers portal"
+
+
 def create_gmail_draft(to: str, subject: str, body: str) -> str | None:
     client_id = os.getenv("GMAIL_CLIENT_ID")
     client_secret = os.getenv("GMAIL_CLIENT_SECRET")
@@ -204,6 +283,12 @@ def main() -> None:
 
             job_stub = {"title": title, "company": company, "location": location, "description": desc}
             alignment, cold_email = tailor_with_gemini_or_fallback(resume, job_stub)
+            if not cold_email.get("to"):
+                to_email, hm_name, source = resolve_hiring_email(company, desc, row.get("emails"))
+                if to_email:
+                    cold_email["to"] = to_email
+                    cold_email["hiringManagerName"] = hm_name
+                cold_email["emailSource"] = source
             draft_id = create_gmail_draft(cold_email["to"], cold_email["subject"], cold_email["body"])
             if draft_id:
                 cold_email["gmailDraftId"] = draft_id
