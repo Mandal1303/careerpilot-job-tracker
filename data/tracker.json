@@ -11,7 +11,7 @@
     },
     "automation": {
       "enabled": true,
-      "dailyTime": "09:00",
+      "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
       "lastRunAt": "2026-12-02T18:42:32+05:30"

@@ -479,7 +479,7 @@ export default function App() {
             onClick={handleToggleAutomation}
             className="w-full mt-1 px-3 py-2 rounded-xl bg-obsidian border border-carbon flex items-center justify-between hover:border-gold/40 cursor-pointer"
           >
-            <span className="text-sand">9:00 AM IST Cron</span>
+            <span className="text-sand">24/7 Cloud Cron</span>
             <span className={state?.integrations.automation.enabled ? 'text-gold font-semibold' : 'text-zinc-500'}>
               {state?.integrations.automation.enabled ? 'Active' : 'Paused'}
             </span>
