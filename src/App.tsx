@@ -7,8 +7,6 @@ import {
   CheckCircle2,
   ExternalLink,
   FileText,
-  GripVertical,
-  LayoutGrid,
   Linkedin,
   Mail,
   Plus,
@@ -22,51 +20,7 @@ import {
 } from 'lucide-react';
 import type { JobStatus, TrackedJob, TrackerState } from './types/tracker';
 
-type NavId = 'kanban' | 'queue' | 'resume' | 'automation';
-
-const KANBAN_COLUMNS: {
-  id: JobStatus;
-  title: string;
-  dot: string;
-  badge: string;
-}[] = [
-  {
-    id: 'pending_approval',
-    title: 'Pending 9AM',
-    dot: 'bg-amber-500',
-    badge: 'bg-amber-50 text-amber-700 border-amber-200',
-  },
-  {
-    id: 'applied',
-    title: 'Applied',
-    dot: 'bg-emerald-500',
-    badge: 'bg-emerald-50 text-emerald-700 border-emerald-200',
-  },
-  {
-    id: 'hr_action',
-    title: 'HR Took Action',
-    dot: 'bg-cyan-500',
-    badge: 'bg-cyan-50 text-cyan-700 border-cyan-200',
-  },
-  {
-    id: 'interviewing',
-    title: 'Interview',
-    dot: 'bg-violet-500',
-    badge: 'bg-violet-50 text-violet-700 border-violet-200',
-  },
-  {
-    id: 'offer',
-    title: 'Offer',
-    dot: 'bg-indigo-600',
-    badge: 'bg-indigo-50 text-indigo-700 border-indigo-200',
-  },
-  {
-    id: 'rejected',
-    title: 'Rejected',
-    dot: 'bg-rose-500',
-    badge: 'bg-rose-50 text-rose-700 border-rose-200',
-  },
-];
+type TabId = 'overview' | 'queue' | 'resume' | 'automation';
 
 const STATUS_LABELS: Record<JobStatus, string> = {
   discovered: 'Discovered (<24h)',
@@ -79,14 +33,24 @@ const STATUS_LABELS: Record<JobStatus, string> = {
   rejected: 'Rejected',
 };
 
+const STATUS_BADGES: Record<JobStatus, string> = {
+  discovered: 'bg-slate-100 text-slate-700 border-slate-200',
+  pending_approval: 'bg-amber-50 text-amber-800 border-amber-200',
+  approved: 'bg-blue-50 text-blue-700 border-blue-200',
+  applied: 'bg-emerald-50 text-emerald-700 border-emerald-200',
+  hr_action: 'bg-teal-50 text-teal-700 border-teal-200',
+  interviewing: 'bg-indigo-50 text-indigo-700 border-indigo-200',
+  offer: 'bg-green-100 text-green-800 border-green-300',
+  rejected: 'bg-rose-50 text-rose-700 border-rose-200',
+};
+
 export default function App() {
   const [state, setState] = useState<TrackerState | null>(null);
   const [loading, setLoading] = useState(true);
-  const [activeNav, setActiveNav] = useState<NavId>('kanban');
+  const [activeTab, setActiveTab] = useState<TabId>('overview');
+  const [statusFilter, setStatusFilter] = useState<JobStatus | 'all'>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedJobId, setSelectedJobId] = useState<string | null>(null);
-  const [draggedJobId, setDraggedJobId] = useState<string | null>(null);
-  const [dragOverCol, setDragOverCol] = useState<JobStatus | null>(null);
   const [toast, setToast] = useState<string | null>(null);
   const [showLogs, setShowLogs] = useState(false);
 
@@ -303,7 +267,7 @@ export default function App() {
       setState((prev) =>
         prev ? { ...prev, jobs: [localJob, ...prev.jobs] } : prev
       );
-      notify('Job added to board.');
+      notify('Job added.');
     }
     setShowAddJob(false);
     setNewJob({
@@ -370,454 +334,447 @@ export default function App() {
 
   const filteredJobs = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
-    return (state?.jobs ?? []).filter(
-      (j) =>
+    return (state?.jobs ?? []).filter((j) => {
+      const matchesStatus = statusFilter === 'all' || j.status === statusFilter;
+      const matchesQuery =
         !q ||
         j.title.toLowerCase().includes(q) ||
         j.company.toLowerCase().includes(q) ||
-        j.location.toLowerCase().includes(q)
-    );
-  }, [state, searchQuery]);
+        j.location.toLowerCase().includes(q);
+      return matchesStatus && matchesQuery;
+    });
+  }, [state, statusFilter, searchQuery]);
 
   const selectedJob = useMemo(
     () => (state?.jobs ?? []).find((j) => j.id === selectedJobId) ?? null,
     [state, selectedJobId]
   );
 
-  const normalizeColumnStatus = (s: JobStatus): JobStatus => {
-    if (s === 'discovered' || s === 'approved') return 'pending_approval';
-    return s;
-  };
-
   if (loading) {
     return (
       <div className="min-h-screen bg-slate-50 text-slate-900 flex items-center justify-center">
-        <RefreshCw className="w-5 h-5 animate-spin text-indigo-600 mr-2" />
+        <RefreshCw className="w-5 h-5 animate-spin text-blue-600 mr-2" />
         <span className="text-sm text-slate-600">Loading CareerPilot...</span>
       </div>
     );
   }
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900 flex flex-col md:flex-row">
+    <div className="min-h-screen bg-slate-50 text-slate-900">
       {toast && (
-        <div className="fixed bottom-5 right-5 z-50 bg-slate-900 text-white px-4 py-2.5 rounded-xl shadow-lg text-xs flex items-center gap-2">
-          <Sparkles className="w-4 h-4 text-indigo-400 shrink-0" />
+        <div className="fixed bottom-5 right-5 z-50 bg-slate-900 text-white px-4 py-2.5 rounded-lg shadow-lg text-xs flex items-center gap-2">
+          <Sparkles className="w-4 h-4 text-blue-400 shrink-0" />
           <span>{toast}</span>
         </div>
       )}
 
-      {/* Clean Light Left Sidebar */}
-      <aside className="w-full md:w-64 shrink-0 border-b md:border-b-0 md:border-r border-slate-200 bg-white flex flex-col justify-between">
-        <div className="p-4 space-y-6">
-          <div className="flex items-center gap-2.5">
-            <div className="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center shadow-xs">
+      {/* Clean Top Header */}
+      <header className="bg-white border-b border-slate-200 sticky top-0 z-20">
+        <div className="max-w-6xl mx-auto px-5 py-3.5 flex flex-wrap items-center justify-between gap-4">
+          <div className="flex items-center gap-3">
+            <div className="w-9 h-9 rounded-lg bg-blue-600 text-white flex items-center justify-center">
               <Briefcase className="w-4 h-4" />
             </div>
             <div>
               <h1 className="font-display font-bold text-base text-slate-900 leading-tight">
                 CareerPilot
               </h1>
-              <p className="text-[11px] text-slate-500">Application Kanban</p>
+              <p className="text-xs text-slate-500">
+                Job Application Tracker &amp; 24/7 Assistant
+              </p>
             </div>
           </div>
 
-          <nav className="flex md:flex-col gap-1 overflow-x-auto">
-            {[
-              { id: 'kanban' as NavId, label: 'Kanban Board', icon: LayoutGrid, count: stats.total },
-              { id: 'queue' as NavId, label: '9AM Approval', icon: Mail, count: stats.pending },
-              { id: 'resume' as NavId, label: 'Resume Profile', icon: FileText },
-              { id: 'automation' as NavId, label: '24/7 Cloud Bot', icon: CalendarClock },
-            ].map((item) => {
-              const Icon = item.icon;
-              const active = activeNav === item.id;
-              return (
-                <button
-                  key={item.id}
-                  onClick={() => setActiveNav(item.id)}
-                  className={`flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-xs font-medium transition cursor-pointer whitespace-nowrap ${
-                    active
-                      ? 'bg-indigo-50 text-indigo-700 border border-indigo-200'
-                      : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100 border border-transparent'
-                  }`}
-                >
-                  <span className="flex items-center gap-2">
-                    <Icon className="w-4 h-4" />
-                    {item.label}
-                  </span>
-                  {item.count !== undefined && (
-                    <span
-                      className={`px-1.5 py-0.5 rounded-md text-[11px] font-mono ${
-                        active ? 'bg-indigo-100 text-indigo-700' : 'bg-slate-100 text-slate-600'
-                      }`}
-                    >
-                      {item.count}
-                    </span>
-                  )}
-                </button>
-              );
-            })}
-          </nav>
+          <div className="flex flex-wrap items-center gap-2 text-xs">
+            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200">
+              <Mail className="w-3.5 h-3.5" />
+              Gmail Connected
+            </span>
+            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-blue-50 text-blue-700 border border-blue-200">
+              <Linkedin className="w-3.5 h-3.5" />
+              LinkedIn Active
+            </span>
+            <button
+              onClick={handleToggleAutomation}
+              className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md border cursor-pointer ${
+                state?.integrations.automation.enabled
+                  ? 'bg-slate-900 text-white border-slate-900'
+                  : 'bg-white text-slate-600 border-slate-300'
+              }`}
+            >
+              <CalendarClock className="w-3.5 h-3.5" />
+              24/7 Bot: {state?.integrations.automation.enabled ? 'On' : 'Paused'}
+            </button>
+          </div>
         </div>
 
-        {/* Sidebar Footer */}
-        <div className="hidden md:block p-4 border-t border-slate-200 space-y-2.5 text-[11px]">
-          <div className="flex items-center justify-between text-emerald-700">
-            <span className="flex items-center gap-1.5 font-medium">
-              <Mail className="w-3.5 h-3.5" /> Gmail Connected
-            </span>
-            <span className="w-2 h-2 rounded-full bg-emerald-500" />
-          </div>
-          <div className="flex items-center justify-between text-sky-700">
-            <span className="flex items-center gap-1.5 font-medium">
-              <Linkedin className="w-3.5 h-3.5" /> LinkedIn Active
-            </span>
-            <span className="w-2 h-2 rounded-full bg-sky-500" />
-          </div>
-          <button
-            onClick={handleToggleAutomation}
-            className="w-full mt-1 px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between hover:border-indigo-300 cursor-pointer"
-          >
-            <span className="text-slate-600">24/7 Cloud Cron</span>
-            <span className={state?.integrations.automation.enabled ? 'text-indigo-600 font-semibold' : 'text-slate-400'}>
-              {state?.integrations.automation.enabled ? 'Active' : 'Paused'}
-            </span>
-          </button>
+        {/* Normal Horizontal Tabs */}
+        <div className="max-w-6xl mx-auto px-5 flex gap-6 border-t border-slate-100 overflow-x-auto">
+          {[
+            { id: 'overview' as TabId, label: `Overview & Applications (${stats.total})` },
+            { id: 'queue' as TabId, label: `9:00 AM Approval Queue (${stats.pending})` },
+            { id: 'resume' as TabId, label: 'Resume & Skills' },
+            { id: 'automation' as TabId, label: '24/7 Automation' },
+          ].map((tab) => (
+            <button
+              key={tab.id}
+              onClick={() => setActiveTab(tab.id)}
+              className={`py-2.5 text-xs font-medium border-b-2 transition cursor-pointer whitespace-nowrap ${
+                activeTab === tab.id
+                  ? 'border-blue-600 text-blue-600'
+                  : 'border-transparent text-slate-500 hover:text-slate-900'
+              }`}
+            >
+              {tab.label}
+            </button>
+          ))}
         </div>
-      </aside>
+      </header>
 
-      {/* Main Workspace */}
-      <div className="flex-1 min-w-0 flex flex-col">
-        {/* Top Bar */}
-        <header className="border-b border-slate-200 bg-white/90 backdrop-blur px-5 py-3 flex flex-wrap items-center justify-between gap-3 sticky top-0 z-20">
-          <div className="relative flex-1 max-w-sm">
-            <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
-            <input
-              type="text"
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search roles, companies, locations..."
-              className="w-full bg-slate-50 border border-slate-200 rounded-xl pl-9 pr-3 py-1.5 text-xs text-slate-900 placeholder:text-slate-400"
-            />
+      <main className="max-w-6xl mx-auto px-5 py-6 space-y-6">
+        {/* Clean 4-Card Funnel Summary */}
+        <section className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="bg-white border border-slate-200 rounded-xl p-4">
+            <p className="text-xs font-medium text-slate-500">Jobs Applied</p>
+            <p className="text-2xl font-display font-bold text-slate-900 mt-1">
+              {stats.applied}
+            </p>
+            <p className="text-xs text-slate-400 mt-1">
+              {stats.pending} pending approval
+            </p>
           </div>
-          <div className="flex items-center gap-2">
+          <div className="bg-white border border-slate-200 rounded-xl p-4">
+            <p className="text-xs font-medium text-slate-500">HR Took Action</p>
+            <p className="text-2xl font-display font-bold text-teal-700 mt-1">
+              {stats.hrAction}
+            </p>
+            <p className="text-xs text-slate-400 mt-1">Viewed or shortlisted</p>
+          </div>
+          <div className="bg-white border border-slate-200 rounded-xl p-4">
+            <p className="text-xs font-medium text-slate-500">Converted to Interview</p>
+            <p className="text-2xl font-display font-bold text-blue-600 mt-1">
+              {stats.interviewing}
+            </p>
+            <p className="text-xs text-slate-400 mt-1">{stats.rate}% conversion rate</p>
+          </div>
+          <div className="bg-white border border-slate-200 rounded-xl p-4">
+            <p className="text-xs font-medium text-slate-500">Rejected</p>
+            <p className="text-2xl font-display font-bold text-rose-600 mt-1">
+              {stats.rejected}
+            </p>
+            <p className="text-xs text-slate-400 mt-1">{stats.drafts} Gmail drafts ready</p>
+          </div>
+        </section>
+
+        {/* Bot Status Bar */}
+        <section className="bg-white border border-slate-200 rounded-xl px-4 py-3 space-y-2">
+          <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div className="flex items-center gap-2">
+              <Activity className="w-4 h-4 text-emerald-600" />
+              <span className="font-semibold text-slate-800">
+                Bot Status:{' '}
+                <span className="capitalize font-normal text-slate-600">
+                  {(state?.bot?.status || 'idle').replace(/_/g, ' ')}
+                </span>
+              </span>
+              {state?.bot?.currentJobTitle ? (
+                <span className="text-blue-700">
+                  • Applying to {state.bot.currentJobTitle} ({state.bot.currentCompany})
+                </span>
+              ) : (
+                <span className="text-slate-500">
+                  • Latest: {state?.bot?.logs?.[0]?.action || 'Hourly 24/7 cloud scan active'}
+                </span>
+              )}
+            </div>
             <button
               onClick={() => setShowLogs((v) => !v)}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
+              className="text-blue-600 hover:underline font-medium cursor-pointer"
             >
-              <Activity className="w-3.5 h-3.5 text-emerald-600" />
-              Bot: {(state?.bot?.status || 'idle').replace(/_/g, ' ')}
-            </button>
-            <button
-              onClick={() => setShowAddJob(true)}
-              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-700 cursor-pointer shadow-xs"
-            >
-              <Plus className="w-3.5 h-3.5" />
-              Add Job
+              {showLogs ? 'Hide Activity Log' : 'View Activity Log'}
             </button>
           </div>
-        </header>
 
-        <main className="p-5 space-y-5 flex-1 overflow-x-hidden">
-          {/* Funnel Metrics Strip */}
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
-            {[
-              { label: 'Jobs Applied', val: stats.applied, color: 'text-emerald-600' },
-              { label: 'HR Took Action', val: stats.hrAction, color: 'text-cyan-600' },
-              { label: 'Interviews', val: `${stats.interviewing} (${stats.rate}%)`, color: 'text-violet-600' },
-              { label: 'Rejected', val: stats.rejected, color: 'text-rose-600' },
-              { label: 'Pending 9AM', val: stats.pending, color: 'text-amber-600' },
-              { label: 'Gmail Drafts', val: stats.drafts, color: 'text-indigo-600' },
-            ].map((m) => (
-              <div
-                key={m.label}
-                className="bg-white border border-slate-200 rounded-xl px-3.5 py-3 shadow-2xs"
-              >
-                <p className="text-[11px] font-medium text-slate-500">{m.label}</p>
-                <p className={`text-lg font-display font-bold mt-0.5 ${m.color}`}>
-                  {m.val}
-                </p>
-              </div>
-            ))}
-          </div>
-
-          {/* Expandable Live Bot Monitor */}
-          {(showLogs || state?.bot?.currentJobTitle) && (
-            <div className="bg-white border border-slate-200 rounded-xl p-4 space-y-2.5 shadow-2xs">
-              <div className="flex items-center justify-between text-xs">
-                <span className="font-semibold text-slate-900 flex items-center gap-2">
-                  <span
-                    className={`w-2 h-2 rounded-full ${
-                      state?.bot?.status === 'applying'
-                        ? 'bg-emerald-500 animate-pulse'
-                        : 'bg-indigo-500'
-                    }`}
-                  />
-                  Live Bot Activity
-                </span>
-                <button
-                  onClick={() => setShowLogs((v) => !v)}
-                  className="text-slate-500 hover:text-slate-900 cursor-pointer"
+          {showLogs && state?.bot?.logs && (
+            <div className="pt-2 border-t border-slate-100 space-y-1.5 max-h-40 overflow-y-auto">
+              {state.bot.logs.map((log) => (
+                <div
+                  key={log.id}
+                  className="text-xs flex justify-between gap-3 bg-slate-50 px-3 py-1.5 rounded-lg"
                 >
-                  {showLogs ? 'Hide Logs' : 'Show Logs'}
-                </button>
-              </div>
-              {state?.bot?.currentJobTitle ? (
-                <p className="text-xs text-amber-700">
-                  Working on: <strong>{state.bot.currentJobTitle}</strong> ({state.bot.currentCompany}) — {state.bot.currentStep}
-                </p>
-              ) : (
-                <p className="text-xs text-slate-600">
-                  Latest action:{' '}
-                  <span className="font-medium text-slate-900">
-                    {state?.bot?.logs?.[0]?.action || 'Hourly 24/7 cloud scan active'}
+                  <span>
+                    <strong className="text-slate-800">{log.action}</strong>
+                    {log.company ? ` (${log.company})` : ''} —{' '}
+                    <span className="text-slate-500">{log.detail}</span>
                   </span>
-                </p>
-              )}
-              {showLogs && state?.bot?.logs && (
-                <div className="space-y-1.5 pt-1 max-h-36 overflow-y-auto">
-                  {state.bot.logs.map((log) => (
-                    <div
-                      key={log.id}
-                      className="text-[11px] flex justify-between gap-2 bg-slate-50 px-3 py-1.5 rounded-lg border border-slate-200"
-                    >
-                      <span>
-                        <strong className="text-slate-900">{log.action}</strong>{' '}
-                        {log.company ? <span className="text-indigo-600">({log.company})</span> : null}{' '}
-                        — <span className="text-slate-600">{log.detail}</span>
-                      </span>
-                      <span className="text-slate-400 shrink-0">
-                        {new Date(log.timestamp).toLocaleTimeString()}
-                      </span>
-                    </div>
-                  ))}
+                  <span className="text-slate-400 shrink-0">
+                    {new Date(log.timestamp).toLocaleTimeString()}
+                  </span>
                 </div>
-              )}
+              ))}
             </div>
           )}
+        </section>
 
-          {/* VIEW 1: KANBAN BOARD */}
-          {activeNav === 'kanban' && (
-            <div className="overflow-x-auto pb-4">
-              <div className="grid grid-cols-6 gap-3 min-w-[1140px]">
-                {KANBAN_COLUMNS.map((col) => {
-                  const colJobs = filteredJobs.filter(
-                    (j) => normalizeColumnStatus(j.status) === col.id
-                  );
-                  const isOver = dragOverCol === col.id;
-                  return (
-                    <div
-                      key={col.id}
-                      onDragOver={(e) => {
-                        e.preventDefault();
-                        setDragOverCol(col.id);
-                      }}
-                      onDragLeave={() => setDragOverCol(null)}
-                      onDrop={(e) => {
-                        e.preventDefault();
-                        setDragOverCol(null);
-                        if (draggedJobId) {
-                          handlePatchJob(
-                            draggedJobId,
-                            { status: col.id },
-                            `Moved to ${col.title}`
-                          );
-                          setDraggedJobId(null);
-                        }
-                      }}
-                      className={`bg-slate-100/80 border border-slate-200 rounded-xl p-2.5 min-h-[460px] flex flex-col gap-2.5 transition ${
-                        isOver ? 'ring-2 ring-indigo-500 bg-indigo-50/40' : ''
-                      }`}
-                    >
-                      <div className="flex items-center justify-between px-1 py-0.5">
-                        <span className="text-xs font-display font-bold text-slate-800 flex items-center gap-1.5">
-                          <span className={`w-2 h-2 rounded-full ${col.dot}`} />
-                          {col.title}
-                        </span>
-                        <span className={`text-[11px] px-2 py-0.5 rounded-full border font-mono ${col.badge}`}>
-                          {colJobs.length}
-                        </span>
-                      </div>
-
-                      <div className="space-y-2 flex-1">
-                        {colJobs.length === 0 ? (
-                          <div className="border border-dashed border-slate-300 rounded-lg p-4 text-center text-[11px] text-slate-400">
-                            Drop card here
-                          </div>
-                        ) : (
-                          colJobs.map((job) => (
-                            <div
-                              key={job.id}
-                              draggable
-                              onDragStart={() => setDraggedJobId(job.id)}
-                              onDragEnd={() => {
-                                setDraggedJobId(null);
-                                setDragOverCol(null);
-                              }}
-                              onClick={() => setSelectedJobId(job.id)}
-                              className="bg-white border border-slate-200 hover:border-indigo-400 hover:shadow-sm rounded-xl p-3 space-y-2 cursor-pointer transition group"
-                            >
-                              <div className="flex items-start justify-between gap-1">
-                                <p className="text-xs font-semibold text-slate-900 leading-snug group-hover:text-indigo-700">
-                                  {job.title}
-                                </p>
-                                <GripVertical className="w-3.5 h-3.5 text-slate-300 shrink-0 mt-0.5" />
-                              </div>
-                              <p className="text-[11px] text-slate-500 truncate">
-                                {job.company} • {job.location}
-                              </p>
-                              <div className="flex items-center justify-between text-[10px] pt-1 border-t border-slate-100">
-                                <span className="font-mono px-1.5 py-0.5 rounded bg-indigo-50 text-indigo-700 font-medium">
-                                  {job.alignment.matchScore}% match
-                                </span>
-                                {job.coldEmail.gmailDraftId ? (
-                                  <span className="text-emerald-600 font-medium flex items-center gap-1">
-                                    <CheckCircle2 className="w-3 h-3" /> Draft
-                                  </span>
-                                ) : (
-                                  <span className="text-slate-400">{job.postedAgo}</span>
-                                )}
-                              </div>
-                            </div>
-                          ))
-                        )}
-                      </div>
-                    </div>
-                  );
-                })}
-              </div>
-            </div>
-          )}
-
-          {/* VIEW 2: 9AM APPROVAL QUEUE */}
-          {activeNav === 'queue' && (
-            <div className="space-y-4">
-              <h2 className="text-base font-display font-bold text-slate-900">
-                9:00 AM Morning Approval Queue ({stats.pending})
-              </h2>
-              {filteredJobs.filter((j) =>
-                ['discovered', 'pending_approval', 'approved'].includes(j.status)
-              ).length === 0 ? (
-                <div className="bg-white border border-slate-200 rounded-xl p-8 text-center text-sm text-slate-500">
-                  All caught up! No pending approvals right now.
-                </div>
-              ) : (
-                <div className="grid md:grid-cols-2 gap-4">
-                  {filteredJobs
-                    .filter((j) =>
-                      ['discovered', 'pending_approval', 'approved'].includes(j.status)
-                    )
-                    .map((job) => (
-                      <div
-                        key={job.id}
-                        className="bg-white border border-slate-200 rounded-xl p-4 space-y-3 shadow-2xs"
-                      >
-                        <div className="flex items-start justify-between gap-2">
-                          <div>
-                            <h3 className="text-sm font-bold text-slate-900">{job.title}</h3>
-                            <p className="text-xs text-slate-500">
-                              {job.company} • {job.location}
-                            </p>
-                          </div>
-                          <span className="text-xs font-mono px-2 py-0.5 rounded bg-indigo-50 text-indigo-700">
-                            {job.alignment.matchScore}%
-                          </span>
-                        </div>
-                        <p className="text-xs text-slate-600">
-                          {job.alignment.tailoredSummary}
-                        </p>
-                        <div className="flex flex-wrap gap-2 pt-1">
-                          <button
-                            onClick={() => setSelectedJobId(job.id)}
-                            className="px-3 py-1.5 rounded-lg bg-indigo-600 text-white text-xs font-semibold cursor-pointer hover:bg-indigo-700"
-                          >
-                            Review &amp; Edit Draft
-                          </button>
-                          <button
-                            onClick={() =>
-                              handlePatchJob(
-                                job.id,
-                                { status: 'applied' },
-                                'Marked as Applied'
-                              )
-                            }
-                            className="px-3 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-medium cursor-pointer"
-                          >
-                            Mark Applied
-                          </button>
-                        </div>
-                      </div>
-                    ))}
-                </div>
-              )}
-            </div>
-          )}
-
-          {/* VIEW 3: RESUME */}
-          {activeNav === 'resume' && (
-            <form
-              onSubmit={handleSaveResume}
-              className="bg-white border border-slate-200 rounded-xl p-5 max-w-3xl space-y-4 shadow-2xs"
-            >
-              <div className="flex items-center justify-between">
-                <h2 className="text-base font-display font-bold text-slate-900">Master Resume</h2>
-                <label className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium cursor-pointer hover:bg-slate-200">
-                  <Upload className="w-3.5 h-3.5 text-indigo-600" />
-                  Upload .txt/.md
+        {/* TAB 1: OVERVIEW & TABLE */}
+        {activeTab === 'overview' && (
+          <section className="space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div className="flex flex-wrap items-center gap-2.5">
+                <div className="relative">
+                  <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
                   <input
-                    type="file"
-                    accept=".txt,.md"
-                    onChange={handleResumeFile}
-                    className="hidden"
+                    type="text"
+                    value={searchQuery}
+                    onChange={(e) => setSearchQuery(e.target.value)}
+                    placeholder="Search role, company, location..."
+                    className="bg-white border border-slate-200 rounded-lg pl-9 pr-3 py-1.5 text-xs w-64"
                   />
-                </label>
+                </div>
+                <select
+                  value={statusFilter}
+                  onChange={(e) => setStatusFilter(e.target.value as JobStatus | 'all')}
+                  className="bg-white border border-slate-200 rounded-lg px-3 py-1.5 text-xs text-slate-700"
+                >
+                  <option value="all">All Statuses</option>
+                  {Object.entries(STATUS_LABELS).map(([k, label]) => (
+                    <option key={k} value={k}>
+                      {label}
+                    </option>
+                  ))}
+                </select>
               </div>
-              <div className="grid sm:grid-cols-2 gap-3">
-                <input
-                  value={fullName}
-                  onChange={(e) => setFullName(e.target.value)}
-                  placeholder="Full Name"
-                  className="bg-slate-50 border border-slate-200 rounded-lg px-3 py-2 text-xs"
-                />
-                <input
-                  value={targetRole}
-                  onChange={(e) => setTargetRole(e.target.value)}
-                  placeholder="Target Role"
-                  className="bg-slate-50 border border-slate-200 rounded-lg px-3 py-2 text-xs"
-                />
-              </div>
-              <textarea
-                rows={10}
-                value={resumeText}
-                onChange={(e) => setResumeText(e.target.value)}
-                className="w-full bg-slate-50 border border-slate-200 rounded-lg p-3 text-xs font-mono"
-              />
               <button
-                type="submit"
-                disabled={savingResume}
-                className="px-4 py-2 rounded-lg bg-indigo-600 text-white text-xs font-semibold cursor-pointer hover:bg-indigo-700"
+                onClick={() => setShowAddJob(true)}
+                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-blue-600 text-white text-xs font-semibold hover:bg-blue-700 cursor-pointer"
               >
-                {savingResume ? 'Saving...' : 'Save Resume Profile'}
+                <Plus className="w-3.5 h-3.5" />
+                Add Job
               </button>
-            </form>
-          )}
+            </div>
 
-          {/* VIEW 4: AUTOMATION */}
-          {activeNav === 'automation' && (
-            <div className="bg-white border border-slate-200 rounded-xl p-5 max-w-2xl space-y-3 text-xs text-slate-600 shadow-2xs">
-              <h2 className="text-base font-display font-bold text-slate-900">
-                24/7 Open-Source Cloud Automation
-              </h2>
-              <p>
-                Runs every hour via GitHub Actions (<code className="text-indigo-600 font-mono">scripts/daily_job_runner.py</code>) even when your laptop is off—scanning 24h jobs, aligning your resume, and preparing Gmail drafts until you mark an <strong className="text-indigo-700">Offer</strong>.
-              </p>
-              <div className="p-3 rounded-lg bg-slate-50 border border-slate-200 text-slate-800">
-                Gmail: {state?.integrations.gmail.email} • Schedule: {state?.integrations.automation.dailyTime} ({state?.integrations.automation.timezone})
+            <div className="bg-white border border-slate-200 rounded-xl overflow-hidden">
+              <div className="overflow-x-auto">
+                <table className="w-full text-left text-xs">
+                  <thead className="bg-slate-50 border-b border-slate-200 text-slate-500 uppercase">
+                    <tr>
+                      <th className="px-4 py-3 font-semibold">Role &amp; Company</th>
+                      <th className="px-4 py-3 font-semibold">Posted</th>
+                      <th className="px-4 py-3 font-semibold">Match</th>
+                      <th className="px-4 py-3 font-semibold">Hiring Manager</th>
+                      <th className="px-4 py-3 font-semibold">Status</th>
+                      <th className="px-4 py-3 font-semibold text-right">Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-100">
+                    {filteredJobs.length === 0 ? (
+                      <tr>
+                        <td colSpan={6} className="px-4 py-8 text-center text-slate-400">
+                          No matching jobs found.
+                        </td>
+                      </tr>
+                    ) : (
+                      filteredJobs.map((job) => (
+                        <tr key={job.id} className="hover:bg-slate-50/80">
+                          <td className="px-4 py-3">
+                            <button
+                              onClick={() => setSelectedJobId(job.id)}
+                              className="font-semibold text-slate-900 hover:text-blue-600 text-left cursor-pointer"
+                            >
+                              {job.title}
+                            </button>
+                            <div className="text-slate-500 mt-0.5">
+                              {job.company} • {job.location}
+                            </div>
+                          </td>
+                          <td className="px-4 py-3 text-slate-500">{job.postedAgo}</td>
+                          <td className="px-4 py-3">
+                            <span className="font-mono px-2 py-0.5 rounded bg-slate-100 text-slate-700">
+                              {job.alignment.matchScore}%
+                            </span>
+                          </td>
+                          <td className="px-4 py-3">
+                            <div className="text-slate-800">{job.coldEmail.hiringManagerName}</div>
+                            <div className="text-slate-400">
+                              {job.coldEmail.to || 'Email not listed'}
+                            </div>
+                          </td>
+                          <td className="px-4 py-3">
+                            <select
+                              value={job.status}
+                              onChange={(e) =>
+                                handlePatchJob(
+                                  job.id,
+                                  { status: e.target.value },
+                                  `Updated to ${STATUS_LABELS[e.target.value as JobStatus]}`
+                                )
+                              }
+                              className={`px-2.5 py-1 rounded-md border font-medium ${STATUS_BADGES[job.status]}`}
+                            >
+                              {Object.entries(STATUS_LABELS).map(([k, label]) => (
+                                <option key={k} value={k}>
+                                  {label}
+                                </option>
+                              ))}
+                            </select>
+                          </td>
+                          <td className="px-4 py-3 text-right">
+                            <div className="inline-flex items-center gap-2">
+                              <button
+                                onClick={() => setSelectedJobId(job.id)}
+                                className="px-2.5 py-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium cursor-pointer"
+                              >
+                                Review
+                              </button>
+                              <a
+                                href={job.linkedinUrl}
+                                target="_blank"
+                                rel="noreferrer"
+                                className="p-1.5 rounded-md hover:bg-slate-100 text-slate-500"
+                                title="Open LinkedIn"
+                              >
+                                <ExternalLink className="w-3.5 h-3.5" />
+                              </a>
+                              <button
+                                onClick={() => handleDeleteJob(job.id)}
+                                className="p-1.5 rounded-md hover:bg-rose-50 text-slate-400 hover:text-rose-600 cursor-pointer"
+                                title="Delete"
+                              >
+                                <Trash2 className="w-3.5 h-3.5" />
+                              </button>
+                            </div>
+                          </td>
+                        </tr>
+                      ))
+                    )}
+                  </tbody>
+                </table>
               </div>
             </div>
-          )}
-        </main>
-      </div>
+          </section>
+        )}
+
+        {/* TAB 2: 9AM APPROVAL QUEUE */}
+        {activeTab === 'queue' && (
+          <section className="grid md:grid-cols-2 gap-4">
+            {filteredJobs.filter((j) =>
+              ['discovered', 'pending_approval', 'approved'].includes(j.status)
+            ).length === 0 ? (
+              <div className="md:col-span-2 bg-white border border-slate-200 rounded-xl p-8 text-center text-sm text-slate-500">
+                No jobs pending approval right now.
+              </div>
+            ) : (
+              filteredJobs
+                .filter((j) =>
+                  ['discovered', 'pending_approval', 'approved'].includes(j.status)
+                )
+                .map((job) => (
+                  <div
+                    key={job.id}
+                    className="bg-white border border-slate-200 rounded-xl p-4 space-y-3"
+                  >
+                    <div className="flex items-start justify-between gap-2">
+                      <div>
+                        <h3 className="text-sm font-bold text-slate-900">{job.title}</h3>
+                        <p className="text-xs text-slate-500">
+                          {job.company} • {job.location}
+                        </p>
+                      </div>
+                      <span className="text-xs font-mono px-2 py-0.5 rounded bg-blue-50 text-blue-700">
+                        {job.alignment.matchScore}%
+                      </span>
+                    </div>
+                    <p className="text-xs text-slate-600 leading-relaxed">
+                      {job.alignment.tailoredSummary}
+                    </p>
+                    <div className="flex flex-wrap gap-2 pt-1">
+                      <button
+                        onClick={() => setSelectedJobId(job.id)}
+                        className="px-3 py-1.5 rounded-lg bg-blue-600 text-white text-xs font-semibold cursor-pointer hover:bg-blue-700"
+                      >
+                        Review Resume &amp; Email
+                      </button>
+                      <button
+                        onClick={() =>
+                          handlePatchJob(job.id, { status: 'applied' }, 'Marked Applied')
+                        }
+                        className="px-3 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-medium cursor-pointer"
+                      >
+                        Mark Applied
+                      </button>
+                    </div>
+                  </div>
+                ))
+            )}
+          </section>
+        )}
+
+        {/* TAB 3: RESUME */}
+        {activeTab === 'resume' && (
+          <form
+            onSubmit={handleSaveResume}
+            className="bg-white border border-slate-200 rounded-xl p-5 max-w-3xl space-y-4"
+          >
+            <div className="flex items-center justify-between">
+              <h2 className="text-base font-display font-bold text-slate-900">
+                Master Resume Profile
+              </h2>
+              <label className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium cursor-pointer hover:bg-slate-200">
+                <Upload className="w-3.5 h-3.5 text-blue-600" />
+                Upload .txt/.md
+                <input
+                  type="file"
+                  accept=".txt,.md"
+                  onChange={handleResumeFile}
+                  className="hidden"
+                />
+              </label>
+            </div>
+            <div className="grid sm:grid-cols-2 gap-3">
+              <input
+                value={fullName}
+                onChange={(e) => setFullName(e.target.value)}
+                placeholder="Full Name"
+                className="bg-slate-50 border border-slate-200 rounded-lg px-3 py-2 text-xs"
+              />
+              <input
+                value={targetRole}
+                onChange={(e) => setTargetRole(e.target.value)}
+                placeholder="Target Role"
+                className="bg-slate-50 border border-slate-200 rounded-lg px-3 py-2 text-xs"
+              />
+            </div>
+            <textarea
+              rows={10}
+              value={resumeText}
+              onChange={(e) => setResumeText(e.target.value)}
+              className="w-full bg-slate-50 border border-slate-200 rounded-lg p-3 text-xs font-mono"
+            />
+            <button
+              type="submit"
+              disabled={savingResume}
+              className="px-4 py-2 rounded-lg bg-blue-600 text-white text-xs font-semibold cursor-pointer hover:bg-blue-700"
+            >
+              {savingResume ? 'Saving...' : 'Save Resume Profile'}
+            </button>
+          </form>
+        )}
+
+        {/* TAB 4: AUTOMATION */}
+        {activeTab === 'automation' && (
+          <div className="bg-white border border-slate-200 rounded-xl p-5 max-w-2xl space-y-3 text-xs text-slate-600">
+            <h2 className="text-base font-display font-bold text-slate-900">
+              24/7 Cloud Automation
+            </h2>
+            <p>
+              Runs every hour in GitHub Actions (<code className="text-blue-600 font-mono">scripts/daily_job_runner.py</code>) even when your laptop is off—scanning 24h jobs, aligning your resume, and preparing Gmail drafts until you mark an <strong className="text-slate-900">Offer</strong>.
+            </p>
+            <div className="p-3 rounded-lg bg-slate-50 border border-slate-200 text-slate-800">
+              Gmail: {state?.integrations.gmail.email} • Schedule: {state?.integrations.automation.dailyTime} ({state?.integrations.automation.timezone})
+            </div>
+          </div>
+        )}
+      </main>
 
       {/* Slide-over Job Detail Drawer */}
       {selectedJob && (
@@ -835,10 +792,10 @@ export default function App() {
         <div className="fixed inset-0 z-50 bg-slate-900/40 backdrop-blur-xs flex items-center justify-center p-4">
           <form
             onSubmit={handleAddJob}
-            className="bg-white border border-slate-200 rounded-2xl max-w-lg w-full p-5 space-y-3 shadow-xl"
+            className="bg-white border border-slate-200 rounded-xl max-w-lg w-full p-5 space-y-3 shadow-xl"
           >
             <div className="flex items-center justify-between">
-              <h3 className="text-sm font-display font-bold text-slate-900">Add Job to Board</h3>
+              <h3 className="text-sm font-display font-bold text-slate-900">Add Job</h3>
               <button
                 type="button"
                 onClick={() => setShowAddJob(false)}
@@ -909,9 +866,9 @@ export default function App() {
               </button>
               <button
                 type="submit"
-                className="px-4 py-1.5 rounded-lg bg-indigo-600 text-white text-xs font-semibold cursor-pointer hover:bg-indigo-700"
+                className="px-4 py-1.5 rounded-lg bg-blue-600 text-white text-xs font-semibold cursor-pointer hover:bg-blue-700"
               >
-                Add to Board
+                Add Job
               </button>
             </div>
           </form>
@@ -980,7 +937,7 @@ function JobDrawer({
             href={job.linkedinUrl}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-sky-50 border border-sky-200 text-sky-700 text-xs font-medium"
+            className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-blue-50 border border-blue-200 text-blue-700 text-xs font-medium"
           >
             <ExternalLink className="w-3.5 h-3.5" />
             LinkedIn Post
@@ -997,7 +954,7 @@ function JobDrawer({
         <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-2.5">
           <div className="flex items-center justify-between text-xs">
             <span className="font-semibold text-slate-900 flex items-center gap-1.5">
-              <FileText className="w-3.5 h-3.5 text-indigo-600" />
+              <FileText className="w-3.5 h-3.5 text-blue-600" />
               Resume Alignment ({job.alignment.matchScore}%)
             </span>
             <button
@@ -1039,7 +996,7 @@ function JobDrawer({
         <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-2.5">
           <div className="flex items-center justify-between text-xs">
             <span className="font-semibold text-slate-900 flex items-center gap-1.5">
-              <Mail className="w-3.5 h-3.5 text-indigo-600" />
+              <Mail className="w-3.5 h-3.5 text-blue-600" />
               Cold Email ({job.coldEmail.hiringManagerName})
             </span>
             {job.coldEmail.gmailDraftId && (
@@ -1084,7 +1041,7 @@ function JobDrawer({
                 await onPatch(job.id, { coldEmail: { to, subject, body } });
                 await onSaveGmailDraft(job.id);
               }}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-indigo-600 text-white text-xs font-semibold cursor-pointer hover:bg-indigo-700"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-blue-600 text-white text-xs font-semibold cursor-pointer hover:bg-blue-700"
             >
               <Send className="w-3.5 h-3.5" />
               Save to Gmail Drafts
