@@ -18,19 +18,19 @@
 
 @layer base {
   :root {
-    color-scheme: dark;
+    color-scheme: light;
   }
 
   html,
   body {
-    background-color: #080808;
-    color: #f7f3df;
+    background-color: #f8fafc;
+    color: #0f172a;
     overflow-x: hidden;
     font-family: var(--font-sans);
   }
 
   :focus-visible {
-    outline: 2px solid #ffd60a;
+    outline: 2px solid #4f46e5;
     outline-offset: 2px;
     border-radius: 8px;
   }

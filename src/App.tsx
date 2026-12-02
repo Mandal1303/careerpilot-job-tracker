@@ -1,7 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import {
   Activity,
-  AlertCircle,
   Briefcase,
   CalendarClock,
   Check,
@@ -28,44 +27,44 @@ type NavId = 'kanban' | 'queue' | 'resume' | 'automation';
 const KANBAN_COLUMNS: {
   id: JobStatus;
   title: string;
-  accent: string;
+  dot: string;
   badge: string;
 }[] = [
   {
     id: 'pending_approval',
     title: 'Pending 9AM',
-    accent: 'border-t-amber-400',
-    badge: 'bg-amber-500/15 text-amber-300',
+    dot: 'bg-amber-500',
+    badge: 'bg-amber-50 text-amber-700 border-amber-200',
   },
   {
     id: 'applied',
     title: 'Applied',
-    accent: 'border-t-emerald-400',
-    badge: 'bg-emerald-500/15 text-emerald-300',
+    dot: 'bg-emerald-500',
+    badge: 'bg-emerald-50 text-emerald-700 border-emerald-200',
   },
   {
     id: 'hr_action',
     title: 'HR Took Action',
-    accent: 'border-t-cyan-400',
-    badge: 'bg-cyan-500/15 text-cyan-300',
+    dot: 'bg-cyan-500',
+    badge: 'bg-cyan-50 text-cyan-700 border-cyan-200',
   },
   {
     id: 'interviewing',
     title: 'Interview',
-    accent: 'border-t-violet-400',
-    badge: 'bg-violet-500/15 text-violet-300',
+    dot: 'bg-violet-500',
+    badge: 'bg-violet-50 text-violet-700 border-violet-200',
   },
   {
     id: 'offer',
     title: 'Offer',
-    accent: 'border-t-gold',
-    badge: 'bg-gold/20 text-gold',
+    dot: 'bg-indigo-600',
+    badge: 'bg-indigo-50 text-indigo-700 border-indigo-200',
   },
   {
     id: 'rejected',
     title: 'Rejected',
-    accent: 'border-t-rose-400',
-    badge: 'bg-rose-500/15 text-rose-300',
+    dot: 'bg-rose-500',
+    badge: 'bg-rose-50 text-rose-700 border-rose-200',
   },
 ];
 
@@ -91,14 +90,12 @@ export default function App() {
   const [toast, setToast] = useState<string | null>(null);
   const [showLogs, setShowLogs] = useState(false);
 
-  // Resume form
   const [resumeName, setResumeName] = useState('');
   const [fullName, setFullName] = useState('');
   const [targetRole, setTargetRole] = useState('');
   const [resumeText, setResumeText] = useState('');
   const [savingResume, setSavingResume] = useState(false);
 
-  // Add job modal
   const [showAddJob, setShowAddJob] = useState(false);
   const [newJob, setNewJob] = useState({
     title: '',
@@ -133,8 +130,7 @@ export default function App() {
       try {
         const fallback = await fetch('./data/tracker.json');
         if (fallback.ok) {
-          const data = (await fallback.json()) as TrackerState;
-          setState(data);
+          setState((await fallback.json()) as TrackerState);
           return;
         }
       } catch {
@@ -156,7 +152,6 @@ export default function App() {
     patch: Record<string, unknown>,
     message?: string
   ) => {
-    // Optimistic local update (also works seamlessly on static GitHub Pages)
     setState((prev) => {
       if (!prev) return prev;
       return {
@@ -190,7 +185,7 @@ export default function App() {
         setState(data.state);
       }
     } catch {
-      // Static hosting mode: keep optimistic update
+      // static mode
     }
   };
 
@@ -203,7 +198,7 @@ export default function App() {
     try {
       await fetch(`/api/jobs/${id}`, { method: 'DELETE' });
     } catch {
-      // ignore in static mode
+      // static mode
     }
   };
 
@@ -336,7 +331,7 @@ export default function App() {
           }
         : prev
     );
-    notify(nextEnabled ? 'Daily 9:00 AM automation active.' : 'Automation paused.');
+    notify(nextEnabled ? '24/7 Cloud automation active.' : 'Automation paused.');
     try {
       await fetch('/api/integrations', {
         method: 'POST',
@@ -344,7 +339,7 @@ export default function App() {
         body: JSON.stringify({ automation: { enabled: nextEnabled } }),
       });
     } catch {
-      // ignore in static mode
+      // static mode
     }
   };
 
@@ -396,34 +391,34 @@ export default function App() {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-obsidian text-ivory flex items-center justify-center">
-        <RefreshCw className="w-5 h-5 animate-spin text-gold mr-2" />
-        <span className="text-sm text-sand">Loading CareerPilot Kanban...</span>
+      <div className="min-h-screen bg-slate-50 text-slate-900 flex items-center justify-center">
+        <RefreshCw className="w-5 h-5 animate-spin text-indigo-600 mr-2" />
+        <span className="text-sm text-slate-600">Loading CareerPilot...</span>
       </div>
     );
   }
 
   return (
-    <div className="min-h-screen bg-obsidian text-ivory flex flex-col md:flex-row">
+    <div className="min-h-screen bg-slate-50 text-slate-900 flex flex-col md:flex-row">
       {toast && (
-        <div className="fixed bottom-5 right-5 z-50 bg-surface2 border border-gold/40 text-ivory px-4 py-2.5 rounded-xl shadow-2xl text-xs flex items-center gap-2">
-          <Sparkles className="w-4 h-4 text-gold shrink-0" />
+        <div className="fixed bottom-5 right-5 z-50 bg-slate-900 text-white px-4 py-2.5 rounded-xl shadow-lg text-xs flex items-center gap-2">
+          <Sparkles className="w-4 h-4 text-indigo-400 shrink-0" />
           <span>{toast}</span>
         </div>
       )}
 
-      {/* Compact Left Sidebar */}
-      <aside className="w-full md:w-64 shrink-0 border-b md:border-b-0 md:border-r border-carbon bg-surface flex flex-col justify-between">
+      {/* Clean Light Left Sidebar */}
+      <aside className="w-full md:w-64 shrink-0 border-b md:border-b-0 md:border-r border-slate-200 bg-white flex flex-col justify-between">
         <div className="p-4 space-y-6">
           <div className="flex items-center gap-2.5">
-            <div className="w-9 h-9 rounded-xl bg-gold/15 border border-gold/30 flex items-center justify-center">
-              <Briefcase className="w-4 h-4 text-gold" />
+            <div className="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center shadow-xs">
+              <Briefcase className="w-4 h-4" />
             </div>
             <div>
-              <h1 className="font-display font-bold text-base leading-tight">
-                Career<span className="gold-text">Pilot</span>
+              <h1 className="font-display font-bold text-base text-slate-900 leading-tight">
+                CareerPilot
               </h1>
-              <p className="text-[11px] text-sand">Job Kanban &amp; Bot</p>
+              <p className="text-[11px] text-slate-500">Application Kanban</p>
             </div>
           </div>
 
@@ -432,7 +427,7 @@ export default function App() {
               { id: 'kanban' as NavId, label: 'Kanban Board', icon: LayoutGrid, count: stats.total },
               { id: 'queue' as NavId, label: '9AM Approval', icon: Mail, count: stats.pending },
               { id: 'resume' as NavId, label: 'Resume Profile', icon: FileText },
-              { id: 'automation' as NavId, label: 'Bot & Schedule', icon: CalendarClock },
+              { id: 'automation' as NavId, label: '24/7 Cloud Bot', icon: CalendarClock },
             ].map((item) => {
               const Icon = item.icon;
               const active = activeNav === item.id;
@@ -442,8 +437,8 @@ export default function App() {
                   onClick={() => setActiveNav(item.id)}
                   className={`flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-xs font-medium transition cursor-pointer whitespace-nowrap ${
                     active
-                      ? 'bg-gold/15 text-gold border border-gold/30'
-                      : 'text-sand hover:text-ivory hover:bg-surface2 border border-transparent'
+                      ? 'bg-indigo-50 text-indigo-700 border border-indigo-200'
+                      : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100 border border-transparent'
                   }`}
                 >
                   <span className="flex items-center gap-2">
@@ -451,7 +446,11 @@ export default function App() {
                     {item.label}
                   </span>
                   {item.count !== undefined && (
-                    <span className="px-1.5 py-0.5 rounded-md bg-obsidian text-[11px] font-mono">
+                    <span
+                      className={`px-1.5 py-0.5 rounded-md text-[11px] font-mono ${
+                        active ? 'bg-indigo-100 text-indigo-700' : 'bg-slate-100 text-slate-600'
+                      }`}
+                    >
                       {item.count}
                     </span>
                   )}
@@ -461,57 +460,57 @@ export default function App() {
           </nav>
         </div>
 
-        {/* Sidebar Footer: Integrations */}
-        <div className="hidden md:block p-4 border-t border-carbon space-y-2.5 text-[11px]">
-          <div className="flex items-center justify-between text-emerald">
-            <span className="flex items-center gap-1.5">
+        {/* Sidebar Footer */}
+        <div className="hidden md:block p-4 border-t border-slate-200 space-y-2.5 text-[11px]">
+          <div className="flex items-center justify-between text-emerald-700">
+            <span className="flex items-center gap-1.5 font-medium">
               <Mail className="w-3.5 h-3.5" /> Gmail Connected
             </span>
-            <span className="w-2 h-2 rounded-full bg-emerald" />
+            <span className="w-2 h-2 rounded-full bg-emerald-500" />
           </div>
-          <div className="flex items-center justify-between text-sky-300">
-            <span className="flex items-center gap-1.5">
+          <div className="flex items-center justify-between text-sky-700">
+            <span className="flex items-center gap-1.5 font-medium">
               <Linkedin className="w-3.5 h-3.5" /> LinkedIn Active
             </span>
-            <span className="w-2 h-2 rounded-full bg-sky-400" />
+            <span className="w-2 h-2 rounded-full bg-sky-500" />
           </div>
           <button
             onClick={handleToggleAutomation}
-            className="w-full mt-1 px-3 py-2 rounded-xl bg-obsidian border border-carbon flex items-center justify-between hover:border-gold/40 cursor-pointer"
+            className="w-full mt-1 px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between hover:border-indigo-300 cursor-pointer"
           >
-            <span className="text-sand">24/7 Cloud Cron</span>
-            <span className={state?.integrations.automation.enabled ? 'text-gold font-semibold' : 'text-zinc-500'}>
+            <span className="text-slate-600">24/7 Cloud Cron</span>
+            <span className={state?.integrations.automation.enabled ? 'text-indigo-600 font-semibold' : 'text-slate-400'}>
               {state?.integrations.automation.enabled ? 'Active' : 'Paused'}
             </span>
           </button>
         </div>
       </aside>
 
-      {/* Main Content */}
+      {/* Main Workspace */}
       <div className="flex-1 min-w-0 flex flex-col">
         {/* Top Bar */}
-        <header className="border-b border-carbon bg-surface/60 backdrop-blur px-5 py-3 flex flex-wrap items-center justify-between gap-3">
+        <header className="border-b border-slate-200 bg-white/90 backdrop-blur px-5 py-3 flex flex-wrap items-center justify-between gap-3 sticky top-0 z-20">
           <div className="relative flex-1 max-w-sm">
-            <Search className="w-4 h-4 text-sand absolute left-3 top-1/2 -translate-y-1/2" />
+            <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
             <input
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Filter roles, companies, locations..."
-              className="w-full bg-obsidian border border-carbon rounded-xl pl-9 pr-3 py-1.5 text-xs text-ivory placeholder:text-sand/60"
+              placeholder="Search roles, companies, locations..."
+              className="w-full bg-slate-50 border border-slate-200 rounded-xl pl-9 pr-3 py-1.5 text-xs text-slate-900 placeholder:text-slate-400"
             />
           </div>
           <div className="flex items-center gap-2">
             <button
               onClick={() => setShowLogs((v) => !v)}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-surface2 border border-carbon text-xs text-ivory hover:border-gold/40 cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
             >
-              <Activity className="w-3.5 h-3.5 text-emerald" />
+              <Activity className="w-3.5 h-3.5 text-emerald-600" />
               Bot: {(state?.bot?.status || 'idle').replace(/_/g, ' ')}
             </button>
             <button
               onClick={() => setShowAddJob(true)}
-              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-gold text-black text-xs font-semibold hover:bg-gold-hover cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-700 cursor-pointer shadow-xs"
             >
               <Plus className="w-3.5 h-3.5" />
               Add Job
@@ -523,18 +522,18 @@ export default function App() {
           {/* Funnel Metrics Strip */}
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
             {[
-              { label: 'Jobs Applied', val: stats.applied, color: 'text-emerald' },
-              { label: 'HR Took Action', val: stats.hrAction, color: 'text-cyan-300' },
-              { label: 'Interviews', val: `${stats.interviewing} (${stats.rate}%)`, color: 'text-violet-300' },
-              { label: 'Rejected', val: stats.rejected, color: 'text-rose-300' },
-              { label: 'Pending 9AM', val: stats.pending, color: 'text-amber-300' },
-              { label: 'Gmail Drafts', val: stats.drafts, color: 'text-sky-300' },
+              { label: 'Jobs Applied', val: stats.applied, color: 'text-emerald-600' },
+              { label: 'HR Took Action', val: stats.hrAction, color: 'text-cyan-600' },
+              { label: 'Interviews', val: `${stats.interviewing} (${stats.rate}%)`, color: 'text-violet-600' },
+              { label: 'Rejected', val: stats.rejected, color: 'text-rose-600' },
+              { label: 'Pending 9AM', val: stats.pending, color: 'text-amber-600' },
+              { label: 'Gmail Drafts', val: stats.drafts, color: 'text-indigo-600' },
             ].map((m) => (
               <div
                 key={m.label}
-                className="bg-surface border border-carbon rounded-xl px-3.5 py-2.5"
+                className="bg-white border border-slate-200 rounded-xl px-3.5 py-3 shadow-2xs"
               >
-                <p className="text-[11px] text-sand">{m.label}</p>
+                <p className="text-[11px] font-medium text-slate-500">{m.label}</p>
                 <p className={`text-lg font-display font-bold mt-0.5 ${m.color}`}>
                   {m.val}
                 </p>
@@ -544,50 +543,50 @@ export default function App() {
 
           {/* Expandable Live Bot Monitor */}
           {(showLogs || state?.bot?.currentJobTitle) && (
-            <div className="bg-surface border border-carbon rounded-xl p-4 space-y-2.5">
+            <div className="bg-white border border-slate-200 rounded-xl p-4 space-y-2.5 shadow-2xs">
               <div className="flex items-center justify-between text-xs">
-                <span className="font-semibold text-ivory flex items-center gap-2">
+                <span className="font-semibold text-slate-900 flex items-center gap-2">
                   <span
                     className={`w-2 h-2 rounded-full ${
                       state?.bot?.status === 'applying'
-                        ? 'bg-emerald animate-pulse'
-                        : 'bg-gold'
+                        ? 'bg-emerald-500 animate-pulse'
+                        : 'bg-indigo-500'
                     }`}
                   />
                   Live Bot Activity
                 </span>
                 <button
                   onClick={() => setShowLogs((v) => !v)}
-                  className="text-sand hover:text-ivory cursor-pointer"
+                  className="text-slate-500 hover:text-slate-900 cursor-pointer"
                 >
                   {showLogs ? 'Hide Logs' : 'Show Logs'}
                 </button>
               </div>
               {state?.bot?.currentJobTitle ? (
-                <p className="text-xs text-amber-300">
+                <p className="text-xs text-amber-700">
                   Working on: <strong>{state.bot.currentJobTitle}</strong> ({state.bot.currentCompany}) — {state.bot.currentStep}
                 </p>
               ) : (
-                <p className="text-xs text-sand">
-                  Bot idle — latest action:{' '}
-                  <span className="text-ivory">
-                    {state?.bot?.logs?.[0]?.action || 'Ready for next 9:00 AM IST scan'}
+                <p className="text-xs text-slate-600">
+                  Latest action:{' '}
+                  <span className="font-medium text-slate-900">
+                    {state?.bot?.logs?.[0]?.action || 'Hourly 24/7 cloud scan active'}
                   </span>
                 </p>
               )}
               {showLogs && state?.bot?.logs && (
-                <div className="space-y-1 pt-1 max-h-36 overflow-y-auto">
+                <div className="space-y-1.5 pt-1 max-h-36 overflow-y-auto">
                   {state.bot.logs.map((log) => (
                     <div
                       key={log.id}
-                      className="text-[11px] flex justify-between gap-2 bg-obsidian px-2.5 py-1.5 rounded-lg border border-carbon/70"
+                      className="text-[11px] flex justify-between gap-2 bg-slate-50 px-3 py-1.5 rounded-lg border border-slate-200"
                     >
                       <span>
-                        <strong className="text-ivory">{log.action}</strong>{' '}
-                        {log.company ? <span className="text-gold">({log.company})</span> : null}{' '}
-                        — <span className="text-sand">{log.detail}</span>
+                        <strong className="text-slate-900">{log.action}</strong>{' '}
+                        {log.company ? <span className="text-indigo-600">({log.company})</span> : null}{' '}
+                        — <span className="text-slate-600">{log.detail}</span>
                       </span>
-                      <span className="text-sand shrink-0">
+                      <span className="text-slate-400 shrink-0">
                         {new Date(log.timestamp).toLocaleTimeString()}
                       </span>
                     </div>
@@ -626,22 +625,23 @@ export default function App() {
                           setDraggedJobId(null);
                         }
                       }}
-                      className={`bg-surface/70 border border-carbon border-t-2 ${col.accent} rounded-xl p-2.5 min-h-[440px] flex flex-col gap-2.5 transition ${
-                        isOver ? 'ring-2 ring-gold/60 bg-surface2' : ''
+                      className={`bg-slate-100/80 border border-slate-200 rounded-xl p-2.5 min-h-[460px] flex flex-col gap-2.5 transition ${
+                        isOver ? 'ring-2 ring-indigo-500 bg-indigo-50/40' : ''
                       }`}
                     >
                       <div className="flex items-center justify-between px-1 py-0.5">
-                        <span className="text-xs font-display font-bold text-ivory">
+                        <span className="text-xs font-display font-bold text-slate-800 flex items-center gap-1.5">
+                          <span className={`w-2 h-2 rounded-full ${col.dot}`} />
                           {col.title}
                         </span>
-                        <span className={`text-[11px] px-2 py-0.5 rounded-full font-mono ${col.badge}`}>
+                        <span className={`text-[11px] px-2 py-0.5 rounded-full border font-mono ${col.badge}`}>
                           {colJobs.length}
                         </span>
                       </div>
 
                       <div className="space-y-2 flex-1">
                         {colJobs.length === 0 ? (
-                          <div className="border border-dashed border-carbon rounded-lg p-4 text-center text-[11px] text-sand/60">
+                          <div className="border border-dashed border-slate-300 rounded-lg p-4 text-center text-[11px] text-slate-400">
                             Drop card here
                           </div>
                         ) : (
@@ -655,27 +655,27 @@ export default function App() {
                                 setDragOverCol(null);
                               }}
                               onClick={() => setSelectedJobId(job.id)}
-                              className="bg-obsidian border border-carbon hover:border-gold/50 rounded-xl p-3 space-y-2 cursor-pointer transition group"
+                              className="bg-white border border-slate-200 hover:border-indigo-400 hover:shadow-sm rounded-xl p-3 space-y-2 cursor-pointer transition group"
                             >
                               <div className="flex items-start justify-between gap-1">
-                                <p className="text-xs font-semibold text-ivory leading-snug group-hover:text-gold">
+                                <p className="text-xs font-semibold text-slate-900 leading-snug group-hover:text-indigo-700">
                                   {job.title}
                                 </p>
-                                <GripVertical className="w-3.5 h-3.5 text-sand/40 shrink-0 mt-0.5" />
+                                <GripVertical className="w-3.5 h-3.5 text-slate-300 shrink-0 mt-0.5" />
                               </div>
-                              <p className="text-[11px] text-sand truncate">
+                              <p className="text-[11px] text-slate-500 truncate">
                                 {job.company} • {job.location}
                               </p>
-                              <div className="flex items-center justify-between text-[10px] pt-1">
-                                <span className="font-mono px-1.5 py-0.5 rounded bg-surface2 text-gold">
+                              <div className="flex items-center justify-between text-[10px] pt-1 border-t border-slate-100">
+                                <span className="font-mono px-1.5 py-0.5 rounded bg-indigo-50 text-indigo-700 font-medium">
                                   {job.alignment.matchScore}% match
                                 </span>
                                 {job.coldEmail.gmailDraftId ? (
-                                  <span className="text-emerald flex items-center gap-1">
+                                  <span className="text-emerald-600 font-medium flex items-center gap-1">
                                     <CheckCircle2 className="w-3 h-3" /> Draft
                                   </span>
                                 ) : (
-                                  <span className="text-sand">{job.postedAgo}</span>
+                                  <span className="text-slate-400">{job.postedAgo}</span>
                                 )}
                               </div>
                             </div>
@@ -692,13 +692,13 @@ export default function App() {
           {/* VIEW 2: 9AM APPROVAL QUEUE */}
           {activeNav === 'queue' && (
             <div className="space-y-4">
-              <h2 className="text-base font-display font-bold">
+              <h2 className="text-base font-display font-bold text-slate-900">
                 9:00 AM Morning Approval Queue ({stats.pending})
               </h2>
               {filteredJobs.filter((j) =>
                 ['discovered', 'pending_approval', 'approved'].includes(j.status)
               ).length === 0 ? (
-                <div className="bg-surface border border-carbon rounded-xl p-8 text-center text-sm text-sand">
+                <div className="bg-white border border-slate-200 rounded-xl p-8 text-center text-sm text-slate-500">
                   All caught up! No pending approvals right now.
                 </div>
               ) : (
@@ -710,26 +710,26 @@ export default function App() {
                     .map((job) => (
                       <div
                         key={job.id}
-                        className="bg-surface border border-carbon rounded-xl p-4 space-y-3"
+                        className="bg-white border border-slate-200 rounded-xl p-4 space-y-3 shadow-2xs"
                       >
                         <div className="flex items-start justify-between gap-2">
                           <div>
-                            <h3 className="text-sm font-bold">{job.title}</h3>
-                            <p className="text-xs text-sand">
+                            <h3 className="text-sm font-bold text-slate-900">{job.title}</h3>
+                            <p className="text-xs text-slate-500">
                               {job.company} • {job.location}
                             </p>
                           </div>
-                          <span className="text-xs font-mono px-2 py-0.5 rounded bg-gold/15 text-gold">
+                          <span className="text-xs font-mono px-2 py-0.5 rounded bg-indigo-50 text-indigo-700">
                             {job.alignment.matchScore}%
                           </span>
                         </div>
-                        <p className="text-xs text-ivory/85">
+                        <p className="text-xs text-slate-600">
                           {job.alignment.tailoredSummary}
                         </p>
                         <div className="flex flex-wrap gap-2 pt-1">
                           <button
                             onClick={() => setSelectedJobId(job.id)}
-                            className="px-3 py-1.5 rounded-lg bg-gold text-black text-xs font-semibold cursor-pointer"
+                            className="px-3 py-1.5 rounded-lg bg-indigo-600 text-white text-xs font-semibold cursor-pointer hover:bg-indigo-700"
                           >
                             Review &amp; Edit Draft
                           </button>
@@ -741,7 +741,7 @@ export default function App() {
                                 'Marked as Applied'
                               )
                             }
-                            className="px-3 py-1.5 rounded-lg bg-emerald/15 border border-emerald/30 text-emerald text-xs cursor-pointer"
+                            className="px-3 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-medium cursor-pointer"
                           >
                             Mark Applied
                           </button>
@@ -757,12 +757,12 @@ export default function App() {
           {activeNav === 'resume' && (
             <form
               onSubmit={handleSaveResume}
-              className="bg-surface border border-carbon rounded-xl p-5 max-w-3xl space-y-4"
+              className="bg-white border border-slate-200 rounded-xl p-5 max-w-3xl space-y-4 shadow-2xs"
             >
               <div className="flex items-center justify-between">
-                <h2 className="text-base font-display font-bold">Master Resume</h2>
-                <label className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-carbon text-xs cursor-pointer">
-                  <Upload className="w-3.5 h-3.5 text-gold" />
+                <h2 className="text-base font-display font-bold text-slate-900">Master Resume</h2>
+                <label className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium cursor-pointer hover:bg-slate-200">
+                  <Upload className="w-3.5 h-3.5 text-indigo-600" />
                   Upload .txt/.md
                   <input
                     type="file"
@@ -777,25 +777,25 @@ export default function App() {
                   value={fullName}
                   onChange={(e) => setFullName(e.target.value)}
                   placeholder="Full Name"
-                  className="bg-obsidian border border-carbon rounded-lg px-3 py-2 text-xs"
+                  className="bg-slate-50 border border-slate-200 rounded-lg px-3 py-2 text-xs"
                 />
                 <input
                   value={targetRole}
                   onChange={(e) => setTargetRole(e.target.value)}
                   placeholder="Target Role"
-                  className="bg-obsidian border border-carbon rounded-lg px-3 py-2 text-xs"
+                  className="bg-slate-50 border border-slate-200 rounded-lg px-3 py-2 text-xs"
                 />
               </div>
               <textarea
                 rows={10}
                 value={resumeText}
                 onChange={(e) => setResumeText(e.target.value)}
-                className="w-full bg-obsidian border border-carbon rounded-lg p-3 text-xs font-mono"
+                className="w-full bg-slate-50 border border-slate-200 rounded-lg p-3 text-xs font-mono"
               />
               <button
                 type="submit"
                 disabled={savingResume}
-                className="px-4 py-2 rounded-lg bg-gold text-black text-xs font-semibold cursor-pointer"
+                className="px-4 py-2 rounded-lg bg-indigo-600 text-white text-xs font-semibold cursor-pointer hover:bg-indigo-700"
               >
                 {savingResume ? 'Saving...' : 'Save Resume Profile'}
               </button>
@@ -804,15 +804,15 @@ export default function App() {
 
           {/* VIEW 4: AUTOMATION */}
           {activeNav === 'automation' && (
-            <div className="bg-surface border border-carbon rounded-xl p-5 max-w-2xl space-y-3 text-xs text-sand">
-              <h2 className="text-base font-display font-bold text-ivory">
-                Open-Source Cloud Automation (9:00 AM IST)
+            <div className="bg-white border border-slate-200 rounded-xl p-5 max-w-2xl space-y-3 text-xs text-slate-600 shadow-2xs">
+              <h2 className="text-base font-display font-bold text-slate-900">
+                24/7 Open-Source Cloud Automation
               </h2>
               <p>
-                Runs daily via GitHub Actions (<code className="text-gold">scripts/daily_job_runner.py</code>) even when your laptop is off—scanning 24h jobs, aligning your resume, and preparing Gmail drafts until you mark an <strong className="text-gold">Offer</strong>.
+                Runs every hour via GitHub Actions (<code className="text-indigo-600 font-mono">scripts/daily_job_runner.py</code>) even when your laptop is off—scanning 24h jobs, aligning your resume, and preparing Gmail drafts until you mark an <strong className="text-indigo-700">Offer</strong>.
               </p>
-              <div className="p-3 rounded-lg bg-obsidian border border-carbon text-ivory">
-                Gmail: {state?.integrations.gmail.email} • Schedule: {state?.integrations.automation.dailyTime} {state?.integrations.automation.timezone}
+              <div className="p-3 rounded-lg bg-slate-50 border border-slate-200 text-slate-800">
+                Gmail: {state?.integrations.gmail.email} • Schedule: {state?.integrations.automation.dailyTime} ({state?.integrations.automation.timezone})
               </div>
             </div>
           )}
@@ -832,17 +832,17 @@ export default function App() {
 
       {/* Add Job Modal */}
       {showAddJob && (
-        <div className="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div className="fixed inset-0 z-50 bg-slate-900/40 backdrop-blur-xs flex items-center justify-center p-4">
           <form
             onSubmit={handleAddJob}
-            className="bg-surface border border-carbon rounded-2xl max-w-lg w-full p-5 space-y-3"
+            className="bg-white border border-slate-200 rounded-2xl max-w-lg w-full p-5 space-y-3 shadow-xl"
           >
             <div className="flex items-center justify-between">
-              <h3 className="text-sm font-display font-bold">Add Job to Board</h3>
+              <h3 className="text-sm font-display font-bold text-slate-900">Add Job to Board</h3>
               <button
                 type="button"
                 onClick={() => setShowAddJob(false)}
-                className="text-sand hover:text-ivory cursor-pointer"
+                className="text-slate-400 hover:text-slate-700 cursor-pointer"
               >
                 <X className="w-4 h-4" />
               </button>
@@ -853,26 +853,26 @@ export default function App() {
                 placeholder="Job Title *"
                 value={newJob.title}
                 onChange={(e) => setNewJob({ ...newJob, title: e.target.value })}
-                className="bg-obsidian border border-carbon rounded-lg px-3 py-2"
+                className="bg-slate-50 border border-slate-200 rounded-lg px-3 py-2"
               />
               <input
                 required
                 placeholder="Company *"
                 value={newJob.company}
                 onChange={(e) => setNewJob({ ...newJob, company: e.target.value })}
-                className="bg-obsidian border border-carbon rounded-lg px-3 py-2"
+                className="bg-slate-50 border border-slate-200 rounded-lg px-3 py-2"
               />
               <input
                 placeholder="Location"
                 value={newJob.location}
                 onChange={(e) => setNewJob({ ...newJob, location: e.target.value })}
-                className="bg-obsidian border border-carbon rounded-lg px-3 py-2"
+                className="bg-slate-50 border border-slate-200 rounded-lg px-3 py-2"
               />
               <input
                 placeholder="LinkedIn URL"
                 value={newJob.linkedinUrl}
                 onChange={(e) => setNewJob({ ...newJob, linkedinUrl: e.target.value })}
-                className="bg-obsidian border border-carbon rounded-lg px-3 py-2"
+                className="bg-slate-50 border border-slate-200 rounded-lg px-3 py-2"
               />
               <input
                 placeholder="Hiring Manager Name"
@@ -880,7 +880,7 @@ export default function App() {
                 onChange={(e) =>
                   setNewJob({ ...newJob, hiringManagerName: e.target.value })
                 }
-                className="bg-obsidian border border-carbon rounded-lg px-3 py-2"
+                className="bg-slate-50 border border-slate-200 rounded-lg px-3 py-2"
               />
               <input
                 placeholder="Hiring Manager Email"
@@ -888,7 +888,7 @@ export default function App() {
                 onChange={(e) =>
                   setNewJob({ ...newJob, hiringManagerEmail: e.target.value })
                 }
-                className="bg-obsidian border border-carbon rounded-lg px-3 py-2"
+                className="bg-slate-50 border border-slate-200 rounded-lg px-3 py-2"
               />
             </div>
             <textarea
@@ -897,19 +897,19 @@ export default function App() {
               placeholder="Job Description *"
               value={newJob.description}
               onChange={(e) => setNewJob({ ...newJob, description: e.target.value })}
-              className="w-full bg-obsidian border border-carbon rounded-lg p-3 text-xs"
+              className="w-full bg-slate-50 border border-slate-200 rounded-lg p-3 text-xs"
             />
             <div className="flex justify-end gap-2">
               <button
                 type="button"
                 onClick={() => setShowAddJob(false)}
-                className="px-3 py-1.5 rounded-lg bg-carbon text-xs cursor-pointer"
+                className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs cursor-pointer"
               >
                 Cancel
               </button>
               <button
                 type="submit"
-                className="px-4 py-1.5 rounded-lg bg-gold text-black text-xs font-semibold cursor-pointer"
+                className="px-4 py-1.5 rounded-lg bg-indigo-600 text-white text-xs font-semibold cursor-pointer hover:bg-indigo-700"
               >
                 Add to Board
               </button>
@@ -945,18 +945,18 @@ function JobDrawer({
   }, [job]);
 
   return (
-    <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex justify-end">
-      <div className="w-full max-w-lg bg-surface border-l border-carbon h-full overflow-y-auto p-5 space-y-5">
-        <div className="flex items-start justify-between gap-3 border-b border-carbon pb-4">
+    <div className="fixed inset-0 z-50 bg-slate-900/35 backdrop-blur-xs flex justify-end">
+      <div className="w-full max-w-lg bg-white border-l border-slate-200 h-full overflow-y-auto p-5 space-y-5 shadow-2xl">
+        <div className="flex items-start justify-between gap-3 border-b border-slate-200 pb-4">
           <div>
-            <h3 className="text-base font-display font-bold">{job.title}</h3>
-            <p className="text-xs text-sand mt-0.5">
+            <h3 className="text-base font-display font-bold text-slate-900">{job.title}</h3>
+            <p className="text-xs text-slate-500 mt-0.5">
               {job.company} • {job.location} • {job.postedAgo}
             </p>
           </div>
           <button
             onClick={onClose}
-            className="p-1.5 rounded-lg hover:bg-carbon text-sand hover:text-ivory cursor-pointer"
+            className="p-1.5 rounded-lg hover:bg-slate-100 text-slate-400 hover:text-slate-700 cursor-pointer"
           >
             <X className="w-4 h-4" />
           </button>
@@ -968,7 +968,7 @@ function JobDrawer({
             onChange={(e) =>
               onPatch(job.id, { status: e.target.value }, 'Stage updated')
             }
-            className="bg-obsidian border border-carbon rounded-lg px-3 py-1.5 text-xs text-ivory"
+            className="bg-slate-50 border border-slate-200 rounded-lg px-3 py-1.5 text-xs text-slate-800"
           >
             {Object.entries(STATUS_LABELS).map(([k, label]) => (
               <option key={k} value={k}>
@@ -980,25 +980,24 @@ function JobDrawer({
             href={job.linkedinUrl}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-sky-500/15 border border-sky-500/30 text-sky-300 text-xs"
+            className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-sky-50 border border-sky-200 text-sky-700 text-xs font-medium"
           >
             <ExternalLink className="w-3.5 h-3.5" />
             LinkedIn Post
           </a>
           <button
             onClick={() => onDelete(job.id)}
-            className="ml-auto inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg hover:bg-rose-500/20 text-rose-300 text-xs cursor-pointer"
+            className="ml-auto inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg hover:bg-rose-50 text-rose-600 text-xs cursor-pointer"
           >
             <Trash2 className="w-3.5 h-3.5" />
             Delete
           </button>
         </div>
 
-        {/* Resume Alignment */}
-        <div className="bg-obsidian border border-carbon rounded-xl p-4 space-y-2.5">
+        <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-2.5">
           <div className="flex items-center justify-between text-xs">
-            <span className="font-semibold flex items-center gap-1.5">
-              <FileText className="w-3.5 h-3.5 text-gold" />
+            <span className="font-semibold text-slate-900 flex items-center gap-1.5">
+              <FileText className="w-3.5 h-3.5 text-indigo-600" />
               Resume Alignment ({job.alignment.matchScore}%)
             </span>
             <button
@@ -1009,7 +1008,7 @@ function JobDrawer({
                   'Resume alignment approved'
                 )
               }
-              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-emerald/15 text-emerald cursor-pointer"
+              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-emerald-50 border border-emerald-200 text-emerald-700 cursor-pointer"
             >
               <Check className="w-3 h-3" />
               {job.alignment.approvalStatus === 'approved' ? 'Approved' : 'Approve'}
@@ -1020,32 +1019,31 @@ function JobDrawer({
               {job.alignment.missingKeywords.map((kw) => (
                 <span
                   key={kw}
-                  className="text-[10px] px-2 py-0.5 rounded bg-amber-500/15 text-amber-300"
+                  className="text-[10px] px-2 py-0.5 rounded bg-amber-50 border border-amber-200 text-amber-700"
                 >
                   Gap: {kw}
                 </span>
               ))}
             </div>
           )}
-          <p className="text-xs text-ivory/90 leading-relaxed">
+          <p className="text-xs text-slate-700 leading-relaxed">
             {job.alignment.tailoredSummary}
           </p>
-          <ul className="space-y-1 text-xs text-sand list-disc list-inside">
+          <ul className="space-y-1 text-xs text-slate-600 list-disc list-inside">
             {job.alignment.tailoredBullets.map((b, i) => (
               <li key={i}>{b}</li>
             ))}
           </ul>
         </div>
 
-        {/* Cold Email */}
-        <div className="bg-obsidian border border-carbon rounded-xl p-4 space-y-2.5">
+        <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-2.5">
           <div className="flex items-center justify-between text-xs">
-            <span className="font-semibold flex items-center gap-1.5">
-              <Mail className="w-3.5 h-3.5 text-gold" />
+            <span className="font-semibold text-slate-900 flex items-center gap-1.5">
+              <Mail className="w-3.5 h-3.5 text-indigo-600" />
               Cold Email ({job.coldEmail.hiringManagerName})
             </span>
             {job.coldEmail.gmailDraftId && (
-              <span className="text-emerald flex items-center gap-1">
+              <span className="text-emerald-700 font-medium flex items-center gap-1">
                 <CheckCircle2 className="w-3.5 h-3.5" /> In Gmail
               </span>
             )}
@@ -1054,19 +1052,19 @@ function JobDrawer({
             value={to}
             onChange={(e) => setTo(e.target.value)}
             placeholder="Hiring manager email"
-            className="w-full bg-surface border border-carbon rounded-lg px-2.5 py-1.5 text-xs"
+            className="w-full bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 text-xs"
           />
           <input
             value={subject}
             onChange={(e) => setSubject(e.target.value)}
             placeholder="Subject"
-            className="w-full bg-surface border border-carbon rounded-lg px-2.5 py-1.5 text-xs"
+            className="w-full bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 text-xs"
           />
           <textarea
             rows={5}
             value={body}
             onChange={(e) => setBody(e.target.value)}
-            className="w-full bg-surface border border-carbon rounded-lg p-2.5 text-xs leading-relaxed"
+            className="w-full bg-white border border-slate-200 rounded-lg p-2.5 text-xs leading-relaxed"
           />
           <div className="flex flex-wrap gap-2">
             <button
@@ -1077,7 +1075,7 @@ function JobDrawer({
                   'Cold email approved'
                 )
               }
-              className="px-3 py-1.5 rounded-lg bg-emerald/15 border border-emerald/30 text-emerald text-xs cursor-pointer"
+              className="px-3 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-medium cursor-pointer"
             >
               Approve Email
             </button>
@@ -1086,7 +1084,7 @@ function JobDrawer({
                 await onPatch(job.id, { coldEmail: { to, subject, body } });
                 await onSaveGmailDraft(job.id);
               }}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gold text-black text-xs font-semibold cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-indigo-600 text-white text-xs font-semibold cursor-pointer hover:bg-indigo-700"
             >
               <Send className="w-3.5 h-3.5" />
               Save to Gmail Drafts
