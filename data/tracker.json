@@ -41,26 +41,151 @@
     "updatedAt": "2026-12-03T20:50:00+05:30"
   },
   "bot": {
-    "status": "scanning",
-    "currentJobTitle": "Fresh 24h LinkedIn + Hunter.io Scan",
-    "currentCompany": "Starting fresh pipeline",
-    "currentStep": "Scanning last 24h jobs & resolving hiring emails",
+    "status": "idle",
+    "currentJobTitle": null,
+    "currentCompany": null,
+    "currentStep": null,
     "currentUrl": null,
     "blockerMessage": null,
-    "updatedAt": "2026-12-03T20:50:00+05:30",
+    "updatedAt": "2026-12-03T21:00:15+05:30",
     "logs": [
       {
-        "id": "log_reset",
-        "timestamp": "2026-12-03T20:50:00+05:30",
-        "action": "Fresh Reset",
-        "jobTitle": "Cleared previous jobs",
-        "company": "CareerPilot",
-        "status": "running",
-        "detail": "Cleared all old entries; starting fresh 24h scan, Easy Apply, and Hunter.io email drafting."
+        "id": "log_easy_3",
+        "timestamp": "2026-12-03T21:00:15+05:30",
+        "action": "3 Easy Apply Submitted",
+        "jobTitle": "Papigen, altx forms, BitwellForge",
+        "company": "LinkedIn 24h Scan",
+        "status": "completed",
+        "detail": "Submitted 3 Easy Apply applications and verified confirmation on all 3."
+      },
+      {
+        "id": "log_cloud_23",
+        "timestamp": "2026-12-03T20:54:00+05:30",
+        "action": "24/7 Cloud Scan + Hunter.io + 5 Gmail Drafts",
+        "jobTitle": "23 jobs found, 14 emails resolved",
+        "company": "CBOSIT, Talentgigs, Ascendion, Synoris, Deloitte",
+        "status": "completed",
+        "detail": "Created 5 Gmail drafts in mandalritik3421@gmail.com."
       }
     ]
   },
   "jobs": [
+    {
+      "id": "li_4497112261",
+      "title": "Business Analyst (Level 1)",
+      "company": "Papigen",
+      "location": "India (Remote)",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-03T21:00:15+05:30",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4497112261/",
+      "easyApply": true,
+      "description": "BRD/FRD/Agile Business Analyst role.",
+      "status": "applied",
+      "alignment": {
+        "matchScore": 88,
+        "alignedSkills": [
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "UAT Planning & Execution",
+          "Business Analysis"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst with 3+ years authoring BRDs/FRDs and leading Agile UAT.",
+        "tailoredBullets": [
+          "Submitted via LinkedIn Easy Apply with Ritik_Mandal_Business_Analyst_Resume.pdf."
+        ],
+        "approvalStatus": "approved"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Papigen Hiring Team",
+        "hiringManagerTitle": "Recruiting",
+        "emailSource": "Submitted via LinkedIn Easy Apply",
+        "subject": "Business Analyst (Level 1) at Papigen — Ritik Mandal",
+        "body": "Hi Papigen Team,\n\nI just applied for the Business Analyst (Level 1) role and wanted to share my background in BRDs/FRDs, SQL, and SaaS UAT.\n\nBest regards,\nRitik Mandal",
+        "approvalStatus": "pending"
+      },
+      "notes": "Easy Apply submitted & verified.",
+      "createdAt": "2026-12-03T21:00:15+05:30",
+      "updatedAt": "2026-12-03T21:00:15+05:30"
+    },
+    {
+      "id": "li_4497135438",
+      "title": "Product Adoption Associate (Testing, Presales & Onboarding)",
+      "company": "altx forms",
+      "location": "Greater Bengaluru Area (On-site)",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-03T21:00:15+05:30",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4497135438/",
+      "easyApply": true,
+      "description": "SaaS product testing, onboarding, presales, SQL/API/low-code.",
+      "status": "applied",
+      "alignment": {
+        "matchScore": 91,
+        "alignedSkills": [
+          "SaaS Implementation",
+          "SQL",
+          "API Integrations",
+          "UAT Planning & Execution"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "SaaS Implementation & Onboarding specialist with 3+ years in SQL, API integrations, presales demos, and UAT.",
+        "tailoredBullets": [
+          "Submitted via LinkedIn Easy Apply with Ritik_Mandal_Business_Analyst_Resume.pdf."
+        ],
+        "approvalStatus": "approved"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Narendra Rao A",
+        "hiringManagerTitle": "Founder CEO, altx forms",
+        "emailSource": "LinkedIn Job Poster (linkedin.com/in/narenrao99)",
+        "subject": "Product Adoption Associate at altx forms — Ritik Mandal",
+        "body": "Hi Narendra,\n\nI just applied for the Product Adoption Associate role at altx forms. With 3+ years leading SaaS onboarding, presales demos, SQL/API integrations, and UAT at HirePro and Aveenya, I would love to connect.\n\nBest regards,\nRitik Mandal",
+        "approvalStatus": "pending"
+      },
+      "notes": "Easy Apply submitted & verified.",
+      "createdAt": "2026-12-03T21:00:15+05:30",
+      "updatedAt": "2026-12-03T21:00:15+05:30"
+    },
+    {
+      "id": "li_4497187768",
+      "title": "Associate",
+      "company": "BitwellForge",
+      "location": "India (Remote)",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-03T21:00:15+05:30",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4497187768/",
+      "easyApply": true,
+      "description": "B2B/SaaS business process analysis, client documentation, and implementation planning.",
+      "status": "applied",
+      "alignment": {
+        "matchScore": 86,
+        "alignedSkills": [
+          "Business Analysis",
+          "SaaS Implementation",
+          "Requirement Gathering"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "B2B/SaaS Business Analyst & Implementation Associate with 3+ years in client documentation and delivery.",
+        "tailoredBullets": [
+          "Submitted via LinkedIn Easy Apply with Ritik_Mandal_Business_Analyst_Resume.pdf."
+        ],
+        "approvalStatus": "approved"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "BitwellForge Hiring Team",
+        "hiringManagerTitle": "Recruiting",
+        "emailSource": "Submitted via LinkedIn Easy Apply",
+        "subject": "Associate at BitwellForge — Ritik Mandal",
+        "body": "Hi BitwellForge Team,\n\nI just applied for the Associate role and wanted to connect regarding my B2B SaaS process analysis and implementation experience.\n\nBest regards,\nRitik Mandal",
+        "approvalStatus": "pending"
+      },
+      "notes": "Easy Apply submitted & verified.",
+      "createdAt": "2026-12-03T21:00:15+05:30",
+      "updatedAt": "2026-12-03T21:00:15+05:30"
+    },
     {
       "id": "job_1796311361_22",
       "title": "Customer Experience Manager",
