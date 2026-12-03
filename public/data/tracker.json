@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-03T15:21:46.138178+00:00"
+      "lastRunAt": "2026-12-03T16:58:42.574976+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,130 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1796317129_2",
+      "title": "Associate Customer Application Engineer (.NET, SQL, C#)",
+      "company": "Ivalua",
+      "location": "Pune Division, Maharashtra, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-03T16:58:42.574976+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4498135616",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Customer Application Engineer (.NET, SQL, C#) at Ivalua.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Ivalua's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "ado@ivalua.com",
+        "hiringManagerName": "Ann Do",
+        "hiringManagerTitle": "Ivalua Recruiting",
+        "emailSource": "Hunter.io Domain Search (Free Tier)",
+        "subject": "Associate Customer Application Engineer (.NET, SQL, C#) at Ivalua — Ritik Mandal",
+        "body": "Hi Ivalua Hiring Team,\n\nI saw your recent Associate Customer Application Engineer (.NET, SQL, C#) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-03T16:58:42.574976+00:00",
+      "updatedAt": "2026-12-03T16:58:42.574976+00:00"
+    },
+    {
+      "id": "job_1796317129_1",
+      "title": "HRMS Implementation Support - Fresher",
+      "company": "CollectivWork",
+      "location": "Dehradun, Uttarakhand, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-03T16:58:42.574976+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4497191211",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for HRMS Implementation Support - Fresher at CollectivWork.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to CollectivWork's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "CollectivWork Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "HRMS Implementation Support - Fresher at CollectivWork — Ritik Mandal",
+        "body": "Hi CollectivWork Hiring Team,\n\nI saw your recent HRMS Implementation Support - Fresher opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-03T16:58:42.574976+00:00",
+      "updatedAt": "2026-12-03T16:58:42.574976+00:00"
+    },
+    {
+      "id": "job_1796317125_0",
+      "title": "Tech Center Associate",
+      "company": "JPMorganChase",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-03T16:58:42.574976+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=bacaae26ec7d64eb",
+      "easyApply": false,
+      "description": "**JOB DESCRIPTION**  \n  \n  \n\nMake your mark strengthening a global technology community—deliver high-impact programs, sharpen execution, and grow through senior stakeholder partnership.\n\nAs a Tech Center Associate at JPMorgan Chase in Global Technology Centers, you help plan and execute local programs, events, and initiatives that strengthen the technology community and drive operational excellence. You partner with the Technology Center Manager, Technology Center Lead, and program pillar leads to shape strategy, manage cadence and budgets, and streamline execution. You deliver clear, executive-ready communications that amplify outcomes, reinforce values, and elevate the Technology Centers' impact across regions and strategic locations.\n\n**Job Responsibilities:**\n\n* Support the Technology Center leadership team in delivering firm-wide and location-specific programs, including planning, risk and issue tracking, and stakeholder status reporting.\n* Coordinate leadership and program forums by creating agendas, preparing materials, driving follow-ups, and tracking actions to closure.\n* Maintain the operating cadence and calendar for Technology Center initiatives and leadership routines.\n* Sequence events and milestones to avoid overlap and optimize participation across initiatives.\n* Monitor key location metrics and surface data-driven opportunities to advance the Technology Center strategy.\n* Craft compelling presentations and leadership updates, including new program proposals, progress updates, and outcomes reporting.\n* Deliver timely, consistent, audience-appropriate communications for initiatives, programs, and events across channels.\n* Identify suitable volunteers and manage participant engagement to ensure smooth end-to-end event logistics.\n* Track local budgets with the Technology Center Manager by supporting forecasting, spend management, and financial reviews.\n* Resolve issues and conflicts across initiatives by escalating appropriately, evaluating options, and supporting implementation of agreed solutions.\n* Standardize templates, processes, and artifacts to improve consistency and repeatability across programs and pillars.\n\n**Required qualifications, skills, and capabilities:**\n\n* Hold a bachelor's degree or equivalent experience.\n* Demonstrate problem-solving and conflict resolution skills, including the ability to navigate ambiguity and drive outcomes.\n* Lead program coordination activities, including planning, prioritizing, organizing multiple pa",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 51,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Agile",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Tech Center Associate at JPMorganChase.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to JPMorganChase's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "JPMorganChase Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Tech Center Associate at JPMorganChase — Ritik Mandal",
+        "body": "Hi JPMorganChase Hiring Team,\n\nI saw your recent Tech Center Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-03T16:58:42.574976+00:00",
+      "updatedAt": "2026-12-03T16:58:42.574976+00:00"
+    },
     {
       "id": "li_4497112261",
       "title": "Business Analyst (Level 1)",
