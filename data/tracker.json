@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-05T01:28:53.360649+00:00"
+      "lastRunAt": "2026-12-05T10:00:06.314255+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,133 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1796464810_2",
+      "title": "Associate Financial Analyst, Client Onboarding - India",
+      "company": "Ascensus",
+      "location": "TS, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-05T10:00:06.314255+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=04669e90c6c00207",
+      "easyApply": false,
+      "description": "**Role Description** :\n\n* Supporting client onboarding processes to ensure key deliverables are met.\n* Participate in client and financial professional meetings pertaining plans. Assist with conversion and translation of financial and demographic data to ensure accurate and timely Relius Admin or ASC system set-up, workflow, reconciling of plan assets and ensuring information is sent to finance in a timely manner.\n* Check and validate the documents which is required to setup Plan into Admins system.\n* Setting up the Plans into Various Admin system as per Process Requirement\n* Completing the Axis setup once plan sync is completed at Axis.\n\n**Job responsibilities:**\n\n* Setting up the plan shell in different admins system as per Plan document.\n* Provides clear communication regarding the roles of everyone involved in the onboarding process.\n* Collaborates with team members to continuously improve implementation processes.\n* Coordinates with the client and advisor to review all onboarding documents are to facilitate the installation of the plan.\n* Consistently updates workflow system or status report to keep all parties informed of onboarding activities and progress.\n\n**Education and experience:**\n\n* Graduate / Postgraduate in Finance/Accounting background\n* 6 to 24 months experience in BFSI preferred\n* Proven track record of working effectively in flexible work environment in a result-oriented approach\n* Prior Experience in 401(k) Retirements Plans Loans and Distributions will be an added advantage\n\n**Skill Requirement:**\n\n* Graduate, preferable from commerce background (not mandatory)\n* Experience in the US retirement industry for 0 to 2 years (not mandatory)\n* Open core Night shifts based on business requirements\n* Good verbal & written communication skills\n* Good typing skill and attention to detail.\n* Good time management skills\n* Ability work independently.\n* Familiarity MS-Office software applications, including Excel & Word\n\n*Be aware of employment fraud. All email communications from Ascensus or its hiring managers originate from @ascensus.com or @futureplan.com email addresses. We will never ask you for payment or require you to purchase any equipment. If you are suspicious or unsure about validity of a job posting, we strongly encourage you to apply directly through our website.*",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Financial Analyst, Client Onboarding - India at Ascensus.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Ascensus's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "jose.gamboa@ascensus.com",
+        "hiringManagerName": "Jose Gamboa",
+        "hiringManagerTitle": "Ascensus Recruiting",
+        "emailSource": "Hunter.io Domain Search (Free Tier)",
+        "subject": "Associate Financial Analyst, Client Onboarding - India at Ascensus — Ritik Mandal",
+        "body": "Hi Ascensus Hiring Team,\n\nI saw your recent Associate Financial Analyst, Client Onboarding - India opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-05T10:00:06.314255+00:00",
+      "updatedAt": "2026-12-05T10:00:06.314255+00:00"
+    },
+    {
+      "id": "job_1796464809_1",
+      "title": "Data Analyst / Data Business Analyst",
+      "company": "DataArt",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-05T10:00:06.314255+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=bd09510c62f807ef",
+      "easyApply": false,
+      "description": "Client: Our client is a leading international financial services organization and a key participant in global capital markets.\n\n  \n\n* Position overview: We are seeking a Data Analyst / Data Business Analyst in Chennai, Bengaluru, or Gurugram to lead data understanding, requirements definition, and end-to-end traceability for our lending data platforms. Collaborating with Product, SMEs, Architects, and Engineers, you will convert lending KPIs and use cases into clear data requirements, profile and validate source data, establish data quality (DQ) and entity matching rules, and maintain full lineage from business requirements to downstream products.\n\n  \n\n* Technology stack: Modern Cloud / Fintech Stack: Snowflake, Databricks, dbt, Amazon S3, Apache Iceberg, Apache Kafka, Fivetran, Soda, Great Expectations, Atlan, OpenMetadata, Looker, Tableau, Jira, Confluence, Excel.\n\n* Enterprise Banking / NBFC Stack: Oracle, Microsoft SQL Server, Teradata, Informatica, Talend, Hadoop, Amazon S3, Apache Hive, Collibra, Alation, Power BI, Tableau, Jira, Confluence, Excel.\n\n  \n\n* Responsibilities: Translate lending use cases and KPIs into detailed data requirements and maintain a Requirements Traceability Matrix (RTM) that connects business requirements, data elements, source systems, and data products.\n\n* Identify and analyze relevant datasets, tables, columns, and events. Profile source data to understand distributions, detect null values and anomalies, and maintain a comprehensive source inventory.\n\n* Define and standardize business terms, metrics, and entity identifiers. Conduct data gap analyses to assess alignment with business KPIs and product objectives.\n\n* Develop data quality, matching, and reconciliation rules. Create and maintain source to target mappings to support accurate and consistent data transformations.\n\n* Collaborate closely with Product Managers, Subject Matter Experts, Architects, and Data Engineers to align on data definitions, resolve discrepancies, and maintain project documentation in Jira and Confluence.\n\n  \n\n* Requirements: Strong proficiency in SQL, with hands on experience in data profiling, data analysis, and working with relational databases, data warehouses, and data lake environments.\n\n* Experience gathering and analyzing business and data requirements, performing data mapping, conducting data quality assessments, reconciling data across systems, and managing metadata and data lineage.\n\n* Understanding of lending domain concepts, products, ",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "SQL",
+          "Data Mapping"
+        ],
+        "missingKeywords": [
+          "Jira",
+          "Confluence",
+          "API",
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, Data Mapping, tailored for Data Analyst / Data Business Analyst at DataArt.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to DataArt's requirements.",
+          "Highlighted hands-on delivery in SQL, Data Mapping through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "denis.baranov@dataart.com",
+        "hiringManagerName": "Denis Baranov",
+        "hiringManagerTitle": "DataArt Recruiting",
+        "emailSource": "Hunter.io Domain Search (Free Tier)",
+        "subject": "Data Analyst / Data Business Analyst at DataArt — Ritik Mandal",
+        "body": "Hi DataArt Hiring Team,\n\nI saw your recent Data Analyst / Data Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL, Data Mapping), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-05T10:00:06.314255+00:00",
+      "updatedAt": "2026-12-05T10:00:06.314255+00:00"
+    },
+    {
+      "id": "job_1796464808_0",
+      "title": "Business analysis",
+      "company": "DBA TECH PVT LTD",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-05T10:00:06.314255+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=18858ff0968f1a6f",
+      "easyApply": false,
+      "description": "Job Description – Business Analyst Department We are looking for motivated and responsible candidates to join our Business Analyst Department. The role involves analyzing business data, preparing reports, monitoring business performance, identifying trends, and supporting management in decision-making. Candidates will also be responsible for collecting and organizing data, understanding business requirements, coordinating with different departments, tracking daily business activities, and suggesting improvements to business processes. Good communication, analytical thinking, problem-solving, teamwork, time management, and basic computer knowledge are preferred. Freshers and experienced candidates are welcome to apply.\n\nAge limit 19 to 25 only\n\nPay: ₹25,000.00 - ₹50,000.00 per month\n\nBenefits:\n\n* Flexible schedule\n* Food provided\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business analysis at DBA TECH PVT LTD.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to DBA TECH PVT LTD's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "DBA TECH PVT LTD Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business analysis at DBA TECH PVT LTD — Ritik Mandal",
+        "body": "Hi DBA TECH PVT LTD Hiring Team,\n\nI saw your recent Business analysis opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-05T10:00:06.314255+00:00",
+      "updatedAt": "2026-12-05T10:00:06.314255+00:00"
+    },
     {
       "id": "job_1796434141_11",
       "title": "Senior Associate - HighRadius",
