@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-04T18:36:01.128859+00:00"
+      "lastRunAt": "2026-12-05T01:28:53.360649+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,494 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1796434141_11",
+      "title": "Senior Associate - HighRadius",
+      "company": "Riveron India",
+      "location": "Pune Division, Maharashtra, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-05T01:28:53.360649+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4472561143",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Senior Associate - HighRadius at Riveron India.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Riveron India's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Riveron India Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Senior Associate - HighRadius at Riveron India — Ritik Mandal",
+        "body": "Hi Riveron India Hiring Team,\n\nI saw your recent Senior Associate - HighRadius opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-05T01:28:53.360649+00:00",
+      "updatedAt": "2026-12-05T01:28:53.360649+00:00"
+    },
+    {
+      "id": "job_1796434139_10",
+      "title": "Associate Consultant - ORC Supply Chain Proc-Plan",
+      "company": "Argano",
+      "location": "Hyderabad, Telangana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-05T01:28:53.360649+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4488522093",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Consultant - ORC Supply Chain Proc-Plan at Argano.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Argano's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "kyle.priest@argano.com",
+        "hiringManagerName": "Kyle Priest",
+        "hiringManagerTitle": "Argano Recruiting",
+        "emailSource": "Hunter.io Domain Search (Free Tier)",
+        "subject": "Associate Consultant - ORC Supply Chain Proc-Plan at Argano — Ritik Mandal",
+        "body": "Hi Argano Hiring Team,\n\nI saw your recent Associate Consultant - ORC Supply Chain Proc-Plan opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-05T01:28:53.360649+00:00",
+      "updatedAt": "2026-12-05T01:28:53.360649+00:00"
+    },
+    {
+      "id": "job_1796434139_9",
+      "title": "Associate Consultant - ORC Supply Chain Execution",
+      "company": "Argano",
+      "location": "Hyderabad, Telangana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-05T01:28:53.360649+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4488505732",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Consultant - ORC Supply Chain Execution at Argano.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Argano's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "kyle.priest@argano.com",
+        "hiringManagerName": "Kyle Priest",
+        "hiringManagerTitle": "Argano Recruiting",
+        "emailSource": "Hunter.io Domain Search (Free Tier)",
+        "subject": "Associate Consultant - ORC Supply Chain Execution at Argano — Ritik Mandal",
+        "body": "Hi Argano Hiring Team,\n\nI saw your recent Associate Consultant - ORC Supply Chain Execution opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-05T01:28:53.360649+00:00",
+      "updatedAt": "2026-12-05T01:28:53.360649+00:00"
+    },
+    {
+      "id": "job_1796434139_8",
+      "title": "Shared Services Associate. Client Segments. Associate, Wealth Management",
+      "company": "Morgan Stanley",
+      "location": "Mumbai, Maharashtra, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-05T01:28:53.360649+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4497520418",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Shared Services Associate. Client Segments. Associate, Wealth Management at Morgan Stanley.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Morgan Stanley's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "vanessa.dsouza@morganstanley.com",
+        "hiringManagerName": "Vanessa Dsouza",
+        "hiringManagerTitle": "Morgan Stanley Recruiting",
+        "emailSource": "Hunter.io Domain Search (Free Tier)",
+        "subject": "Shared Services Associate. Client Segments. Associate, Wealth Management at Morgan Stanley — Ritik Mandal",
+        "body": "Hi Morgan Stanley Hiring Team,\n\nI saw your recent Shared Services Associate. Client Segments. Associate, Wealth Management opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-05T01:28:53.360649+00:00",
+      "updatedAt": "2026-12-05T01:28:53.360649+00:00"
+    },
+    {
+      "id": "job_1796434138_7",
+      "title": "Workday HCM- Associate 2",
+      "company": "PwC Acceleration Center India",
+      "location": "Hyderabad, Telangana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-05T01:28:53.360649+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4488923777",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Workday HCM- Associate 2 at PwC Acceleration Center India.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to PwC Acceleration Center India's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "PwC Acceleration Center India Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Workday HCM- Associate 2 at PwC Acceleration Center India — Ritik Mandal",
+        "body": "Hi PwC Acceleration Center India Hiring Team,\n\nI saw your recent Workday HCM- Associate 2 opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-05T01:28:53.360649+00:00",
+      "updatedAt": "2026-12-05T01:28:53.360649+00:00"
+    },
+    {
+      "id": "job_1796434137_6",
+      "title": "Shared Services Associate. Client Segments. Associate, Wealth Management",
+      "company": "Morgan Stanley",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-05T01:28:53.360649+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=6285b1a8ffefbb70",
+      "easyApply": false,
+      "description": "**Description - External**\n\nWe know a lot about investing and are certain there's no better investment a company can make than in its employees. People don't just drive a company; they are the company. So when people work at their best, companies do too. Morgan Stanley at Work, a division of Morgan Stanley Wealth Management, provides workplace financial solutions that build employee financial confidence, foster loyalty and help our corporate clients attract and retain top talent. Our end-to-end offering spans Equity, Financial Wellness and Retirement Solutions. Plus, we provide all employees with Financial Empowerment, so they have the knowledge, tools and support needed to make the most of their workplace financial benefits.\n\n  \n  \n\nWhat you'll be part of - our Morgan Stanley at Work culture:\n\nAt Morgan Stanley at Work, we walk the talk. We have created a place for our employees to learn, achieve and grow - a place for people to build a career where you can thrive both personally and professionally. We are passionate about exceeding our clients' expectations and helping them succeed. We are fearless in taking on new challenges that deliver exceptional results. We believe amazing things can happen when we work together in an environment where everybody has a true sense of belonging and their ideas are heard.\n\nWe value differences and are committed to providing a work environment where our people can do their best work. We look for people who are problem solvers, empathetic listeners, team players and inclusive leaders. We are committed to your growth and development, and your entire employee experience. We recognize that our people and culture are the keys to our success. We invite you to explore how you can be an integral part of our team.\n\nWithin Morgan Stanley at Work Shareworks and Equity Edge Online (EEO) are key offerings within our Equity Solutions pillar. These offerings combine cutting-edge technology, outstanding client service, streamlined administration, and global plan management.\n\n  \n  \n\nThe Onboarding Data Architect Team provides key private and public client support in Onboarding, UAT, etc on both Shareworks and Equity Edge Online, critical function support for equity administration, data and automation, and subject matter expertise in the respective areas.\n\n  \n  \n\n**Project Specialist role:**\n\nThe Project Specialist will play a pivotal role in the Onboarding Data Architect Team. The role is responsible for managing end-to-end projects for ",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 51,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "API",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Shared Services Associate. Client Segments. Associate, Wealth Management at Morgan Stanley.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Morgan Stanley's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "vanessa.dsouza@morganstanley.com",
+        "hiringManagerName": "Vanessa Dsouza",
+        "hiringManagerTitle": "Morgan Stanley Recruiting",
+        "emailSource": "Hunter.io Domain Search (Free Tier)",
+        "subject": "Shared Services Associate. Client Segments. Associate, Wealth Management at Morgan Stanley — Ritik Mandal",
+        "body": "Hi Morgan Stanley Hiring Team,\n\nI saw your recent Shared Services Associate. Client Segments. Associate, Wealth Management opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-05T01:28:53.360649+00:00",
+      "updatedAt": "2026-12-05T01:28:53.360649+00:00"
+    },
+    {
+      "id": "job_1796434137_5",
+      "title": "Global Regulatory Submission Publishing Associate, Regulatory Affairs Documentation",
+      "company": "Novartis",
+      "location": "TS, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-05T01:28:53.360649+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=45919760fa8d7dd5",
+      "easyApply": false,
+      "description": "### **Summary**\n\n* An individual contributor position in Development Regulatory Affairs Operations accountable for all publishing, verification, dispatch, and coordination of HA compliant, worldwide regulatory submissions in support of NVS global product portfolios. The role translates regulatory strategy into executable submission plans and combines advanced regulatory orchestration, compliance and information-management support with accountability for operational submission plan, compiling, publishing, validating, and dispatching compliant worldwide submissions in eCTD, other electronic and non-electronic formats\n\nEnsures a controlled documentation system, record retention, and information services including electronic records retention processes in accordance with regulatory requirements. Ensures compliance to the requirements from regulatory agencies. Maintains the technical and non-technical documentation change system. Assures procedures are in place to classify and maintain records. Interprets & enforces all documentation formatting, standards, policies, and operating procedure requirements. May identify submission components, communicate documentation standards and coordinate assembly of regulatory dossiers. May analyze and evaluate data, extract pertinent information, prepare information abstracts and executive summaries of material searched. May maintain extensive knowledge of product information and continuous contacts with local, regional, and divisional customers.\n\n### **About the Role**\n\n**Major accountabilities:**\n\n* Responsible for electronically preparing, publishing, quality reviews, validation (using eCTD validator tool), and dispatch activities related to regulatory submissions (e.g., INDs, BLAs/NDAs, MAAs, HA AtoQs, Global Labeling, Annual Reports, etc.).\n* Produce high quality, HA compliant submission outputs in varying formats (eCTD, NeeS and Paper) in adherence to assigned timelines and in compliance with worldwide HA requirements (US, EU, LACan, Most of World).\n* Partners with Operations Submission Managers and a publishing team located in multiple regions across the globe (e.g., US, EU, UK and India) and actively functions in a global capacity.\n* Liaises /collaborates with cross functional team members and document authors (e.g., Project Management, Clinical, Nonclinical, CMC, Safety and Quality functions) to achieve timely dispatch of high-quality submissions.\n* Work closely with the RA Operations Global Submission Managers ( GRS",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "ATS"
+        ],
+        "missingKeywords": [
+          "UAT"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in ATS, tailored for Global Regulatory Submission Publishing Associate, Regulatory Affairs Documentation at Novartis.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Novartis's requirements.",
+          "Highlighted hands-on delivery in ATS through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "diversityandincl.india@novartis.com",
+        "hiringManagerName": "Novartis Hiring Team",
+        "hiringManagerTitle": "Novartis Recruiting",
+        "emailSource": "Found in job description",
+        "subject": "Global Regulatory Submission Publishing Associate, Regulatory Affairs Documentation at Novartis — Ritik Mandal",
+        "body": "Hi Novartis Hiring Team,\n\nI saw your recent Global Regulatory Submission Publishing Associate, Regulatory Affairs Documentation opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (ATS), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-05T01:28:53.360649+00:00",
+      "updatedAt": "2026-12-05T01:28:53.360649+00:00"
+    },
+    {
+      "id": "job_1796434137_4",
+      "title": "Senior Specialist - Package Implementation",
+      "company": "LTM Limited",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-05T01:28:53.360649+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=ef2d4f69dda0f951",
+      "easyApply": false,
+      "description": "**Role description**\n\nAbout the position\n\nDFL Digital Finance Layer is the Global SAP S4HANA Central Finance system used today for reporting and analysis purposes gathering data in real time from different source ERPs both former Federated ERPs and nonFed ERPs SAP and nonSAP\n\nFor the nonSAP source ERPs we use a product called Syniti to replicate data in real time to DFL\n\nWe are looking for a technical profile to take in charge the responsibility of securing permanent availability and the right level of support of the Syniti solution\n\nWhat will you do\n\nTake full ownership of the Syniti solution\n\nResponsible for the Syniti configuration\n\nAnalyze design and implement changes in Syniti\n\nMonitor proper real time replication\n\nSupport projects to integrate other sources to DFL using Syniti\n\nBe part of the DFL Team within Schneider Digital Enterprise IT\n\nRequired skills\n\nHigh skills on SQL and SSMS\n\nExperience on ETL tools\n\nKnowledge of SAP Data Services\n\nCertified in BackOffice Associates Data Migration and ETL Tools Syniti ADM qSuite Data Staging Warehouse DataGarageEZMap Data Dialysis BDCdirect Data Profiler Data Construction Server dDup SourceTrack CranPort\n\nBasic knowledge of SAP Finance and Controlling modules\n\nExperience on data migration projects\n\nExperience\n\n10 years\n\n **Skills**\n\n**Mandatory Skills :** Central Finance\n\n **About LTM**  \nLTM is an AI-centric global technology services company and the Business Creativity partner to the world’s largest and most disruptive enterprises. We bring human insights and intelligent systems together to help clients create greater value at the intersection of technology and domain expertise. Our capabilities span integrated operations, transformation, and business AI — enabling new ways of working, new productivity paradigms, and new roads to value. Together with over 87,000 employees across 40 countries and our global network of partners, LTM — a Larsen & Toubro company — owns business outcomes for our clients, helping them not just outperform the market, but to Outcreate it. Please also note that neither LTM nor any of its authorized recruitment agencies/partners charge any candidate registration fee or any other fees from talent (candidates) towards appearing for an interview or securing employment/internship. Candidates shall be solely responsible for verifying the credentials of any agency/consultant that claims to be working with LTM for recruitment. Please note that anyone who relies on the representations made",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 66,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Senior Specialist - Package Implementation at LTM Limited.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to LTM Limited's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "adriana.robertson@ltm.es",
+        "hiringManagerName": "Adriana Robertson",
+        "hiringManagerTitle": "LTM Limited Recruiting",
+        "emailSource": "Hunter.io Domain Search (Free Tier)",
+        "subject": "Senior Specialist - Package Implementation at LTM Limited — Ritik Mandal",
+        "body": "Hi LTM Limited Hiring Team,\n\nI saw your recent Senior Specialist - Package Implementation opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-05T01:28:53.360649+00:00",
+      "updatedAt": "2026-12-05T01:28:53.360649+00:00"
+    },
+    {
+      "id": "job_1796434136_3",
+      "title": "Associate Principal - Package Implementation",
+      "company": "LTM Limited",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-05T01:28:53.360649+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=d17a6a71724131e1",
+      "easyApply": false,
+      "description": "**Role description**\n\nRole Title  \n  \nExperience- 8- 12  \nLocation- Bangalore\n\nDigitalization IT Business Analyst I4H\n\n**Experience in the Automotive or Manufacturing industry.**\n\n  \n\n**Mechanical or Industrial Engineering background, complemented by solid SAP knowledge.**\n\nPurpose and content of the role\n\nPurpose to ensure that GTOs IM Hosakote operation is supported with Digitalization IT solutions that enable IM Hosakote to meet its short and long term targets\n\nThis is done by connecting the business Subject Matter Experts of the plant with the team responsible for Customer DIT solutions ensuring the these solutions fully support the business processes of the plant\n\n**The key competences for this role are -**\n\nA good understanding of the manufacturing domain\n\nThe ability to quickly understand the Customer business processes\n\nA strong ability to describe these processes the alternatives the pros cons\n\nA strong ability to identify and connect the requirements of these processes with the capabilities offered or to be developed by the MTMNG solutions\n\nA rigorous and analytical mindset\n\nKnowledge on SAP and mapping business processes in Material management warehouse management and production planning modules is a must\n\n**Responsibilities Main tasks -**\n\nThe role requires a highly professional Digitalization and IT person with a global mindset and with ability to demonstrate a balance between clear strategic direction insightful operational decision making and ability to execute successful supporting development activities\n\nAs the work for IM requires involvement of many different units it is essential to have capacity to cooperate in an efficient way\n\nExperience from working with leanagile concepts in order to drive efficiency and maximize value for the business is of value\n\nProvide advisory support to stakeholders to gather and identify their needs and problems and explain how MTMNG address them\n\nInteract with MTM-NG Solution experts to identify the gaps and agree about required evolution of the MTMNG\n\nParticipate in the local validation of the MTM-NG local setup as well as new releases\n\nInteract with factory users to collect expectations and understanding of the operational context\n\nFollow up with factory users the actual usage of the MTMNG solution over time and adherence to the defined business processes\n\nAssist stakeholders to build a roadmap of the digital transformation projects implement valuable pieces of work in a logical sequence and ensure that t",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Agile",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Principal - Package Implementation at LTM Limited.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to LTM Limited's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "adriana.robertson@ltm.es",
+        "hiringManagerName": "Adriana Robertson",
+        "hiringManagerTitle": "LTM Limited Recruiting",
+        "emailSource": "Hunter.io Domain Search (Free Tier)",
+        "subject": "Associate Principal - Package Implementation at LTM Limited — Ritik Mandal",
+        "body": "Hi LTM Limited Hiring Team,\n\nI saw your recent Associate Principal - Package Implementation opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-05T01:28:53.360649+00:00",
+      "updatedAt": "2026-12-05T01:28:53.360649+00:00"
+    },
+    {
+      "id": "job_1796434136_2",
+      "title": "Associate, Advisory Services, South Asia",
+      "company": "Women's World Banking",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-05T01:28:53.360649+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=d688d9951f2a6555",
+      "easyApply": false,
+      "description": "**Reports to:** Sr. Relationship Manager, South Asia\n\n**Classification:** Full-time\n\n**Location:** Mumbai, India\n\n**Start Date:** Immediate\n\n**Position Summary**\n--------------------\n\nWomen’s World Banking is looking for a team member to join a forward thinking, cross-functional, high-performing, collaborative team focused on delivering innovative customer experiences, banking services and products, that create business and customer value to serve low-income women.\n\nThe Associate will use data, insights and market intelligence to design customer-centric outreach and engagement solutions that solve financial inclusion problems for low income women in India.\n\nThe ideal candidate has experience in working with low-income/ rural customers in financial services, and related service industries. Must be a strong candidate for driving projects on ground, with ability to engage and influence stakeholders and propose new ideas for ways of improving reach and engagement of financial inclusion solutions in India. Projects may vary in number, size and complexity.\n\n**Roles and Responsibilities**\n------------------------------\n\nDesign of Financial Solutions in the space of savings, micro-credit, micro-insurance, digital financial services, or last mile solutions for low income women that are viable and scalable for Financial Service Providers:\n\n* Establish relationships and collaborate with cross-functional teams to understand business and customer needs, continually enhance project processes, service offering and delivery for partners.\n* Identify, scope and find implementation paths for needed product and/or customer experience enhancements.\n* Develop business cases for new products and product enhancements to enable prioritization and justify investments into new and existing products.\n\nUse Market and Customer Insights to develop perspective on trends, customer problems and business challenges.\n\n* + Develop research-based perspective on financial products for low-income women - the current context, challenges for women, trends and solutions for increasing financial inclusion of women in this sector.\n  + Conduct industry assessments that provide detailed insights into the competitive landscape and best practices; Collect and analyze complex data in the sector that can help define solutions.\n  + Analyze data, understand customer and channel behavior to suggest interventions and suitable actions. Track and analyze customer engagement key metrics across various aspects of ",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "API"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate, Advisory Services, South Asia at Women's World Banking.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Women's World Banking's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "ja@womensworldbanking.org",
+        "hiringManagerName": "Justin Archer",
+        "hiringManagerTitle": "Women's World Banking Recruiting",
+        "emailSource": "Hunter.io Domain Search (Free Tier)",
+        "subject": "Associate, Advisory Services, South Asia at Women's World Banking — Ritik Mandal",
+        "body": "Hi Women's World Banking Hiring Team,\n\nI saw your recent Associate, Advisory Services, South Asia opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-05T01:28:53.360649+00:00",
+      "updatedAt": "2026-12-05T01:28:53.360649+00:00"
+    },
+    {
+      "id": "job_1796434135_1",
+      "title": "Volody - Business Analyst",
+      "company": "Volody",
+      "location": "Mumbai Metropolitan Region",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-05T01:28:53.360649+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4498844412",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Volody - Business Analyst at Volody.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Volody's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "dinesh@volody.com",
+        "hiringManagerName": "Dinesh Sharma",
+        "hiringManagerTitle": "Volody Recruiting",
+        "emailSource": "Hunter.io Domain Search (Free Tier)",
+        "subject": "Volody - Business Analyst at Volody — Ritik Mandal",
+        "body": "Hi Volody Hiring Team,\n\nI saw your recent Volody - Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-05T01:28:53.360649+00:00",
+      "updatedAt": "2026-12-05T01:28:53.360649+00:00"
+    },
+    {
+      "id": "job_1796434134_0",
+      "title": "Business Analyst - Sales",
+      "company": "Apple",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-05T01:28:53.360649+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=d6bcc79a24f7ec87",
+      "easyApply": false,
+      "description": "Summary\n  \n  \nA unique opportunity exists for an outstanding candidate to join us in our Bangalore office as part of the India Sales Organisation, as Business Analyst for the Wireless Chains Route-to-Market (RTM). This role will report into the Wireless Chains RTM Lead and work closely with Account Leads, Account Executives and Area Sales Managers. The role will also a play pivotal collaborative role in working closely with central cross-functional partners such as Finance, Affordability , SAI function, LOB Product Managers & DG team. You will drive the analytical backbone of the Wireless Chains business. That includes sales performance, store productivity and partner health across iPhone, Mac, iPad, Watch and AirPods. You will turn complex, multi-source data into clear insights and recommendations for the Sales team and channel partners. The role needs someone who can build the big picture and zoom in on the details. The candidate should be comfortable moving between partner-level strategy and store-level execution.\n  \n  \nDescription\n  \n  \nOwn the analytical and planning engine for the Wireless Chains business, partnering with the Account Leads, Account Executives and Area Sales Managers to turn data into clear actions that grow Apple’s business across the channel. Build and run the business update cadence covering performance analytics, learnings and growth levers, so leadership and partners have a single, trusted view of the business. Lead the Annual and Quarterly planning exercise, including internal Business Reviews and stock planning. Partner with Sales Finance and Sales Planning & Operations to keep plans aligned and numbers reconciled. Own the Dashboards & Analytics suite, including the Weekly Sales Review and Sales trends. Prepare WSR data and analyse the resulting action plans. Track POS-level trends, productivity dashboard, NSO pipeline, trade-in and affordability trends, and deliver analytics for festive and NPI periods. Drive Performance & KPI Management: build and maintain the Balanced Scorecard at RTM, AE and ASM levels, track RTM growth lever progress and prepare business review data for partner and internal reviews. Support channel expansion by analysing and tracking program expansion, POS expansion, and advocacy program expansion. Develop and deliver executive presentations, and work with cross-functional and Central teams to share insights and align on priorities. Use data to spot trends and problem statements early, and recommend practi",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst - Sales at Apple.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Apple's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "isabel@apple.com",
+        "hiringManagerName": "Bella Dcruz",
+        "hiringManagerTitle": "Apple Recruiting",
+        "emailSource": "Hunter.io Domain Search (Free Tier)",
+        "subject": "Business Analyst - Sales at Apple — Ritik Mandal",
+        "body": "Hi Apple Hiring Team,\n\nI saw your recent Business Analyst - Sales opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-05T01:28:53.360649+00:00",
+      "updatedAt": "2026-12-05T01:28:53.360649+00:00"
+    },
     {
       "id": "job_1796409370_11",
       "title": "IN_Associate_SAP FICO_Enterprise Apps SAP_Advisory_Mumbai",
