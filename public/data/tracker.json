@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-06T00:42:40.786333+00:00"
+      "lastRunAt": "2026-12-06T08:26:08.929538+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,245 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1796545573_5",
+      "title": "Senior Associate, Cyber Technology Consulting",
+      "company": "Kroll",
+      "location": "Bengaluru, Karnataka, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-06T08:26:08.929538+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4480098138",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Senior Associate, Cyber Technology Consulting at Kroll.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Kroll's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "melissa.sadler@kroll.com",
+        "hiringManagerName": "Melissa Sadler",
+        "hiringManagerTitle": "Kroll Recruiting",
+        "emailSource": "Hunter.io Domain Search (Free Tier)",
+        "subject": "Senior Associate, Cyber Technology Consulting at Kroll — Ritik Mandal",
+        "body": "Hi Kroll Hiring Team,\n\nI saw your recent Senior Associate, Cyber Technology Consulting opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-06T08:26:08.929538+00:00",
+      "updatedAt": "2026-12-06T08:26:08.929538+00:00"
+    },
+    {
+      "id": "job_1796545572_4",
+      "title": "Founders office",
+      "company": "Thermistance Technologies Pvt. Ltd",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-06T08:26:08.929538+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=9afb2385d5d63abb",
+      "easyApply": false,
+      "description": "**1. Key Roles & Responsibilities**\n\n**A. Strategic Planning & Execution**\n\n* Work closely with the Founder to understand business priorities and strategic objectives.\n* Convert strategic goals into actionable plans, timelines and measurable deliverables.\n* Track progress of key strategic projects and business initiatives.\n* Identify execution gaps, bottlenecks and areas requiring management intervention.\n* Prepare periodic business performance reports and management dashboards.\n* Support the development and implementation of annual and quarterly business plans.\n\n**B. Business Operations & Coordination**\n\n* Coordinate with department heads, including R&D, Engineering, Production, Quality, Sales, Finance and HR.\n* Monitor departmental targets, KPIs and project milestones.\n* Follow up on critical assignments and ensure timely closure.\n* Facilitate cross-functional meetings and maintain action trackers.\n* Escalate operational challenges and unresolved issues to the Founder.\n* Support process improvement and organizational efficiency initiatives.\n\n**C. Business Development & Market Research**\n\n* Conduct market research, competitor analysis and industry benchmarking.\n* Identify potential business opportunities, strategic partnerships and new markets.\n* Support business expansion strategies and commercialization initiatives.\n* Prepare business presentations, proposals and management reports.\n* Track industry developments in thermal management, electronics cooling, AI infrastructure, EVs and data centres.\n\n**D. Project Management & Special Initiatives**\n\n* Independently coordinate special projects assigned by the Founder.\n* Define project timelines, responsibilities and deliverables.\n* Monitor project progress and ensure accountability among stakeholders.\n* Prepare project status reports and highlight deviations.\n* Drive time-sensitive and confidential management initiatives.\n\n**E. Management Reporting & MIS**\n\n* Prepare weekly and monthly management reports.\n* Develop dashboards to track business performance and organizational KPIs.\n* Consolidate information from various departments.\n* Analyse operational data and highlight trends, risks and improvement opportunities.\n* Maintain important management documents, presentations and business records.\n\n**F. Administrative & Governance Support**\n\n* Coordinate management meetings, board meetings and strategic reviews.\n* Prepare meeting agendas, minutes of meetings and action plans.\n* Ensure timely follow-up on important",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for Founders office at Thermistance Technologies Pvt. Ltd.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Thermistance Technologies Pvt. Ltd's requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Thermistance Technologies Pvt. Ltd Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Founders office at Thermistance Technologies Pvt. Ltd — Ritik Mandal",
+        "body": "Hi Thermistance Technologies Pvt. Ltd Hiring Team,\n\nI saw your recent Founders office opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-06T08:26:08.929538+00:00",
+      "updatedAt": "2026-12-06T08:26:08.929538+00:00"
+    },
+    {
+      "id": "job_1796545571_3",
+      "title": "Associate Project Manager",
+      "company": "Bosch",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-06T08:26:08.929538+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=429de2c5d6ed8162",
+      "easyApply": false,
+      "description": "**Company Description**\n\n**Bosch Global Software Technologies Private Limited** is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it’s the largest software development center of Bosch, outside Germany, indicating that it is the Technology Powerhouse of Bosch in India with a global footprint and presence in the US, Europe and the Asia Pacific region.\n\n **Job Description**\n\n**Roles & Responsibilities :**  \nBGSW is looking for an experienced Project Manager with expertise in managing Operations phase of Advanced Metering Infrastructure (AMI) projects. This role is crucial for ensuring the seamless delivery of BOSCH’s advanced metering infrastructure (AMI) solutions into utility environments. The ideal candidate should have a reasonable understanding of DLMS/COSEM, Smart Metering Standard IS16444, IS15959 part 2 & 3, RF communication, Cellular, and hands-on experience in similar projects including integrations across the eco system.\n\nAccountable for overall operations for AMI project\n\n* Responsible for managing all stakeholders such as customer, vendor, partners etc.\n* responsible for reporting to Program Manager, and Senior management, review with leadership\n* Responsible for all operational deliverables of the project\n* Responsible for day in day out operations of the project\n* Responsible for the successful execution of SAT\n* Responsible for critical operational tasks of Billing inputs, RC/DC, handling DISCOM queries across systems and processes\n* Contribute to business process analysis and design, deployment planning and execution, training development, and delivery activities.\n* Interface with internal and client team members to complete project activities and required deliverables.\n\nDevelop expertise related to the utility industry and the BOSCH solution.\n\n  \n  \n**Qualifications**\n\n**Qualifications**\n\n**Educational qualification:**\n\nMandatory - B.Tech / MCA or related Education\n\nPreferred - Project management certifications / ITIL\n\n**Experience :**\n\nTotal IT experience required is 8+ years, Minimum 5+ years of experience in AMI / Smart Metering Domain\n\n**Mandatory/requires Skills :**  \nWorking experience of AMI components such as HES, MDM, WFM and knowledge of Cloud/Security, Smart meter etc.\n\n* IT Experience - Software life cycle, Development, implementation\n* Experience in AMI Operations at Clie",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 72,
+        "alignedSkills": [
+          "SQL",
+          "LMS"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, LMS, tailored for Associate Project Manager at Bosch.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Bosch's requirements.",
+          "Highlighted hands-on delivery in SQL, LMS through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "david.cook@bosch.com",
+        "hiringManagerName": "David Cook",
+        "hiringManagerTitle": "Bosch Recruiting",
+        "emailSource": "Hunter.io Domain Search (Free Tier)",
+        "subject": "Associate Project Manager at Bosch — Ritik Mandal",
+        "body": "Hi Bosch Hiring Team,\n\nI saw your recent Associate Project Manager opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL, LMS), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-06T08:26:08.929538+00:00",
+      "updatedAt": "2026-12-06T08:26:08.929538+00:00"
+    },
+    {
+      "id": "job_1796545570_2",
+      "title": "Associate Implementation Specialist - ServiceNow (SDA)",
+      "company": "Microland",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-06T08:26:08.929538+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=75e13e9abb50f2d1",
+      "easyApply": false,
+      "description": "Job Description:\n\nWe are seeking an experienced ServiceNow Implementation Specialist to design, develop, implement, and support ServiceNow solutions across multiple modules. The ideal candidate will have strong expertise in ServiceNow platform development, integrations, workflow automation, and ITSM best practices, with the ability to lead end-to-end implementations and collaborate with business stakeholders. The role involves configuration, customization, integration, and building workflows to support business processes across ITSM and other ServiceNow modules\n  \n  \nKey Responsibilities\n  \nServiceNow Development and Customization\n  \nDesign, develop, configure, and customize ServiceNow applications and modules.\n  \nBuild and maintain Business Rules, Client Scripts, UI Policies, UI Actions, Script Includes, ACLs, and Catalog Items.\n  \nDevelop and manage Service Catalog workflows and request fulfillment processes.\n  \nCreate and maintain custom applications using App Engine Studio and ServiceNow Studio.\n  \nImplement Flow Designer, IntegrationHub, and Automation Engine solutions.\n  \n  \nImplementation and Solution Design\n  \nLead end-to-end ServiceNow implementation projects.\n  \nGather business requirements and translate them into scalable ServiceNow solutions.\n  \nConduct workshops with stakeholders to define requirements and solution architecture.\n  \nPrepare technical design documents, solution blueprints, and deployment plans.\n  \nEnsure alignment with ServiceNow best practices and governance.\n  \n  \nIntegration and Automation\n  \nDevelop integrations using REST, SOAP, MID Server, and IntegrationHub.\n  \nIntegrate ServiceNow with Microsoft, Azure, Active Directory, SCCM, monitoring, HR, and third-party platforms.\n  \nDesign and implement automated workflows to improve operational efficiency.\n  \nTroubleshoot and resolve integration issues.\n  \n  \nPlatform Administration and Support\n  \nPerform platform upgrades and patch management.\n  \nMonitor system performance and optimize platform configurations.\n  \nSupport user acceptance testing (UAT), production deployments, and post-implementation support.\n  \nEnsure platform security, compliance, and data integrity.\n  \n  \nLeadership and Collaboration\n  \nMentor junior developers and administrators.\n  \nParticipate in code reviews and establish development standards.\n  \nWork closely with project managers, architects, business analysts, and stakeholders.\n  \nProvide effort estimation and technical leadership during project delivery.\n",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "JavaScript"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "API"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in JavaScript, tailored for Associate Implementation Specialist - ServiceNow (SDA) at Microland.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Microland's requirements.",
+          "Highlighted hands-on delivery in JavaScript through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "ajith.nair@microland.com",
+        "hiringManagerName": "Ajith Nair",
+        "hiringManagerTitle": "Microland Recruiting",
+        "emailSource": "Hunter.io Domain Search (Free Tier)",
+        "subject": "Associate Implementation Specialist - ServiceNow (SDA) at Microland — Ritik Mandal",
+        "body": "Hi Microland Hiring Team,\n\nI saw your recent Associate Implementation Specialist - ServiceNow (SDA) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (JavaScript), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-06T08:26:08.929538+00:00",
+      "updatedAt": "2026-12-06T08:26:08.929538+00:00"
+    },
+    {
+      "id": "job_1796545570_1",
+      "title": "Technology Business Management (TBM) Analyst",
+      "company": "Blackbaud",
+      "location": "TS, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-06T08:26:08.929538+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=32fe3bfeb93331d3",
+      "easyApply": false,
+      "description": "TBM\\_Analyst\\_Job\\_Description.docx\n\nStay up to date on everything Blackbaud, follow us on Linkedin, X, Instagram, Facebook and YouTube\n\nBlackbaud powers social impact through purpose‑driven technology and responsible AI. Guided by our *Intelligence for Good®* vision, we’re building a culture where innovation, trust, and human expertise come together to help organizations make a greater difference in the world.\n\nBlackbaud is proud to be an equal opportunity employer and is committed to maintaining an inclusive work environment. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity or expression, sexual orientation, national origin, physical or mental disability, age, or veteran status or any other basis protected by federal, state, or local law.",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Technology Business Management (TBM) Analyst at Blackbaud.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Blackbaud's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "harvie.pascale@blackbaud.com",
+        "hiringManagerName": "Pascale Harvie",
+        "hiringManagerTitle": "Blackbaud Recruiting",
+        "emailSource": "Hunter.io Domain Search (Free Tier)",
+        "subject": "Technology Business Management (TBM) Analyst at Blackbaud — Ritik Mandal",
+        "body": "Hi Blackbaud Hiring Team,\n\nI saw your recent Technology Business Management (TBM) Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-06T08:26:08.929538+00:00",
+      "updatedAt": "2026-12-06T08:26:08.929538+00:00"
+    },
+    {
+      "id": "job_1796545569_0",
+      "title": "Business Analyst",
+      "company": "INFOWISE",
+      "location": "KL, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-06T08:26:08.929538+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=d9430052798f08e1",
+      "easyApply": false,
+      "description": "We are looking for a responsible and motivated individual with strong management and organizational skills. The role involves promoting our application, handling daily tasks, coordinating promotional activities, and managing assigned responsibilities efficiently. The candidate should have good communication skills, a proactive attitude, and the ability to work independently while meeting organizational goals.\n\nPay: ₹19,000.00 - ₹40,000.00 per month\n\nBenefits:\n\n* Flexible schedule\n* Food provided\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst at INFOWISE.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to INFOWISE's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "eh@infowise.dk",
+        "hiringManagerName": "Emil Harder",
+        "hiringManagerTitle": "INFOWISE Recruiting",
+        "emailSource": "Hunter.io Domain Search (Free Tier)",
+        "subject": "Business Analyst at INFOWISE — Ritik Mandal",
+        "body": "Hi INFOWISE Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-06T08:26:08.929538+00:00",
+      "updatedAt": "2026-12-06T08:26:08.929538+00:00"
+    },
     {
       "id": "job_1796517765_5",
       "title": "Securities Services -Complex Assets Client Change - Associate",
