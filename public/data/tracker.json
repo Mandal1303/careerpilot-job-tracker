@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-06T17:36:11.264846+00:00"
+      "lastRunAt": "2026-12-06T23:48:07.680743+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,214 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1796600908_4",
+      "title": "Implementation Consultant - North America Shift - Bengaluru",
+      "company": "Allegis Global Solutions",
+      "location": "Bengaluru, Karnataka, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-06T23:48:07.680743+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4498142420",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Implementation Consultant - North America Shift - Bengaluru at Allegis Global Solutions.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Allegis Global Solutions's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Allegis Global Solutions Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Implementation Consultant - North America Shift - Bengaluru at Allegis Global Solutions — Ritik Mandal",
+        "body": "Hi Allegis Global Solutions Hiring Team,\n\nI saw your recent Implementation Consultant - North America Shift - Bengaluru opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-06T23:48:07.680743+00:00",
+      "updatedAt": "2026-12-06T23:48:07.680743+00:00"
+    },
+    {
+      "id": "job_1796600904_3",
+      "title": "Office Administrator",
+      "company": "Ikan career builders",
+      "location": "KL, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-06T23:48:07.680743+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=ac8dec7faec375f6",
+      "easyApply": false,
+      "description": "JOB DESCRIPTIONEXECUTIVE SENIOR OFFICE ADMINISTRATOR –\n\n**Company:** Emmar Associates  \n**Department:** Administration & Management  \n**Position:** Executive Office Administrator  \n**Reporting To:** Managing Director  \n**Work Location:** Emmar Associates Office\n\n1. JOB OBJECTIVE\n\nTo assist the Managing Director in managing the day-to-day operations of Emmar Associates, coordinating employees and departments, implementing management instructions, monitoring work progress and ensuring the smooth, disciplined and efficient functioning of the organisation.\n\nThe selected candidate will act as the primary administrative coordination point on behalf of the Managing Director and ensure that routine management responsibilities are properly executed without requiring the Managing Director's constant involvement.\n\n2. KEY ROLES & RESPONSIBILITIES\n\n**A. Management Assistance & Coordination**\n\n* Execute instructions and assignments given by the Managing Director.\n* Coordinate with department heads and ensure timely implementation of management decisions.\n* Follow up on pending assignments and report delays or non-compliance.\n* Maintain a tracker of important tasks, commitments and pending matters.\n* Handle routine administrative matters on behalf of the Managing Director within delegated authority.\n* Bring important issues, complaints and decisions requiring approval to the Managing Director's attention.\n\n**B. Staff Management & Coordination**\n\n* Monitor daily staff attendance, punctuality and office discipline.\n* Ensure employees submit daily work reports and maintain proper work records.\n* Coordinate daily morning meetings and work allocation.\n* Monitor whether employees are completing their assigned responsibilities.\n* Follow up with department heads regarding pending work and client commitments.\n* Coordinate leave requests, staff movements and other employee-related activities.\n* Monitor employee productivity and report recurring performance issues to management.\n\n**C. Employee Administration & Development**\n\n* Coordinate recruitment, interview scheduling, candidate communication and employee onboarding.\n* Maintain employee personal files, attendance records, leave records and employment documentation.\n* Communicate office rules, company policies and management instructions to employees.\n* Coordinate employee performance reviews, target monitoring and evaluations.\n* Identify performance gaps and report them to the Managing Director.\n* Organise staff training, orient",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Office Administrator at Ikan career builders.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Ikan career builders's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Ikan career builders Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Office Administrator at Ikan career builders — Ritik Mandal",
+        "body": "Hi Ikan career builders Hiring Team,\n\nI saw your recent Office Administrator opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-06T23:48:07.680743+00:00",
+      "updatedAt": "2026-12-06T23:48:07.680743+00:00"
+    },
+    {
+      "id": "job_1796600903_2",
+      "title": "Associate Director | Sales Alliance | Ahmedabad | NAT:Clients",
+      "company": "Deloitte",
+      "location": "GJ, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-06T23:48:07.680743+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=b73b5c35e68097c8",
+      "easyApply": false,
+      "description": "**Position Title**\n\n**Associate Director - SAP Sales**\n\n**Location**\n\nIndia (Preferred: Bengaluru, Mumbai, Delhi NCR, Hyderabad, Pune, Chennai)\n\n**Service Line**\n\nConsulting | Enterprise Technology & Performance (ET&P) | SAP Practice\n\n**Position Summary**\n\nDeloitte is seeking a high-performing and results-oriented **Associate Director - SAP Sales** to drive strategic SAP-related business growth across key industry sectors. The role will be responsible for originating, qualifying, shaping, and closing SAP transformation opportunities, while collaborating closely with SAP alliance teams, industry leaders, consulting partners, solution architects, and client stakeholders.\n\nThe successful candidate will possess strong enterprise software sales experience, deep understanding of SAP's portfolio (including SAP S/4HANA, SAP Business Technology Platform, SAP Ariba, SAP IBP, and SAP RISE/GROW), and a proven ability to build executive relationships that translate into revenue growth.\n\n**Key Responsibilities**\n\n**Revenue Growth & Sales Leadership**\n\n* Drive SAP consulting, implementation, managed services, cloud transformation, and digital innovation sales across targeted accounts.\n* Develop and execute territory and account-based sales strategies to achieve annual sales and revenue targets.\n* Build and manage a qualified sales pipeline across greenfield and brownfield SAP opportunities.\n* Identify and pursue new logos while expanding wallet share within existing client accounts.\n* Lead end-to-end sales cycles from opportunity identification through contract closure.\n\n**Client Relationship Management**\n\n* Build trusted advisor relationships with C-suite executives, CIOs, CTOs, CFOs, COOs, and business leaders.\n* Understand client business priorities and align Deloitte's SAP capabilities to address strategic transformation objectives.\n* Conduct executive-level presentations, value workshops, and business case discussions.\n* Manage stakeholder engagement throughout the sales lifecycle.\n\n**SAP Alliance & Ecosystem Engagement**\n\n* Collaborate closely with SAP field sales teams and alliance Associate Directors to identify co-sell opportunities.\n* Develop joint go-to-market strategies around:\n* SAP S/4HANA Transformation\n* RISE with SAP\n* GROW with SAP\n* SAP Business Technology Platform (BTP)\n* SAP SAP Business AI initiatives\n* Industry Cloud Solutions\n* Participate in joint customer events, executive roundtables, and SAP-led demand generation programs.\n\n**Opportunity Shapi",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "API",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Director | Sales Alliance | Ahmedabad | NAT:Clients at Deloitte.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Deloitte's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Deloitte Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate Director | Sales Alliance | Ahmedabad | NAT:Clients at Deloitte — Ritik Mandal",
+        "body": "Hi Deloitte Hiring Team,\n\nI saw your recent Associate Director | Sales Alliance | Ahmedabad | NAT:Clients opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-06T23:48:07.680743+00:00",
+      "updatedAt": "2026-12-06T23:48:07.680743+00:00"
+    },
+    {
+      "id": "job_1796600897_1",
+      "title": "Associate Director | SAP SD | Delhi | SAP | DSA Consumer & TMT",
+      "company": "Deloitte",
+      "location": "DL, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-06T23:48:07.680743+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=a27a76678be4e61d",
+      "easyApply": false,
+      "description": "**Associate Director | SAP SD | Delhi | SAP | DSA Consumer & TMT**\n  \n• **Job requisition ID** : 118976\n  \n• **Location**: Delhi\n  \n• **Entity**: Deloitte Touche Tohmatsu India LLP\n\n**The team**\n\nEnterprise technology must do much more than keep the wheels turning; it is the engine that drives functional excellence and the enabler of innovation and long-term growth. Learn more about ET&P\n\n  \n\n**Your work profile**\n\n  \n\n* As a SAP Senior Manager - SAP SD, BRIM & Rebate Management with 13+ years of consulting and implementation experience to lead large-scale SAP transformation programs.\n* Should be responsible for driving solution design, delivery governance, stakeholder management, pre-sales support, and team leadership across SAP OTC, BRIM, and Revenue Management landscapes.\n* Lead end-to-end SAP S/4HANA implementations, rollouts, and support engagements.\n* Own solution architecture for SAP SD processes including:\n* Order-to-Cash (OTC)\n* Pricing & Billing\n* Credit Management\n* Returns Management\n* Intercompany Sales\n* Customer Master Data\n* Advanced ATP\n* **SAP BRIM Expertise**\n* Lead implementation and integration of:\n* SAP Convergent Charging (CC)\n* SAP Convergent Invoicing (CI)\n* SAP Subscription Order Management (SOM)\n* SAP FI-CA\n* SAP Billing & Revenue Innovation Management (BRIM)\n* Design subscription-based and consumption-based business models.\n* Drive integration between BRIM, SD, FI/CO, CRM, and external platforms.\n* **Rebate Management**\n* Implement and support:\n* Settlement Management\n* Condition Contract Management (CCM)\n* Customer Rebates\n* Vendor Rebates\n* Accruals & Settlement Processes\n* Define rebate structures, pricing agreements, incentive models, and profitability analysis.\n* **Program & Stakeholder Management**\n* Engage with CXOs, business leaders, and client stakeholders.\n* Lead workshops, fit-gap assessments, solution blueprinting, and governance reviews.\n* Drive risk management, issue resolution, and delivery excellence across projects.\n* **People Leadership**\n* Manage and mentor a team of SAP consultants and leads.\n* Develop capability-building initiatives within SAP SD and BRIM practices.\n* Participate in hiring, competency development, and performance management.\n* **Pre-Sales & Practice Development**\n* Support RFP/RFI responses, solution estimations, and proposal creation.\n* Lead client demos, solution presentations, and business case development.\n* Contribute to SAP practice growth, accelerators, and reusable assets.\n  \n\n**Key ",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "ATS"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in ATS, tailored for Associate Director | SAP SD | Delhi | SAP | DSA Consumer & TMT at Deloitte.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Deloitte's requirements.",
+          "Highlighted hands-on delivery in ATS through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Deloitte Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate Director | SAP SD | Delhi | SAP | DSA Consumer & TMT at Deloitte — Ritik Mandal",
+        "body": "Hi Deloitte Hiring Team,\n\nI saw your recent Associate Director | SAP SD | Delhi | SAP | DSA Consumer & TMT opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (ATS), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-06T23:48:07.680743+00:00",
+      "updatedAt": "2026-12-06T23:48:07.680743+00:00"
+    },
+    {
+      "id": "job_1796600889_0",
+      "title": "Digital Marketing Analyst",
+      "company": "MyVitaWell",
+      "location": "Remote, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-06T23:48:07.680743+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=56dfa03e82ca453a",
+      "easyApply": false,
+      "description": "**Digital Marketing Analyst**\n\n**Website:** https://myvitawell.org\n\n**About Us**\n\nMyVitaWell is an online health and wellness education platform offering self-paced courses, interactive wellness tools and educational resources to help individuals lead healthier lives.\n\n**Job Overview**\n\nWe are seeking a creative, analytical and results-driven Digital Marketing Analyst to grow our online presence, increase website traffic, generate leads and drive course sales through effective digital marketing strategies.\n\n**Key Responsibilities**\n\n* Develop and implement digital marketing strategies to increase brand awareness and revenue.\n* Manage SEO, keyword research and website optimisation.\n* Plan, manage and optimise Google Ads and social media advertising campaigns.\n* Analyse website traffic, customer behaviour and conversion rates.\n* Manage social media marketing and audience engagement.\n* Develop email marketing and customer acquisition campaigns.\n* Conduct market research and competitor analysis.\n* Use AI tools and marketing automation to improve campaign performance.\n* Monitor KPIs and prepare regular marketing performance reports.\n* Identify opportunities to increase customer engagement, course enrolments and sales.\n\n**Skills and Qualifications**\n\n* Degree or relevant qualification in Digital Marketing, Business, Marketing or a related field, or equivalent practical experience.\n* Minimum two years of relevant digital marketing experience preferred.\n* Strong knowledge of SEO, PPC, social media and email marketing.\n* Experience with Google Analytics 4, Google Search Console and Google Ads.\n* Familiarity with WordPress, WooCommerce and AI marketing tools is desirable.\n* Excellent analytical, communication and problem-solving skills.\n* Ability to work independently and deliver measurable results.\n* Experience in health, wellness, e-commerce or online education is an advantage.\n\n**What We Offer**\n\n* Opportunity to contribute to a growing health and wellness platform.\n* A collaborative and innovative working environment.\n* Opportunities for professional growth and development.\n* Freedom to introduce creative marketing strategies and initiatives.\n\n**How to Apply**\n\nSubmit your application through our website along with the **Job Application form**, highlighting your digital marketing experience and measurable campaign achievements.\n\nVisit **https://myvitawell.org** to learn more about our organisation.\n\nPay: ₹34,000.00 - ₹40,000.00 per month\n\nBenefits:\n\n* Flexible s",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Digital Marketing Analyst at MyVitaWell.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to MyVitaWell's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "info@myvitawell.com",
+        "hiringManagerName": "MyVitaWell Hiring Team",
+        "hiringManagerTitle": "MyVitaWell Recruiting",
+        "emailSource": "Public company site (https://myvitawell.com/contact)",
+        "subject": "Digital Marketing Analyst at MyVitaWell — Ritik Mandal",
+        "body": "Hi MyVitaWell Hiring Team,\n\nI saw your recent Digital Marketing Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-06T23:48:07.680743+00:00",
+      "updatedAt": "2026-12-06T23:48:07.680743+00:00"
+    },
     {
       "id": "job_1796578682_13",
       "title": "Bus Systems Analysis Associate",
