@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-05T18:42:06.931010+00:00"
+      "lastRunAt": "2026-12-06T00:42:40.786333+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,251 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1796517765_5",
+      "title": "Securities Services -Complex Assets Client Change - Associate",
+      "company": "JPMorganChase",
+      "location": "Mumbai, Maharashtra, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-06T00:42:40.786333+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4483192534",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Securities Services -Complex Assets Client Change - Associate at JPMorganChase.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to JPMorganChase's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "JPMorganChase Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Securities Services -Complex Assets Client Change - Associate at JPMorganChase — Ritik Mandal",
+        "body": "Hi JPMorganChase Hiring Team,\n\nI saw your recent Securities Services -Complex Assets Client Change - Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-06T00:42:40.786333+00:00",
+      "updatedAt": "2026-12-06T00:42:40.786333+00:00"
+    },
+    {
+      "id": "job_1796517763_4",
+      "title": "Program Manager",
+      "company": "STEM Learning Pvt Ltd",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-06T00:42:40.786333+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=47f1a139bf7986ed",
+      "easyApply": false,
+      "description": "**About Us**\n\nSTEM Learning is a social enterprise dedicated to transforming education by instilling a passion for Science, Technology, Engineering, and Mathematics in young learners. Established in 2011, we empower students in rural and urban India by strengthening their foundation in STEM education.\n\nThrough impactful CSR initiatives, we collaborate with 250+ corporates, 50 NGOs, and 30 private schools to ensure sustainable and effective advancements in education. Our mission is to equip government schools with world-class STEM resources, building a brighter future for students and fostering innovation nationwide.\n\n**Company Website:** www.stemlearning.in\n\n**Job Title: Program Manger-Operations**\n\n**Location: Bangalore**\n\n**Experience: 3–8 years**\n\n**Overview:**\n\nSTEM Learning is dedicated to revolutionizing science and mathematics education in government schools. By implementing Mini Science Centres, Astronomy Labs, and teacher training programs, we aim to inspire innovation and empower educators. As a Cluster Manager, you will oversee the execution of STEM education projects, managing Project Implementation Associates (PIAs) and ensuring impactful outcomes in your assigned zone.\n\n**Key Responsibilities:**\n\n**1. Project Coordination & Management:**\n\n* Create and manage project timelines, budgets, and plans for assigned clusters.\n* Collaborate with internal teams, schools, and district authorities to ensure project success.\n* Handle logistics for installing and maintaining STEM labs.\n\n**2. Team Leadership:**\n\n* Guide and support PIAs to boost their performance and efficiency.\n* Cultivate a collaborative and innovative team environment.\n* Conduct regular meetings to track progress and address challenges.\n\n**3. Monitoring & Evaluation:**\n\n* Monitor project progress, mitigate risks, and identify areas for improvement.\n* Conduct evaluations and generate detailed reports on project outcomes.\n\n**4. Stakeholder Engagement:**\n\n* Build strong relationships with school administrators and government officials to align project goals.\n\n**5. Compliance & Reporting:**\n\n* Adhere to project regulations and ethical standards.\n* Prepare reports and presentations for senior management.\n\n**6. Strategic Development:**\n\n* Collaborate on strategies to enhance project reach and impact.\n* Stay updated on STEM education trends and practices.\n\n**Qualifications:**\n\n* **Education:** Master’s degree in Social Work (MSW) or related field.\n* **Experience:** 3–8 years in project manageme",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Program Manager at STEM Learning Pvt Ltd.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to STEM Learning Pvt Ltd's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "c.tomkin@stem.org.uk",
+        "hiringManagerName": "Claire Tomkin",
+        "hiringManagerTitle": "STEM Learning Pvt Ltd Recruiting",
+        "emailSource": "Hunter.io Domain Search (Free Tier)",
+        "subject": "Program Manager at STEM Learning Pvt Ltd — Ritik Mandal",
+        "body": "Hi STEM Learning Pvt Ltd Hiring Team,\n\nI saw your recent Program Manager opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-06T00:42:40.786333+00:00",
+      "updatedAt": "2026-12-06T00:42:40.786333+00:00"
+    },
+    {
+      "id": "job_1796517762_3",
+      "title": "Client Success Operations Manager",
+      "company": "Gartner",
+      "location": "HR, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-06T00:42:40.786333+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=48738871f260ce99",
+      "easyApply": false,
+      "description": "**Mission**\n\n  \n\nThe Manager, Client Success Operations is responsible for leading and developing a team of Client Success Operations associates that support the successful delivery of exhibitor and sponsorship programs across Gartner Conferences and Gartner Global Communities events. The team designs, administers, and continuously improves operational processes, tools, and workflows that enhance service quality, increase efficiency, and enable the Exhibitor Client Success organization to scale effectively across a growing portfolio of conferences and exhibitor/sponsor clients.\n\n**Responsibilities**\n\n  \n\n* Partner with global Exhibitor Client Success leadership to identify opportunities to improve efficiency and streamline operational processes, enabling Client Success associates to focus on high-value client engagement activities.\n* Analyze operational data and performance trends to support process improvements that enhance the exhibitor experience and deliver greater client value.\n* Recruit, develop, and lead Client Success Operations associates responsible for the execution of critical operational deliverables supporting exhibitors and sponsorship fulfillment.\n* Oversee the global Exhibitor Portal build and quality assurance process to ensure accuracy, consistency, and adherence to established standards across conferences.\n* Collaborate with Client Success subject matter experts to enhance exhibitor communication templates, reporting capabilities, and operational workflows within RainFocus.\n* Advance reporting and performance measurement capabilities through the effective use of Power BI and other reporting tools to support business needs and team evolution.\nEngage periodically with exhibitors and Client Success teams to maintain a strong understanding of the client's experience and to support the testing and implementation of new initiatives.  \n\n  \n  \n\n**Requirements**\n\n  \n\n* 5+ years of relevant professional experience, including experience leading teams, operational processes and business initiatives.\n* Strong people leadership and analytical skills.\n* Highly organized with strong attention to detail and execution.\n* Process-oriented mindset with a focus on consistency, quality, and scalability.\n* Ability to manage multiple priorities and deadlines in a fast-paced environment.\n* Strong stakeholder management skills with the ability to address requests professionally and effectively.\n* Ability to work independently and collaboratively across teams.\n* ",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 51,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "API",
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Client Success Operations Manager at Gartner.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Gartner's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "ApplicantAccommodations@gartner.com",
+        "hiringManagerName": "Gartner Hiring Team",
+        "hiringManagerTitle": "Gartner Recruiting",
+        "emailSource": "Found in job description",
+        "subject": "Client Success Operations Manager at Gartner — Ritik Mandal",
+        "body": "Hi Gartner Hiring Team,\n\nI saw your recent Client Success Operations Manager opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-06T00:42:40.786333+00:00",
+      "updatedAt": "2026-12-06T00:42:40.786333+00:00"
+    },
+    {
+      "id": "job_1796517762_2",
+      "title": "Associate project Manager",
+      "company": "Bosch",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-06T00:42:40.786333+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=c3ea461b47d17740",
+      "easyApply": false,
+      "description": "**Company Description**\n\n**Bosch Global Software Technologies Private Limited** is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it’s the largest software development center of Bosch, outside Germany, indicating that it is the Technology Powerhouse of Bosch in India with a global footprint and presence in the US, Europe and the Asia Pacific region.\n\n **Job Description**\n\n**Roles & Responsibilities :**  \nBGSW is looking for an experienced Project Manager with expertise in managing Operations phase of Advanced Metering Infrastructure (AMI) projects. This role is crucial for ensuring the seamless delivery of BOSCH’s advanced metering infrastructure (AMI) solutions into utility environments. The ideal candidate should have a reasonable understanding of DLMS/COSEM, Smart Metering Standard IS16444, IS15959 part 2 & 3, RF communication, Cellular, and hands-on experience in similar projects including integrations across the eco system.\n\nAccountable for overall operations for AMI project\n\n* Responsible for managing all stakeholders such as customer, vendor, partners etc.\n* responsible for reporting to Program Manager, and Senior management, review with leadership\n* Responsible for all operational deliverables of the project\n* Responsible for day in day out operations of the project\n* Responsible for the successful execution of SAT\n* Contribute to business process analysis and design, deployment planning and execution, training development, and delivery activities.\n* Interface with internal and client team members to complete project activities and required deliverables.\n* Develop expertise related to the utility industry and the BOSCH solution.\n\n  \n  \n**Qualifications**\n\n**Qualifications**\n\n**Educational qualification:**\n\nMandatory - B.Tech / MCA or related Education\n\nOptional - Project management certifications / ITIL\n\n**Experience :**\n\nTotal IT experience required is 8+ years, Minimum 5+ years of experience in AMI / Smart Metering Domain\n\n**Mandatory/requires Skills :**  \nWorking experience of AMI components such as HES, MDM, WFM and knowledge of Cloud/Security, Smart meter etc.\n\n* IT Experience - Software life cycle, Development, implementation\n* Experience in AMI Operations\n\n**Preferred Skills :**  \nKnow-how of REC RDSS guidelines for AMI projects\n\n **Additional Information**\n\nExperience in the Utility,",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 72,
+        "alignedSkills": [
+          "SQL",
+          "LMS"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, LMS, tailored for Associate project Manager at Bosch.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Bosch's requirements.",
+          "Highlighted hands-on delivery in SQL, LMS through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "david.cook@bosch.com",
+        "hiringManagerName": "David Cook",
+        "hiringManagerTitle": "Bosch Recruiting",
+        "emailSource": "Hunter.io Domain Search (Free Tier)",
+        "subject": "Associate project Manager at Bosch — Ritik Mandal",
+        "body": "Hi Bosch Hiring Team,\n\nI saw your recent Associate project Manager opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL, LMS), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-06T00:42:40.786333+00:00",
+      "updatedAt": "2026-12-06T00:42:40.786333+00:00"
+    },
+    {
+      "id": "job_1796517762_1",
+      "title": "Associate Implementation Specialist - ServiceNow (SDA)",
+      "company": "Microland",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-06T00:42:40.786333+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=7d9f4493ebc6b069",
+      "easyApply": false,
+      "description": "Job Description:\n\nWe are seeking an experienced ServiceNow Implementation Specialist to design, develop, implement, and support ServiceNow solutions across multiple modules. The ideal candidate will have strong expertise in ServiceNow platform development, integrations, workflow automation, and ITSM best practices, with the ability to lead end-to-end implementations and collaborate with business stakeholders. The role involves configuration, customization, integration, and building workflows to support business processes across ITSM and other ServiceNow modules\n  \n  \nKey Responsibilities\n  \nServiceNow Development and Customization\n  \nDesign, develop, configure, and customize ServiceNow applications and modules.\n  \nBuild and maintain Business Rules, Client Scripts, UI Policies, UI Actions, Script Includes, ACLs, and Catalog Items.\n  \nDevelop and manage Service Catalog workflows and request fulfillment processes.\n  \nCreate and maintain custom applications using App Engine Studio and ServiceNow Studio.\n  \nImplement Flow Designer, IntegrationHub, and Automation Engine solutions.\n  \n  \nImplementation and Solution Design\n  \nLead end-to-end ServiceNow implementation projects.\n  \nGather business requirements and translate them into scalable ServiceNow solutions.\n  \nConduct workshops with stakeholders to define requirements and solution architecture.\n  \nPrepare technical design documents, solution blueprints, and deployment plans.\n  \nEnsure alignment with ServiceNow best practices and governance.\n  \n  \nIntegration and Automation\n  \nDevelop integrations using REST, SOAP, MID Server, and IntegrationHub.\n  \nIntegrate ServiceNow with Microsoft, Azure, Active Directory, SCCM, monitoring, HR, and third-party platforms.\n  \nDesign and implement automated workflows to improve operational efficiency.\n  \nTroubleshoot and resolve integration issues.\n  \n  \nPlatform Administration and Support\n  \nPerform platform upgrades and patch management.\n  \nMonitor system performance and optimize platform configurations.\n  \nSupport user acceptance testing (UAT), production deployments, and post-implementation support.\n  \nEnsure platform security, compliance, and data integrity.\n  \n  \nLeadership and Collaboration\n  \nMentor junior developers and administrators.\n  \nParticipate in code reviews and establish development standards.\n  \nWork closely with project managers, architects, business analysts, and stakeholders.\n  \nProvide effort estimation and technical leadership during project delivery.\n",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "JavaScript"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "API"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in JavaScript, tailored for Associate Implementation Specialist - ServiceNow (SDA) at Microland.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Microland's requirements.",
+          "Highlighted hands-on delivery in JavaScript through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "ajith.nair@microland.com",
+        "hiringManagerName": "Ajith Nair",
+        "hiringManagerTitle": "Microland Recruiting",
+        "emailSource": "Hunter.io Domain Search (Free Tier)",
+        "subject": "Associate Implementation Specialist - ServiceNow (SDA) at Microland — Ritik Mandal",
+        "body": "Hi Microland Hiring Team,\n\nI saw your recent Associate Implementation Specialist - ServiceNow (SDA) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (JavaScript), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-06T00:42:40.786333+00:00",
+      "updatedAt": "2026-12-06T00:42:40.786333+00:00"
+    },
+    {
+      "id": "job_1796517761_0",
+      "title": "Business Analyst Intern",
+      "company": "Cornixe pvt ltd",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-06T00:42:40.786333+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=ba0c93d8a08997d9",
+      "easyApply": false,
+      "description": "We're Hiring! – Business Analyst Intern\n\n**Company:** Cornixe Pvt. Ltd.  \n**Role:** Business Analyst Intern  \n**Job Type:** Paid Internship  \n**Location:** Remote / Work from Office / Hybrid (Chennai, Tamil Nadu)  \n**Duration:** 3–6 Months  \n**Eligibility:** Any Degree (Freshers Welcome)\n\nAbout the Role\n\nWe are looking for enthusiastic and detail-oriented Business Analyst Interns who are interested in business analysis, data interpretation, and problem-solving.\n\nCandidates will get an opportunity to work on real-time business projects, analyse data, prepare reports, identify business trends, and support decision-making under the guidance of experienced professionals.\n\nRoles & Responsibilities\n\n* Collect, organise, and analyse business data.\n* Prepare reports, dashboards, and presentations.\n* Work with Microsoft Excel to analyse and interpret data.\n* Create visual reports using Power BI or Tableau.\n* Identify business trends, patterns, and improvement opportunities.\n* Assist in gathering and documenting business requirements.\n* Prepare Business Requirement Documents (BRD) and Functional Requirement Documents (FRD).\n* Collaborate with different teams to understand business needs.\n* Support project documentation, testing, and reporting activities.\n* Present findings and insights to the team.\n\nEligibility Criteria\n\n* Candidates from any degree or educational background can apply.\n* Freshers and college students are welcome.\n* Basic knowledge of MS Excel is preferred.\n* Understanding of data analysis and business concepts is an added advantage.\n* Knowledge of Power BI, SQL, or Tableau is a plus.\n* Good analytical, communication, and problem-solving skills.\n* Willingness to learn and work on real-time business projects.\n\nWhat We Offer\n\n* Hands-on experience with real-time business projects.\n* Practical training in Business Analysis and Data Analytics.\n* Guidance and mentorship from experienced professionals.\n* Exposure to business reporting and dashboard development.\n* Internship completion certificate.\n* Opportunity to enhance analytical and professional skills.\n\nHow to Apply?\n\nInterested candidates can share their updated resume.\n\n**Email: priyanka\\_ghosh@cornixe.in**\n\n**Apply Now and Kickstart Your Business Analyst Career!**\n\nBenefits\n\n* Paid Internship\n* Flexible Schedule\n* Hands-on Project Experience\n* Professional Mentorship\n\n**Work Location:** Hybrid / Remote in Chennai, Tamil Nadu\n\nPay: ₹8,000.00 - ₹34,000.00 per month\n\nBenefits:\n\n* Flexible schedule\n\nWo",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 66,
+        "alignedSkills": [
+          "Business Analysis",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, SQL, tailored for Business Analyst Intern at Cornixe pvt ltd.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Cornixe pvt ltd's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "_ghosh@cornixe.in",
+        "hiringManagerName": "Cornixe pvt ltd Hiring Team",
+        "hiringManagerTitle": "Cornixe pvt ltd Recruiting",
+        "emailSource": "Found in job description",
+        "subject": "Business Analyst Intern at Cornixe pvt ltd — Ritik Mandal",
+        "body": "Hi Cornixe pvt ltd Hiring Team,\n\nI saw your recent Business Analyst Intern opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-06T00:42:40.786333+00:00",
+      "updatedAt": "2026-12-06T00:42:40.786333+00:00"
+    },
     {
       "id": "job_1796496137_13",
       "title": "Oracle Cloud ERP Analyst",
