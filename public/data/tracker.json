@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-06T23:48:07.680743+00:00"
+      "lastRunAt": "2026-12-07T05:31:22.966905+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,252 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1796621548_5",
+      "title": "Sr Business Analyst – ServiceNow",
+      "company": "iBeris Software Solutions",
+      "location": "Chennai, Tamil Nadu, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-07T05:31:22.966905+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4498010703",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Sr Business Analyst – ServiceNow at iBeris Software Solutions.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to iBeris Software Solutions's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "iBeris Software Solutions Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Sr Business Analyst – ServiceNow at iBeris Software Solutions — Ritik Mandal",
+        "body": "Hi iBeris Software Solutions Hiring Team,\n\nI saw your recent Sr Business Analyst – ServiceNow opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-07T05:31:22.966905+00:00",
+      "updatedAt": "2026-12-07T05:31:22.966905+00:00"
+    },
+    {
+      "id": "job_1796621547_4",
+      "title": "Business Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
+      "company": "HONHR",
+      "location": "Delhi, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-07T05:31:22.966905+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4499204474",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore at HONHR.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to HONHR's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "HONHR Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore at HONHR — Ritik Mandal",
+        "body": "Hi HONHR Hiring Team,\n\nI saw your recent Business Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-07T05:31:22.966905+00:00",
+      "updatedAt": "2026-12-07T05:31:22.966905+00:00"
+    },
+    {
+      "id": "job_1796621535_3",
+      "title": "Business Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
+      "company": "HONHR",
+      "location": "Chennai, Tamil Nadu, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-07T05:31:22.966905+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4499213253",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore at HONHR.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to HONHR's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "HONHR Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore at HONHR — Ritik Mandal",
+        "body": "Hi HONHR Hiring Team,\n\nI saw your recent Business Analyst in Chennai, Delhi, Kolkata, Mumbai, Bangalore opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-07T05:31:22.966905+00:00",
+      "updatedAt": "2026-12-07T05:31:22.966905+00:00"
+    },
+    {
+      "id": "job_1796621522_2",
+      "title": "Planning & Reporting CoE Senior Analyst",
+      "company": "Reckitt",
+      "location": "TS, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-07T05:31:22.966905+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=2e6fa5a5fd1a73e6",
+      "easyApply": false,
+      "description": "**About Us**\n------------\n\nWe’re Reckitt, home to the world’s best loved and trusted hygiene and health brands. Our purpose defines why we exist: to protect, heal and nurture in the relentless pursuit of a cleaner, healthier world. We are a global team united by this purpose. Join us in our fight to make access to the highest quality hygiene, wellness, and nourishment a right and not a privilege.\n\n**About Global Business Services**\n----------------------------------\n\nBehind our iconic power brands that touch millions of lives daily – from Dettol and Lysol to Durex and Nurofen – lies a dynamic and vital engine: Reckitt's Global Business Services (GBS). Fuelled by a culture of positive energy and co-creativity - while learning together - OneReckitt GBS is at the forefront of our business, driving efficiency, standardisation, and innovation across our global operations. We're a fast-paced, purposeful team, constantly seeking to optimise our processes, leverage cutting edge technology, and deliver exceptional value to every corner of Reckitt. We’re not a traditional back-office function; we’re a strategic powerhouse where diverse individuals with bright minds come together to solve complex challenges, shape future capabilities, and build a better global business that directly helps achieve Reckitt’s mission. .\n\n**About the role**\n------------------\n\nAs a Senior Analyst in the Finance CoE, you will report into a Finance Manager and be part of a team of analysts supporting a portfolio of markets. In this role, you will play a key part in executing financial planning and reporting activities across these markets. You will support the creation of standardized reports, development of initial forecasts/budgets, and analysis of financial performance to enable data-driven decision-making. This position offers a unique opportunity to gain broad exposure to multiple markets while contributing to the centralization and improvement of Reckitt’s FP&A processes. If you are passionate about finance, data analysis, and continuous improvement, this role will allow you to grow and make a real impact on our global business.\n\n**Your responsibilities**\n-------------------------\n\n* Prepare and deliver accurate monthly and quarterly financial reports, tracking key KPIs such as sales, profitability, and costs.\n* Perform variance analysis (Actuals vs Budget vs Forecast) and provide actionable business insights.\n* Support budgeting and forecasting processes by coordinating, validating,",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Planning & Reporting CoE Senior Analyst at Reckitt.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Reckitt's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Reckitt Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Planning & Reporting CoE Senior Analyst at Reckitt — Ritik Mandal",
+        "body": "Hi Reckitt Hiring Team,\n\nI saw your recent Planning & Reporting CoE Senior Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-07T05:31:22.966905+00:00",
+      "updatedAt": "2026-12-07T05:31:22.966905+00:00"
+    },
+    {
+      "id": "job_1796621497_1",
+      "title": "Data Analyst",
+      "company": "Tekessence Software Solutions",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-07T05:31:22.966905+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=fa40ef9e450b7383",
+      "easyApply": false,
+      "description": "Collect and maintain company data. Prepare Excel reports. Analyse sales and business performance. Create charts and dashboards. Find errors in data. Prepare daily, weekly and monthly reports.\n\nPay: ₹18,000.00 - ₹23,000.00 per month\n\nBenefits:\n\n* Flexible schedule\n* Leave encashment\n* Provident Fund\n* Work from home\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Data Analyst at Tekessence Software Solutions.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Tekessence Software Solutions's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Tekessence Software Solutions Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Data Analyst at Tekessence Software Solutions — Ritik Mandal",
+        "body": "Hi Tekessence Software Solutions Hiring Team,\n\nI saw your recent Data Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-07T05:31:22.966905+00:00",
+      "updatedAt": "2026-12-07T05:31:22.966905+00:00"
+    },
+    {
+      "id": "job_1796621496_0",
+      "title": "Data Analyst Intern",
+      "company": "WeIntern",
+      "location": "Remote, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-07T05:31:22.966905+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=2812e6f397048fab",
+      "easyApply": false,
+      "description": "JOB TITLE: Data Analyst Intern\n\nCOMPANY NAME: WeIntern Pvt. Ltd.\n\nLOCATION: Pune, Maharashtra (Work From Home)\n\nJOB TYPE: Internship\n\nEXPERIENCE: Freshers and Students Welcome\n\nINTERNSHIP DESCRIPTION\n\nWeIntern Pvt. Ltd. is looking for motivated and detail-oriented Data Analyst Interns who are interested in data analysis, business intelligence, and data-driven decision-making.\n\nThis internship provides candidates with an opportunity to develop practical data analytics skills by working on datasets, preparing reports, identifying trends, and generating meaningful insights. Candidates will gain exposure to industry-relevant tools and analytical techniques while working on assigned projects under appropriate guidance.\n\nKEY RESPONSIBILITIES\n\n* Collect, clean, organize, and analyze datasets from various sources.\n* Use Microsoft Excel or Google Sheets to process data and prepare reports.\n* Perform exploratory data analysis to identify trends, patterns, and meaningful insights.\n* Write basic SQL queries to retrieve, filter, and analyze data from databases.\n* Create interactive dashboards and visual reports using Power BI or Tableau.\n* Use Python libraries such as Pandas, NumPy, and Matplotlib for data analysis, where required.\n* Identify data inconsistencies, missing values, and potential quality issues.\n* Prepare charts, summaries, and reports to communicate analytical findings.\n* Support business reporting and data-driven decision-making through meaningful insights.\n* Document analysis processes and collaborate with team members to complete assigned projects.\n\nREQUIRED SKILLS\n\n* Basic knowledge of Microsoft Excel or Google Sheets.\n* Understanding of data analysis concepts and basic statistics.\n* Familiarity with SQL queries and database fundamentals is an advantage.\n* Basic knowledge of Python is preferred.\n* Familiarity with Power BI, Tableau, or other data visualization tools is an advantage.\n* Strong analytical thinking and problem-solving abilities.\n* Attention to detail and the ability to interpret numerical information.\n* Good communication skills and willingness to learn new tools and technologies.\n\nELIGIBILITY CRITERIA\n\n* Students and recent graduates pursuing B.Tech, B.E., BCA, MCA, B.Sc., M.Sc., Statistics, Mathematics, Economics, Data Science, or related disciplines may apply.\n* Freshers with an interest in data analytics are welcome.\n* Candidates should be willing to learn practical data analysis techniques and work on assigned tasks.\n* Academic proj",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Data Analyst Intern at WeIntern.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to WeIntern's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "WeIntern Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Data Analyst Intern at WeIntern — Ritik Mandal",
+        "body": "Hi WeIntern Hiring Team,\n\nI saw your recent Data Analyst Intern opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-07T05:31:22.966905+00:00",
+      "updatedAt": "2026-12-07T05:31:22.966905+00:00"
+    },
     {
       "id": "job_1796600908_4",
       "title": "Implementation Consultant - North America Shift - Bengaluru",
