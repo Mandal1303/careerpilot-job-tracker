@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-07T18:00:31.107472+00:00"
+      "lastRunAt": "2026-12-08T06:19:57.756638+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,215 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1796710818_4",
+      "title": "Accountant II (Chartered Accountant)",
+      "company": "ANDREW an Amphenol company",
+      "location": "Goa, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-08T06:19:57.756638+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4498660920",
+      "easyApply": false,
+      "description": "Accountant II (Chartered Accountant) at ANDREW an Amphenol company",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Accountant II (Chartered Accountant) at ANDREW an Amphenol company.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to ANDREW an Amphenol company's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "ANDREW an Amphenol company Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Accountant II (Chartered Accountant) at ANDREW an Amphenol company — Ritik Mandal",
+        "body": "Hi ANDREW an Amphenol company Hiring Team,\n\nI saw your recent Accountant II (Chartered Accountant) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-08T06:19:57.756638+00:00",
+      "updatedAt": "2026-12-08T06:19:57.756638+00:00"
+    },
+    {
+      "id": "job_1796710816_3",
+      "title": "Business Operations Associate",
+      "company": "HP",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-08T06:19:57.756638+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=182f098b580a68df",
+      "easyApply": false,
+      "description": "Business Operations Associate\n\n**Description -**\n\n**Job Summary**  \n\n* This role is responsible for coordinating complex supply chain and product returns operations to ensure efficiency, cost-effectiveness, compliance, and timely resolution across the company. The role collaborates across functions to streamline processes, analyze data, implement improvements, and enhance customer and stakeholder experience. It combines process expertise, people leadership, project management, data visualization, and practical use of artificial intelligence to improve operational outcomes.\n\n  \n**Responsibilities**  \n\n* Supports advanced and complex transactional processes for special or non-typical assignments independently.\n* Serves as a process expert for product returns, including return authorization, physical and non-physical returns, product receipt, serial-number and entitlement validation, discrepancy resolution, credit processing, claims, reverse logistics, aging management, root-cause analysis, and coordination with customers, partners, logistics providers, and internal teams.\n* Pulls and analyzes operational data, identifies trends and risks, and communicates actionable insights to exempt-level employees in a consultative manner.\n* Develops and maintains Power BI reports and dashboards to monitor returns volume, turnaround time, backlog, aging, financial exposure, partner performance, process compliance, and key performance indicators.\n* Identifies complex, special, or undocumented areas for process improvement and collaborates with cross-functional stakeholders to develop and implement recommendations.\n* Applies project management practices to define scope, plans, milestones, risks, dependencies, governance, stakeholder communication, implementation, and benefit tracking for operational improvement initiatives.\n* Demonstrates awareness of AI capabilities, limitations, responsible-use principles, data privacy, security, bias, human oversight, and validation requirements.\n* Uses AI tools from previous or current roles to support activities such as data analysis, document and communication drafting, knowledge retrieval, workflow simplification, issue classification, root-cause analysis, and decision support, while following company policies.\n* Builds or co-develops practical AI-enabled solutions, including prompts, reusable workflows, copilots, agents, low-code automations, prototypes, and business requirements; tests outputs and measures business value before imp",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Stakeholder Alignment"
+        ],
+        "missingKeywords": [
+          "Agile",
+          "Scrum",
+          "Power BI"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Stakeholder Alignment, tailored for Business Operations Associate at HP.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to HP's requirements.",
+          "Highlighted hands-on delivery in Stakeholder Alignment through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "HP Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Operations Associate at HP — Ritik Mandal",
+        "body": "Hi HP Hiring Team,\n\nI saw your recent Business Operations Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Stakeholder Alignment), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-08T06:19:57.756638+00:00",
+      "updatedAt": "2026-12-08T06:19:57.756638+00:00"
+    },
+    {
+      "id": "job_1796710816_2",
+      "title": "Oracle Fusion HCM Functional- OTL and Absence",
+      "company": "Huron Consulting Group",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-08T06:19:57.756638+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=7a520625fe7600ee",
+      "easyApply": false,
+      "description": "Huron is a global consultancy that collaborates with clients to drive strategic growth, ignite innovation and navigate constant change. Through a combination of strategy, expertise and creativity, we help clients accelerate operational, digital and cultural transformation, enabling the change they need to own their future.  \n  \nJoin our team as the expert you are now and create your future.\n\nLooking for an experienced Oracle Cloud HCM Consultant for implementation, configuration, and support of Oracle Cloud HCM modules, This role requires a deep understanding of HR processes\n  \nand the ability to translate business requirements into effective system solutions.Lead and participate in the full lifecycle implementation of Oracle Cloud HCM.  \nConfigure the Oracle Cloud Applications to meet business requirements and document the configurations. Work closely with HR teams and other stakeholders to understand their needs and provide solutions.  \n  \nPrimary Modules- Oracle Time and Labor, Benefits and Absence\n\n* 4-7 years of experience in Oracle Fusion Cloud HCM with strong expertise in Time & Labor (OTL) and Absence Management\n* Analyze business requirements and map them to Oracle HCM modules, identifying fit/gaps and recommending solutions\n* Lead end-to-end implementation of OTL and Absence modules including configuration, testing, and deployment\n* Configure time entry rules, time calculation rules, processing profiles, and approval workflows\n* Manage timecards, work schedules, shifts, and overtime calculations ensuring accurate workforce tracking\n* Design and configure absence types, absence plans, accrual rules, eligibility profiles, and carryover policies\n* Manage leave requests, approvals, balances, and life cycle of absence processes\n* Configure approval workflows, notifications, and validation rules for time and absence transactions\n* Collaborate with HR and business stakeholders to design time tracking and leave management processes\n* Ensure integration with Payroll, Core HR, and other HCM modules for accurate data flow\n* Perform system testing (SIT/UAT), validate configurations, and resolve issues across implementation phases\n* Troubleshoot functional issues related to time entry, absence processing, and system configurations\n* Support reports, interfaces, data conversion, and HCM extracts related to OTL and Absence\n* Develop functional design documents, configuration workbooks, and end-user training materials\n* Conduct client workshops, demos, and train",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "HRMS"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Agile"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in HRMS, tailored for Oracle Fusion HCM Functional- OTL and Absence at Huron Consulting Group.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Huron Consulting Group's requirements.",
+          "Highlighted hands-on delivery in HRMS through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Huron Consulting Group Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Oracle Fusion HCM Functional- OTL and Absence at Huron Consulting Group — Ritik Mandal",
+        "body": "Hi Huron Consulting Group Hiring Team,\n\nI saw your recent Oracle Fusion HCM Functional- OTL and Absence opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (HRMS), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-08T06:19:57.756638+00:00",
+      "updatedAt": "2026-12-08T06:19:57.756638+00:00"
+    },
+    {
+      "id": "job_1796710813_1",
+      "title": "Payment Lifecycle Associate",
+      "company": "JPMorganChase",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-08T06:19:57.756638+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=268661fe85a73783",
+      "easyApply": false,
+      "description": "**JOB DESCRIPTION**  \n  \n  \n\nJoin the Corporate & Investment Bank (CIB) Custody Cash Operations team at one of the world's most innovative banks. The Payment Lifecycle – Associate II role sits within Security Services Custody Operations, delivering end-to-end operational support to custody clients through timely processing, proactive exception resolution, and acting as a single point of contact with strong subject matter expertise. This role requires India night shift support for North America region coverage with a strong focus on operations efficiency ideas and project execution.\n\n**Job Description**\n\nAs a Payment Lifecycle Associate within the Custody Cash Operations function, you will lead daily operational activities, ensuring transactions are processed accurately and on time, exceptions are resolved proactively, and client service standards are consistently met. The team's responsibilities include cash instruction capture and management, cash settlements, SWIFT fail management, overdrafts, foreign exchange, time deposits, and payment lifecycle management. You will work closely with internal partners to strengthen controls, manage operational risk, improve processes, and support the development of your team. You will also be expected to drive efficiency improvements and deliver projects aligned to business priorities.\n\n**Job Responsibilities**\n\n* Lead the team's day-to-day business-as-usual activities, including the processing and verification of cash wires within an efficient, control-focused environment.\n* Apply strong knowledge of cash operations and payment practices across the **U.S. and global markets** to support timely processing and effective resolution of exceptions.\n* Review, analyze, and publish daily and weekly data from multiple reporting tools. Continually reassess operational risks in light of business priorities, product implementations, legal and regulatory requirements, procedures, staffing changes, and technology developments.\n* Partner with Product, Network, Technology, and Client Service teams through meetings and ongoing collaboration to improve client satisfaction and operational efficiency.\n* Support audit reviews and internal quality assurance and quality control checks, partnering with internal control teams and external auditors as appropriate.\n* Ensure the timely review, certification, and recertification of cash function procedures, Operating Service Agreements, and Business Resiliency plans.\n* Complete performance apprai",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "API",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Payment Lifecycle Associate at JPMorganChase.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to JPMorganChase's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "JPMorganChase Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Payment Lifecycle Associate at JPMorganChase — Ritik Mandal",
+        "body": "Hi JPMorganChase Hiring Team,\n\nI saw your recent Payment Lifecycle Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-08T06:19:57.756638+00:00",
+      "updatedAt": "2026-12-08T06:19:57.756638+00:00"
+    },
+    {
+      "id": "job_1796710810_0",
+      "title": "Lead Business Analyst",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-08T06:19:57.756638+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=1dd9eca139144635",
+      "easyApply": false,
+      "description": "**Job Summary**\n---------------\n\nExperienced Lead Business Analyst with 9+ years of IT experience in requirement analysis, business process understanding, stakeholder coordination, Agile delivery, and enterprise application lifecycle management.\n\nThe role involves leading requirement discussions, translating business needs into functional specifications, facilitating collaboration between business and technical teams, and ensuring successful delivery of business solutions\n\n**Key Responsibilities**\n------------------------\n\n* Lead business requirement gathering, analysis, documentation, and validation with stakeholders.\n* Facilitate requirement workshops, stakeholder discussions, and business process walkthroughs.\n* Translate business requirements into functional specifications, user stories, and acceptance criteria.\n* Collaborate with business, development, QA, and product teams to ensure requirement clarity and alignment.\n* Perform gap analysis, impact assessment, and business process improvement activities.\n* Support Agile ceremonies, backlog refinement, sprint planning, and prioritization discussions.\n* Coordinate UAT activities, defect triaging, and business validation.\n* Maintain requirement traceability and project documentation using JIRA and Confluence.\n* Identify business risks, dependencies, and opportunities for process optimization.\n* Mentor team members and coordinate cross-functional activities to ensure timely delivery.\n\n**Skill Requirements**\n----------------------\n\n**Mandatory** **Skills**\n\n* 9+ years of IT experience with strong business analysis and delivery coordination capabilities.\n* Requirement elicitation, analysis, documentation, and validation.\n* Experience working with business stakeholders and cross-functional teams.\n* Strong knowledge of Agile/Scrum and SDLC processes.\n* Proficiency in JIRA and Confluence.\n* User story creation, acceptance criteria, and requirement traceability.\n* Business process analysis, gap identification, and impact assessment.\n* Excellent communication, facilitation, and stakeholder management skills.\n* Experience coordinating UAT, defect resolution, and release readiness activities.\n* Ability to lead discussions and coordinate multiple delivery teams.\n\n**Preferred Skills**\n\n* Experience in insurance domain applications.\n* Exposure to FINEOS or similar insurance platforms.\n\n* Understanding of API integrations using Postman, Swagger, or SOAPUI.\n* Knowledge of Mainframe and enterprise application integratio",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "Requirement Gathering",
+          "API Integrations"
+        ],
+        "missingKeywords": [
+          "Jira",
+          "Confluence",
+          "UAT",
+          "Agile",
+          "Scrum"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, Requirement Gathering, API Integrations, tailored for Lead Business Analyst at HCLTech.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to HCLTech's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, Requirement Gathering, API Integrations through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "HCLTech Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Lead Business Analyst at HCLTech — Ritik Mandal",
+        "body": "Hi HCLTech Hiring Team,\n\nI saw your recent Lead Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, Requirement Gathering, API Integrations), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-08T06:19:57.756638+00:00",
+      "updatedAt": "2026-12-08T06:19:57.756638+00:00"
+    },
     {
       "id": "job_1796666592_12",
       "title": "Associate, ML Data Operations, GO-AI Operations",
