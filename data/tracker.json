@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-08T19:15:21.364801+00:00"
+      "lastRunAt": "2026-12-09T04:29:59.597033+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,206 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1796790623_4",
+      "title": "Customer Success Associate (Technical Implementation)",
+      "company": "Jobgether",
+      "location": "India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-09T04:29:59.597033+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4499075764",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Customer Success Associate (Technical Implementation) at Jobgether.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Jobgether's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Jobgether Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Customer Success Associate (Technical Implementation) at Jobgether — Ritik Mandal",
+        "body": "Hi Jobgether Hiring Team,\n\nI saw your recent Customer Success Associate (Technical Implementation) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-09T04:29:59.597033+00:00",
+      "updatedAt": "2026-12-09T04:29:59.597033+00:00"
+    },
+    {
+      "id": "job_1796790610_3",
+      "title": "Associate Program Manager",
+      "company": "arthan",
+      "location": "BR, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-09T04:29:59.597033+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=b046e555e630916e",
+      "easyApply": false,
+      "description": "**About the program**  \nThe program improves how public funds move in Bihar's health system so that health outcomes get better. It works on the problems that slow health spending down: fund flows, payment delays, information systems that don't talk to each other, and administrative bottlenecks. The work covers advisory support, coordinating partners, and digital initiatives in payments and fiscal data. The aim is for funds to reach schemes and beneficiaries faster and more visibly, and to build evidence on how to improve the quality of public expenditure.\n\n**About the role**  \nThe Associate Program Manager is the client's person on the ground in Bihar. You will work from inside the State Health Society and be the main link between the organisation, SHS, Health Department officials, technology partners and research institutions. The rest of the team is remote, so you will be the one who keeps relationships active, keeps work on schedule and keeps leadership informed.\n\n**Key responsibilities**\n\n*1. Government liaison and partner engagement*\n\n* Build/Nurture working relationships with SHS, the Health Department, related departments and the teams that run state digital platforms.\n* Align implementation partners, research institutions and state agencies, whose priorities often differ.\n* Run consultations, workshops, review meetings and discussions across departments.\n* Follow up on every action point until it is closed. When timelines slip, find another route to get the work done.\n\n*2. Program management*\n\n* Plan, track and coordinate work across program areas against the workplan.\n* Draft workplans and governance notes, flag risks early and propose ways to mitigate them.\n* Maintain the program MIS, trackers and dashboards so that remote leadership has an accurate picture of progress in the field.\n\n*3. Implementation and MERL*\n\n* Track rollout of digital payment and fiscal data initiatives across state health schemes.\n* Support Monitoring, Evaluation, Research and Learning (MERL) work on how efficiently health funds are spent.\n* Work with field teams and technology partners to find and clear operational bottlenecks.\n\n*4. Reporting and documentation*\n\n* Prepare progress reports, meeting notes, presentations and notes from stakeholder consultations.\n* Document learnings and implementation insights for the program and its funders.\n\n**Must-haves**\n\n* 6–10+ years in program management, government relations or digital governance, working inside or closely alongside g",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Program Manager at arthan.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to arthan's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "info@arthancareers.com",
+        "hiringManagerName": "arthan Hiring Team",
+        "hiringManagerTitle": "arthan Recruiting",
+        "emailSource": "Public company site (https://arthan.in/contact)",
+        "subject": "Associate Program Manager at arthan — Ritik Mandal",
+        "body": "Hi arthan Hiring Team,\n\nI saw your recent Associate Program Manager opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-09T04:29:59.597033+00:00",
+      "updatedAt": "2026-12-09T04:29:59.597033+00:00"
+    },
+    {
+      "id": "job_1796790609_2",
+      "title": "Associate Principal - Package Implementation",
+      "company": "LTM Limited",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-09T04:29:59.597033+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=0e23197b37820b53",
+      "easyApply": false,
+      "description": "**Role description**\n\nJob Summary\n\nSeeking an experienced Associate Principal with expertise in Materials Management to lead SAP Performance Testing initiatives within complex enterprise environments\n\nJob Description\n\nDrive the design development and execution of SAP performance testing strategies focused on Materials Management modules Collaborate with crossfunctional teams to ensure performance benchmarks are met for SAP MM processes Analyze system behavior under various load conditions and identify bottlenecks impacting Materials Management operations Develop and maintain performance test scripts plans and reports aligned with SAPPERFORMANCE TESTING standards Support continuous improvement efforts by integrating performance testing insights into SAP MM enhancements Work closely with SAP functional and technical teams to validate performance tuning and optimizations Ensure adherence to industry best practices and compliance with organizational quality standards Mentor and guide junior team members in performance testing methodologies and SAP MM domain knowledge\n\nRoles and Responsibilities\n\nLead and oversee SAP performance testing activities related to Materials Management across multiple projects\n\nDefine performance testing requirements scope and objectives in collaboration with stakeholders\n\nManage endtoend performance testing lifecycle including planning execution monitoring and reporting\n\nIdentify performance risks and recommend mitigation strategies to ensure system reliability and scalability\n\nCoordinate with SAP functional consultants developers and infrastructure teams to resolve performance issues\n\nProvide expert guidance on SAP MM performance tuning and optimization techniques\n\nReport testing progress risks and issues to senior management and project leads\n\nFoster a collaborative environment promoting knowledge sharing and continuous learning within the SAPPERFORMANCE TESTING team\n\n **Skills**\n\n**Mandatory Skills :** Materials Management\n\n **About LTM**  \nLTM is an AI-centric global technology services company and the Business Creativity partner to the world’s largest and most disruptive enterprises. We bring human insights and intelligent systems together to help clients create greater value at the intersection of technology and domain expertise. Our capabilities span integrated operations, transformation, and business AI — enabling new ways of working, new productivity paradigms, and new roads to value. Together with over 87,000 employees acro",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Principal - Package Implementation at LTM Limited.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to LTM Limited's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "LTM Limited Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate Principal - Package Implementation at LTM Limited — Ritik Mandal",
+        "body": "Hi LTM Limited Hiring Team,\n\nI saw your recent Associate Principal - Package Implementation opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-09T04:29:59.597033+00:00",
+      "updatedAt": "2026-12-09T04:29:59.597033+00:00"
+    },
+    {
+      "id": "job_1796790608_1",
+      "title": "Business Analyst - NBFC domain",
+      "company": "Transdigital Technology Services",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-09T04:29:59.597033+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=3ea50ee08913aaf5",
+      "easyApply": false,
+      "description": "**Job Summary:**\n\nWe are looking for an experienced Business Analyst with some understanding of Lending Domain / Loan Origination/ Loan Management Systems (LMS) to join our dynamic team. The ideal candidate will work closely with stakeholders, product managers, developers, and QA teams.\n\n**Key Responsibilities:**\n\n* Gather, analyze, and document business requirements related to loan management system\n* Liaise between business stakeholders and technical teams to ensure requirements are clearly understood and delivered.\n* Collaborate with QA teams in defining test plans and validating test results.\n* Lead user acceptance testing (UAT) and support business users during deployment.\n* Track system issues and work with IT/Engineering teams for resolution.\n* Ensure compliance with regulatory and internal policies across the loan lifecycle.\n* Coordination with stakeholders on Technical and Cloud Infrastructure related issues\n\n**Required Skills & Qualifications:**\n\n* Bachelor’s degree in Finance, Business, Information Technology, or a related field.\n* 3+ years of experience as a Business Analyst in lending or financial services\n\n**Joining timeline**\n\n* Candidate should be able to join within a week\n\nJob Type: Full-time\n\nPay: ₹800,000.00 - ₹1,200,000.00 per year\n\nApplication Question(s):\n\n* Your notice period and how soon you can join if selected\n\nYour current CTC and Expected CTC\n\nLocation:\n\n* Mumbai, Maharashtra (Preferred)\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "LMS"
+        ],
+        "missingKeywords": [
+          "UAT"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in LMS, tailored for Business Analyst - NBFC domain at Transdigital Technology Services.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Transdigital Technology Services's requirements.",
+          "Highlighted hands-on delivery in LMS through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Transdigital Technology Services Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst - NBFC domain at Transdigital Technology Services — Ritik Mandal",
+        "body": "Hi Transdigital Technology Services Hiring Team,\n\nI saw your recent Business Analyst - NBFC domain opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (LMS), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-09T04:29:59.597033+00:00",
+      "updatedAt": "2026-12-09T04:29:59.597033+00:00"
+    },
+    {
+      "id": "job_1796790607_0",
+      "title": "Business Analyst",
+      "company": "HSBC",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-09T04:29:59.597033+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=e5091442740184f1",
+      "easyApply": false,
+      "description": "#### **Job ID**\n\n69501\n\n#### **Work Style**\n\nHybrid Worker\n\n#### **Brand**\n\nHSBC\n\n#### **Job Type**\n\nFull Time\n\n#### **Date Posted**\n\n08 December 2026\n\n#### **Apply By**\n\n22 December 2026\n\n**Some careers shine brighter than others.**\n\nIf you’re looking for a career that will help you stand out, join HSBC and fulfil your potential. Whether you want a career that could take you to the top, or simply take you in an exciting new direction, HSBC offers opportunities, support and rewards that will take you further.\n\nHSBC is one of the largest banking and financial services organizations in the world, with operations in 64 countries and territories. We aim to be where the growth is, enabling businesses to thrive and economies to prosper, and, ultimately, helping people to fulfil their hopes and realize their ambitions.\n\nWe are currently seeking an experienced professional to join our team in the role of **Business Analyst**\n\n**Purpose of the role**\n\nGlobal Finance aspires to be the best finance function in the financial services industry, delivering powerful insights to our customers, within the bank and externally. We work as a seamless team to support HSBC’s businesses to deliver our strategy. We champion innovation and continuous improvement as we strive to give our customers a consistently better experience.\n\n**In this role, you will:**\n\n* Engage as a business analyst on specific projects within the Tax change function, as demanded by the needs of the project portfolio at any given time. The role holder will be expected to act as an effective team member within the projects, taking ownership of certain tasks and deliverables where required.\n* Work with Business stakeholders to understand their requirements and deliverables.\n* Contribute to the creation of project documentations (business cases, project requirements, project plans) and reporting and governance structures.\n* Responsible for writing testing approach documents and gathering controls testing evidence during dry runs/ parallel runs.\n* Enable transition to BAU, ensuring completeness, governance, and adherence to Change Framework standards.\n* Own specific project delivery and business analysis tasks and deliverables within projects, delivering them on time and to a high standard.\n* Monitor and escalate risks, issues and dependencies to the Project Manager / Product Owner as appropriate.\n* Actively contribute to the ongoing evolution of the Tax Change team. Deliver clear and comprehensive high quality",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for Business Analyst at HSBC.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to HSBC's requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "HSBC Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at HSBC — Ritik Mandal",
+        "body": "Hi HSBC Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-09T04:29:59.597033+00:00",
+      "updatedAt": "2026-12-09T04:29:59.597033+00:00"
+    },
     {
       "id": "job_1796757433_21",
       "title": "Engineer II, CPI",
