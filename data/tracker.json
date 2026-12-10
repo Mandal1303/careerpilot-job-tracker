@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-09T18:37:30.223900+00:00"
+      "lastRunAt": "2026-12-10T08:00:17.296161+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,330 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1796889656_7",
+      "title": "Global Settlements Associate 1",
+      "company": "Alpaca",
+      "location": "GJ, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-10T08:00:17.296161+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=b8cd36127baa9106",
+      "easyApply": false,
+      "description": "**Who We Are:**\n\n**Alpaca is a US-headquartered, global leader in agent-first brokerage infrastructure** for stocks, ETFs, options, crypto, fixed income, 24/5 trading, and more.  \n  \nAmongst our subsidiaries, Alpaca is a licensed financial services company, serving hundreds of financial institutions across 40 countries with our institutional-grade APIs. This includes broker-dealers, investment advisors, wealth managers, hedge funds, and crypto exchanges, totalling over 10 million brokerage accounts.  \n  \nOur global team is a diverse group of experienced engineers, traders, and brokerage professionals who are working to achieve our mission of opening financial services to everyone on the planet. We're deeply committed to open-source contributions and fostering a vibrant community, continuously enhancing our award-winning, developer-friendly API and the robust infrastructure behind it.  \n  \n**Alpaca is proudly backed by $400 million in funding from top-tier global investors including Portage Ventures, Spark Capital, Tribe Capital, Social Leverage, Horizons Ventures, Opera Tech Ventures, SBI Group, Derayah Financial, Unbound, Peak XV, Elefund, and Y Combinator.**  \n  \n**Our Team Members:**\n\nWe're a dynamic team of 400+ globally distributed members who thrive working from our favorite places around the world, with teammates spanning the USA, Canada, Japan, Hungary, Nigeria, Brazil, the UK, and beyond!  \n  \nWe're searching for passionate individuals eager to contribute to Alpaca's rapid growth. If you align with our core values—Stay Curious, Have Empathy, and Be Accountable—and are ready to make a significant impact, we encourage you to apply.\n\n**Your Role:**\n\nGlobal Equity Settlement\n\n* Own the end-to-end global equity settlement process, partnering with our custodian, counterparties, and internal stakeholders to ensure timely and accurate settlement across multiple international markets.\n* Ensure transactions are accurately recorded across internal and external systems to facilitate successful settlement.\n* Monitor daily settlement activity and proactively identify transactions at risk of failing.\n* Investigate and resolve settlement exceptions, trade discrepancies, and failing transactions.\n* Review buy-ins, settlement penalties, and aged fails while coordinating remediation efforts with counterparties and our custodian.\n* Monitor trade matching through SWIFT and settlement platforms, ensuring counterparties affirm and match trades within required market dea",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "API",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Global Settlements Associate 1 at Alpaca.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Alpaca's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Alpaca Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Global Settlements Associate 1 at Alpaca — Ritik Mandal",
+        "body": "Hi Alpaca Hiring Team,\n\nI saw your recent Global Settlements Associate 1 opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-10T08:00:17.296161+00:00",
+      "updatedAt": "2026-12-10T08:00:17.296161+00:00"
+    },
+    {
+      "id": "job_1796889643_6",
+      "title": "Associate Director – Customer Experience",
+      "company": "Kapture CX",
+      "location": "DL, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-10T08:00:17.296161+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=f50eab045ddd080d",
+      "easyApply": false,
+      "description": "**About us:**\n\nKapture CX is an AI-native customer experience platform helping enterprises turn their messiest service operations into seamless, intelligent experiences. We build cutting-edge AI (agentic automation, voice AI, real-time intelligence) for industries where complexity is the default: banking, financial services, retail, ecommerce and beyond.\n\nHeadquartered in Bangalore with a growing presence in the US and Dubai, we serve 1,000+ enterprise clients across 18+ countries. We’ve raised $20M to date, we’re profitable, and we’re growing 100% year on year, a combination that’s rare at the intersection of AI and SaaS.\n\nToday we’re a 400+ strong team, and we’re looking for people who want to build AI that actually ships, scales and solves real problems.\n\n**Here's what you'll do**\n\n**Own the business for your accounts**\n\n* Take end-to-end ownership of a portfolio of enterprise customers, ensuring they continuously realize value from Kapture's platform while identifying opportunities to increase adoption, expand product usage, and grow revenue.\n* Think like the business owner for your accounts—not just the relationship manager.\n\n**Proactively improve customer outcomes**\n\n* Continuously monitor customer health, platform performance, operational KPIs, and business metrics to identify risks and opportunities before they impact the customer.\n* This could include identifying trends such as: Declining CSAT or NPS , Reduced adoption of key capabilities , Drop in automation or self-service rates , Increasing support volumes , Performance degradation ,Low utilization of licensed features ,Operational inefficiencies ,Emerging business opportunities. Rather than waiting for customers to raise concerns, you will proactively drive corrective actions and continuous optimization.\n\n**Act as a strategic advisor**\n\n* Build trusted relationships with customer leadership and become their go-to advisor for platform strategy, product adoption, and business transformation.\n* Establish and drive a measurable operating cadence by ensuring timely MBRs/QBRs, regular governance reviews, and active participation from the appropriate customer stakeholders.\n* Understand their business objectives and recommend solutions that improve customer experience, operational efficiency, and measurable business outcomes.\n\n**Drive growth within existing accounts**\n\n* Identify opportunities to expand platform adoption across new teams, functions, or use cases.\n* Partner with Sales and Customer Succ",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "API",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Director – Customer Experience at Kapture CX.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Kapture CX's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Kapture CX Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate Director – Customer Experience at Kapture CX — Ritik Mandal",
+        "body": "Hi Kapture CX Hiring Team,\n\nI saw your recent Associate Director – Customer Experience opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-10T08:00:17.296161+00:00",
+      "updatedAt": "2026-12-10T08:00:17.296161+00:00"
+    },
+    {
+      "id": "job_1796889640_5",
+      "title": "Sr Business Analyst – ServiceNow",
+      "company": "iBeris Software Solutions",
+      "location": "Chennai, Tamil Nadu, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-10T08:00:17.296161+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4499632216",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Sr Business Analyst – ServiceNow at iBeris Software Solutions.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to iBeris Software Solutions's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "iBeris Software Solutions Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Sr Business Analyst – ServiceNow at iBeris Software Solutions — Ritik Mandal",
+        "body": "Hi iBeris Software Solutions Hiring Team,\n\nI saw your recent Sr Business Analyst – ServiceNow opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-10T08:00:17.296161+00:00",
+      "updatedAt": "2026-12-10T08:00:17.296161+00:00"
+    },
+    {
+      "id": "job_1796889640_4",
+      "title": "Business Analyst, Digital Trust Enterprise",
+      "company": "Novartis India",
+      "location": "Greater Hyderabad Area",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-10T08:00:17.296161+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4498324570",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst, Digital Trust Enterprise at Novartis India.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Novartis India's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Novartis India Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst, Digital Trust Enterprise at Novartis India — Ritik Mandal",
+        "body": "Hi Novartis India Hiring Team,\n\nI saw your recent Business Analyst, Digital Trust Enterprise opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-10T08:00:17.296161+00:00",
+      "updatedAt": "2026-12-10T08:00:17.296161+00:00"
+    },
+    {
+      "id": "job_1796889638_3",
+      "title": "Business Analyst",
+      "company": "R Systems",
+      "location": "Noida, Uttar Pradesh, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-10T08:00:17.296161+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4498388016",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst at R Systems.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to R Systems's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "R Systems Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at R Systems — Ritik Mandal",
+        "body": "Hi R Systems Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-10T08:00:17.296161+00:00",
+      "updatedAt": "2026-12-10T08:00:17.296161+00:00"
+    },
+    {
+      "id": "job_1796889633_2",
+      "title": "Senior Business Process & Operational Excellence Analyst",
+      "company": "Stawn Global Inc",
+      "location": "Remote, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-10T08:00:17.296161+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=e042dfe101666ba7",
+      "easyApply": false,
+      "description": "**Job Title: Senior Business Process & Operational Excellence Analyst**\n\n**Location: Remote**\n\n**Operational Management & Governance — Primary Priority**\n\n* Establish operational management frameworks, governance structures, and clear accountability across business functions.\n* Define KPIs, performance metrics, and reporting requirements at organizational, team, and individual levels.\n* Identify operational inefficiencies and standardize processes across global locations.\n* Develop repeatable operational playbooks and partner with technology teams on performance dashboards.\n\n**Cost-to-Serve & Operational Optimization — Primary Priority**\n\n* Analyze labor, technology, resource allocation, process duration, and service delivery\n* Evaluate workflow ownership, turnaround times, productivity, and high-cost activities.\n* Identify opportunities to improve efficiency, optimize resource allocation, and reduce operating costs.\n* Present actionable, data-driven recommendations to business leadership.\n\n**Business Process Design & Continuous Improvement**\n\n* Assess current-state workflows and design scalable future-state processes.\n* Conduct gap analyses, identify bottlenecks, and recommend process improvements.\n* Translate business requirements into actionable recommendations for operations and technology teams.\n* Facilitate stakeholder discussions to align process improvements with business\n\n**Celonis & Process Intelligence — Secondary Priority**\n\n* Support process modeling, monitoring, and continuous improvement using Celonis or comparable platforms.\n* Identify future process mining opportunities as transactional data becomes available.\n* Apply process intelligence insights to strengthen operational performance.\n\n**Digital Transformation & Implementation — As Needed**\n\n* Support business-side testing, UAT, process validation, and implementation readiness.\n* Ensure technology solutions align with agreed future-state workflows and business\n\n**Required Experience & Qualifications**\n\n* 5+ years in operational excellence, business process management, operations analysis, consulting, or transformation.\n* Experience establishing operational governance, performance frameworks, KPIs, and cost analysis.\n* Strong business process mapping, analytical, problem-solving, and stakeholder management skills.\n* Ability to translate operational and financial findings into actionable recommendations.\n* Excellent English communication skills and experience collaborating across global\n\n**",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 51,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Senior Business Process & Operational Excellence Analyst at Stawn Global Inc.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Stawn Global Inc's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "info@stawnglobal.com",
+        "hiringManagerName": "Stawn Global Inc Hiring Team",
+        "hiringManagerTitle": "Stawn Global Inc Recruiting",
+        "emailSource": "Public company site (https://stawnglobal.com)",
+        "subject": "Senior Business Process & Operational Excellence Analyst at Stawn Global Inc — Ritik Mandal",
+        "body": "Hi Stawn Global Inc Hiring Team,\n\nI saw your recent Senior Business Process & Operational Excellence Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-10T08:00:17.296161+00:00",
+      "updatedAt": "2026-12-10T08:00:17.296161+00:00"
+    },
+    {
+      "id": "job_1796889632_1",
+      "title": "Lead Business Analyst - Data Analysis, Agile methodology",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-10T08:00:17.296161+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=c59805ad646dfa5e",
+      "easyApply": false,
+      "description": "**Job Summary**\n---------------\n\n**The Software Engineer / Technical Business Analyst is responsible for understanding customer and business requirements, designing effective technical solutions, and facilitating the successful adoption of platform services and integrations. This role works closely with cross-functional teams to analyze requirements, resolve technical and integration challenges, and ensure a smooth onboarding and implementation experience.**\n\n**Key Responsibilities**\n------------------------\n\n* Engage with stakeholders to gather, analyze, and translate business and technical requirements into actionable solutions.\n* Collaborate with engineering, architecture, product, and business teams to drive successful solution adoption.\n* Design scalable and practical solutions aligned with business needs and platform capabilities.\n* Support onboarding and integration activities involving APIs, authentication, authorization, and service integrations.\n* Identify, analyze, troubleshoot, and resolve technical or process-related issues throughout the onboarding lifecycle.\n* Provide technical consultation and guidance to stakeholders during solution design, onboarding, and adoption.\n* Communicate technical concepts clearly to both technical and non-technical stakeholders.\n* Coordinate across teams to manage dependencies and drive onboarding activities through completion.\n\n**Skill Requirements**\n----------------------\n\n* Strong requirement-gathering and analytical skills.\n* Strong verbal and written communication skills.\n* Ability to translate business requirements into practical technical solutions.\n* Good understanding of REST APIs, API integrations, authentication, and authorization concepts.\n* Strong problem-solving and troubleshooting skills.\n* Ability to work effectively with engineering teams, business stakeholders, and other cross-functional teams.\n* Strong solution-design and technical-consulting capabilities.\n\n**Must Have Skill**\n-------------------\n\nBusiness Analysis,Data Analytics,Agile Methodology\n\n**Good to Have Skill**\n----------------------\n\n**Other Requirements**\n----------------------\n\n**Preferred / Added Advantage**\n\n* Previous QA or testing experience is an added advantage, particularly experience with API testing, integration testing, and troubleshooting.\n* Hands-on experience with tools such as Bruno or Swagger/OpenAPI is beneficial.\n* Understanding of authentication and authorization mechanisms such as OAuth 2.0, client credentials, t",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 69,
+        "alignedSkills": [
+          "Business Analysis",
+          "API Integrations"
+        ],
+        "missingKeywords": [
+          "Agile"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, API Integrations, tailored for Lead Business Analyst - Data Analysis, Agile methodology at HCLTech.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to HCLTech's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, API Integrations through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "HCLTech Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Lead Business Analyst - Data Analysis, Agile methodology at HCLTech — Ritik Mandal",
+        "body": "Hi HCLTech Hiring Team,\n\nI saw your recent Lead Business Analyst - Data Analysis, Agile methodology opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, API Integrations), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-10T08:00:17.296161+00:00",
+      "updatedAt": "2026-12-10T08:00:17.296161+00:00"
+    },
+    {
+      "id": "job_1796889624_0",
+      "title": "Consultant | Business Analyst | Mumbai | Operations, Industry & Domain Solutions",
+      "company": "Deloitte",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-10T08:00:17.296161+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=d9008b93c5e619b5",
+      "easyApply": false,
+      "description": "**Consultant | Business Analyst | Mumbai | Operations, Industry & Domain Solutions**\n  \n• **Job requisition ID** : 105258\n  \n• **Location**: Mumbai\n  \n• **Entity**: Deloitte Touche Tohmatsu India LLP\n\nPast experience of working as Business Analyst in digital implementation projects, B.Tech/BE degree in Computer Science or Information Technology. OR • A degree in Master of Business Administration / PGDM\n\n  \n\n* Ability to act as an interface between the technical team and business team, understanding business requirements and communicating them to the tech teams, documenting requirements, acting as internal clients to supervise functional testing\n\n  \n\n* Experience of creating user stories, process flow diagrams, validate wireframes/ mockups with UX designers. Ability to define test conditions to validate the development & quality of the application\n\n  \n\n* Ability to demonstrate the functionalities to key business users. Ability to do interdependency analysis and impact assessment on other business process,",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 66,
+        "alignedSkills": [
+          "ATS"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in ATS, tailored for Consultant | Business Analyst | Mumbai | Operations, Industry & Domain Solutions at Deloitte.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Deloitte's requirements.",
+          "Highlighted hands-on delivery in ATS through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Deloitte Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Consultant | Business Analyst | Mumbai | Operations, Industry & Domain Solutions at Deloitte — Ritik Mandal",
+        "body": "Hi Deloitte Hiring Team,\n\nI saw your recent Consultant | Business Analyst | Mumbai | Operations, Industry & Domain Solutions opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (ATS), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-10T08:00:17.296161+00:00",
+      "updatedAt": "2026-12-10T08:00:17.296161+00:00"
+    },
     {
       "id": "job_1796841648_20",
       "title": "Technical Product Manager - Smart Cabin",
