@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-13T01:42:59.135423+00:00"
+      "lastRunAt": "2026-12-13T15:19:28.264478+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,421 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1797175329_9",
+      "title": "Sr. Consultant - Enterprise Risk Advisory 4C",
+      "company": "Genpact",
+      "location": "HR, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-13T15:19:28.264478+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=f4787ac96e822d89",
+      "easyApply": false,
+      "description": "Sr. Consultant - Enterprise Risk Advisory\n\n**Ready to turn bold ideas into real-world impact?**  \nAt Genpact, we don’t just adapt to change, we lead it. AI and digital innovation are transforming the way businesses work, and we’re at the forefront of it. Genpact’s AI Gigafactory, our industry-first accelerator, exemplifies how we scale advanced technology solutions to help global enterprises work smarter, grow faster, and transform at scale. Whether tackling complex challenges through large-scale models or agentic AI, our breakthrough solutions tackle companies’ most complex challenges.  \n  \nIf you thrive in a fast-moving, innovation-driven environment, love building and deploying cutting-edge AI solutions, and want to push the boundaries of what’s possible, this is your moment.  \n  \nGenpact (NYSE: G) is an agentic and advanced technology solutions company. We leverage process intelligence and artificial intelligence to deliver measurable outcomes. With a strong partner ecosystem and decades of client trust, we provide innovative solutions that transform how businesses run. Powered by a team with an active learning mindset and client centricity at its core, we deliver lasting value for the world’s leading enterprises.  \nGet to know us at genpact.com and on LinkedIn, YouTube, X, and Facebook.\n\n**Job Description**\n\nIn this role you will be responsible for team handling on large projects encompassing the entire gamut of SOX from conceptualization to crafting to implementation of the entire SOX program including documentation and control testing evaluating internal controls reliability of financial reporting compliance with applicable laws and regulations and effectiveness and efficiency of operations including cost management. This should be a SOX framework implementer role.  \nResponsibilities:  \n\n* Play a key role in leading small team in assignments including developing project plans allocating resources and leading staff members.\n* Experience of leading / handling SOX and Audit engagements\n* Ability to craft and assess process and controls and drive improvements\n* Experience in service delivery team handling work with all levels of staff and supervision of team members\n* Good analytical and interpersonal skills\n* Good understanding of technical platforms and risk management practices\n* Ability to address queries on SOX and audit issues.\n* Preferred experience of working in international client facing roles on SOX and Audit engagements.\n\n**Qualifications**\n",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Sr. Consultant - Enterprise Risk Advisory 4C at Genpact.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Genpact's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Genpact Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Sr. Consultant - Enterprise Risk Advisory 4C at Genpact — Ritik Mandal",
+        "body": "Hi Genpact Hiring Team,\n\nI saw your recent Sr. Consultant - Enterprise Risk Advisory 4C opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-13T15:19:28.264478+00:00",
+      "updatedAt": "2026-12-13T15:19:28.264478+00:00"
+    },
+    {
+      "id": "job_1797175326_8",
+      "title": "Associate General Manager - Engineering (MES)",
+      "company": "Piramal Pharma",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-13T15:19:28.264478+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=d59360bf024abec4",
+      "easyApply": false,
+      "description": "***Be the First to Apply***\n\n**Division**\n\nPiramal Pharma Solutions\n\nPiramal Pharma Solutions is a contract development and manufacturing organization (CDMO), offering end-to-end development and manufacturing solutions across the drug life cycle. We serve our clients through a globally integrated network of facilities in North America, Europe and Asia.\n\nThis enables us to offer a comprehensive range of services including Drug Discovery Solutions, Process & Pharmaceutical Development services, Clinical Trial Supplies, Commercial supply of APIs and Finished dosage forms. We also offer specialized services like development and manufacture of Highly Potent APIs and Antibody Drug Conjugation.\n\nOur capability as an integrated service provider & experience with various technologies enables us to serve Innovator and Generic companies worldwide.\n\nFor more details, please visit : www.piramalpharmasolutions.com\n\nJob Title\n\nAssociate General Manager - Engineering (MES)\n\nJob Description\n\nBusiness: Piramal Pharma Solutions\n  \nDepartment: Projects\n  \nLocation: Kurla, Mumbai\n  \nTravel: High\n\nBusiness: Piramal Pharma Solutions  \nDepartment: Projects  \nLocation: Kurla, Mumbai  \nTravel: High\n\n**Job Overview**  \nWe are looking for a highly experienced and results-driven Subject Matter Expert (SME) in Manufacturing Automation & Digitization to lead the strategic implementation of digital systems across manufacturing operations. This role requires expertise in Manufacturing Execution Systems (MES), Energy Management Systems (EMS), Computerized Maintenance Management Systems (CMMS), and Operational Technology (OT) upgrades.\n\nAn added advantage would be hands-on experience in capital projects as an Automation and Instrumentation Lead, particularly in greenfield and brownfield project environments.\n\nThe SME will be responsible for developing and executing strategies that drive digital transformation, improve plant efficiency, enhance data-driven decision-making, and ensure seamless integration of automation systems across the enterprise.\n\n**Experience**\n\n**10+ years** of experience in manufacturing automation and digital systems within a regulated industry (preferably Pharma, Chemicals, or Life Sciences).\n\n**Key Roles/Responsibilities:**\n\n  \n\n* Lead MES, EMS, and CMMS Implementation: Drive end-to-end design, selection, and deployment of digital platforms across manufacturing sites.\n* Define Digitization Roadmap: Develop strategic plans for digital transformation in collaboration w",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 51,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "API",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate General Manager - Engineering (MES) at Piramal Pharma.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Piramal Pharma's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Piramal Pharma Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate General Manager - Engineering (MES) at Piramal Pharma — Ritik Mandal",
+        "body": "Hi Piramal Pharma Hiring Team,\n\nI saw your recent Associate General Manager - Engineering (MES) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-13T15:19:28.264478+00:00",
+      "updatedAt": "2026-12-13T15:19:28.264478+00:00"
+    },
+    {
+      "id": "job_1797175319_7",
+      "title": "Software Development Engineer, Time & Pay Innovation",
+      "company": "Amazon.com",
+      "location": "TS, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-13T15:19:28.264478+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=a2421f927c1f239f",
+      "easyApply": false,
+      "description": "**DESCRIPTION**\n---------------\n\nAmazon is one of the largest employers on the planet with hundreds of thousands of employees across the globe. Come join us in our journey to deliver solutions for one of the most complex domains in People eXperience Technology (PXT). Your code determines how Amazon associates get paid — accurately, on time, every single day. As an SDE-II in Time and Pay Innovation, you own and deliver features across one of Amazon's most critical real-time platforms: a high-throughput, event-driven architecture processing millions of IoT punch events globally. You don't just write code — you own systems. We own and deliver technology to manage employee time expectations and compute their pay, globally, for all our current and emerging businesses. At the core, we are in the business of analytics — real-time and event-driven — of data collected from IoT devices (time clocks) and web user interfaces. We own our own high-availability services to support this processing, and require the ability to work from replay-able, auditable \"truth\" for any point in an employee's timeline. Our business rules are complex and arcane, varying by role, business, and jurisdiction. We are solving all these problems at Amazon scale, an order of magnitude larger than supported by any commodity solutions and growing exponentially.  \n  \nWe are looking for a Software Development Engineer II who is a strong, independent builder with growing design maturity. You take ownership of significant features and components, drive them from design through production, and operate them with high standards. You write high-quality code, make sound technical decisions with appropriate trade-offs, and proactively improve the systems you touch. You are developing your ability to influence design direction, mentor junior engineers, and think beyond your immediate deliverables to the health of the broader system.  \n  \nKey job responsibilities  \n\n* Own the design and delivery of significant features and components across scalable, multi-tiered applications and services. Drive projects from requirements through design, implementation, testing, deployment, and production operation.\n\nWrite high-quality, well-tested production code using modern languages, design patterns, and frameworks. Hold yourself and your peers to high standards through thorough code reviews.  \n\n* Make sound technical decisions with appropriate trade-offs. Evaluate options for caching, retry strategies, concurrency, and",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Software Development Engineer, Time & Pay Innovation at Amazon.com.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Amazon.com's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Amazon.com Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Software Development Engineer, Time & Pay Innovation at Amazon.com — Ritik Mandal",
+        "body": "Hi Amazon.com Hiring Team,\n\nI saw your recent Software Development Engineer, Time & Pay Innovation opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-13T15:19:28.264478+00:00",
+      "updatedAt": "2026-12-13T15:19:28.264478+00:00"
+    },
+    {
+      "id": "job_1797175259_6",
+      "title": "Delivery Leader - Insurance 2",
+      "company": "Genpact",
+      "location": "HR, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-13T15:19:28.264478+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=8ba87f57805f8bfa",
+      "easyApply": false,
+      "description": "Delivery Leader - Insurance\n\n**Ready to turn bold ideas into real-world impact?**  \nAt Genpact, we don’t just adapt to change, we lead it. AI and digital innovation are transforming the way businesses work, and we’re at the forefront of it. Genpact’s AI Gigafactory, our industry-first accelerator, exemplifies how we scale advanced technology solutions to help global enterprises work smarter, grow faster, and transform at scale. Whether tackling complex challenges through large-scale models or agentic AI, our breakthrough solutions tackle companies’ most complex challenges.  \n  \nIf you thrive in a fast-moving, innovation-driven environment, love building and deploying cutting-edge AI solutions, and want to push the boundaries of what’s possible, this is your moment.  \n  \nGenpact (NYSE: G) is an agentic and advanced technology solutions company. We leverage process intelligence and artificial intelligence to deliver measurable outcomes. With a strong partner ecosystem and decades of client trust, we provide innovative solutions that transform how businesses run. Powered by a team with an active learning mindset and client centricity at its core, we deliver lasting value for the world’s leading enterprises.  \nGet to know us at genpact.com and on LinkedIn, YouTube, X, and Facebook.\n\n**Job Description**\n\nResponsibilities: Lead transformation initiatives within the Insurance vertical, including process optimization, digital asset implementation, and standard methodology frameworks to drive operational efficiency. Engage proactively with clients to understand pain points, address concerns, and deliver solutions that enhance satisfaction and operational outcomes. Provide mentorship and direction to the operations team, fostering a culture of learning, accountability, and high performance. Align team goals with customer objectives, ensuring consistent delivery on commitments and driving measurable results. Identify potential risks, develop mitigation strategies, and maintain proactive oversight of operational challenges. Build and maintain strong client relationships, improve Net Promoter Scores, manage the existing business portfolio, and contribute to revenue growth. Apply industry knowledge, Lean Six Sigma principles, and data-driven insights to evaluate opportunities, implement improvements, and drive continuous operational excellence.\n\n**Qualifications**\n\nBachelors - Actuarial Science, Bachelors - Economics, Bachelors - Finance, Bachelors - Risk Management and",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 51,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "API",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Delivery Leader - Insurance 2 at Genpact.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Genpact's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Genpact Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Delivery Leader - Insurance 2 at Genpact — Ritik Mandal",
+        "body": "Hi Genpact Hiring Team,\n\nI saw your recent Delivery Leader - Insurance 2 opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-13T15:19:28.264478+00:00",
+      "updatedAt": "2026-12-13T15:19:28.264478+00:00"
+    },
+    {
+      "id": "job_1797175254_5",
+      "title": "Functional Analyst",
+      "company": "InfoVision Inc.",
+      "location": "Bengaluru, Karnataka, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-13T15:19:28.264478+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4354393529",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Functional Analyst at InfoVision Inc..",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to InfoVision Inc.'s requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "InfoVision Inc. Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Functional Analyst at InfoVision Inc. — Ritik Mandal",
+        "body": "Hi InfoVision Inc. Hiring Team,\n\nI saw your recent Functional Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-13T15:19:28.264478+00:00",
+      "updatedAt": "2026-12-13T15:19:28.264478+00:00"
+    },
+    {
+      "id": "job_1797175243_4",
+      "title": "Business Analyst (Java & Python)",
+      "company": "NTT DATA North America",
+      "location": "Bangalore Urban, Karnataka, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-13T15:19:28.264478+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4484982557",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst (Java & Python) at NTT DATA North America.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to NTT DATA North America's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "NTT DATA North America Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst (Java & Python) at NTT DATA North America — Ritik Mandal",
+        "body": "Hi NTT DATA North America Hiring Team,\n\nI saw your recent Business Analyst (Java & Python) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-13T15:19:28.264478+00:00",
+      "updatedAt": "2026-12-13T15:19:28.264478+00:00"
+    },
+    {
+      "id": "job_1797175243_3",
+      "title": "Business Analyst – Veeva Vault",
+      "company": "Talentgigs",
+      "location": "Hyderabad, Telangana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-13T15:19:28.264478+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4500906831",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst – Veeva Vault at Talentgigs.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Talentgigs's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Talentgigs Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst – Veeva Vault at Talentgigs — Ritik Mandal",
+        "body": "Hi Talentgigs Hiring Team,\n\nI saw your recent Business Analyst – Veeva Vault opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-13T15:19:28.264478+00:00",
+      "updatedAt": "2026-12-13T15:19:28.264478+00:00"
+    },
+    {
+      "id": "job_1797175230_2",
+      "title": "Business Analyst Support, IES Titan",
+      "company": "Amazon.com",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-13T15:19:28.264478+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=ba3bc809c3440fb2",
+      "easyApply": false,
+      "description": "**DESCRIPTION**\n---------------\n\nAre you customer obsessed, flexible, smart and analytical, strategic yet execution focused, hungry and passionate about e-commerce, experienced, and entrepreneurial leader with a strong work ethic? If yes, this opportunity will appeal to you.  \n  \nThe ideal candidate will be enthusiastic about managing challenging projects across multiple teams and locations. We are looking for a Business Analyst who shares Amazon's passion for the customer—someone who understands the Engineering and Business both. This role requires an individual with excellent understanding of SQL and query development, good business acumen and the ability to work with business, program and product teams. The successful candidate will be a self-starter comfortable with ambiguity, with strong attention to detail, an ability to work in a fast-paced and ever-changing environment, and driven by a desire to innovate in this space.  \n  \nTo be successful in this role you should have superior communication, presentation and organizational skills. Operating in a fast-moving and sometimes ambiguous environment you will work autonomously taking control and responsibility for achieving the objectives of the role. This role provides opportunities to develop original ideas, approaches, and solutions in a competitive and ever changing business climate. You will also partner with product management teams as well to identify long term features and programs to improve the seller and customer experience on the Amazon platform.  \n  \nKey job responsibilities  \n1. Strong SQL & data analysis skills (should be very comfortable writing ETL queries in Datanet/Cradle)\n  \n2. Highly proficient with MS Excel  \n3. Enabling effective decision making by retrieving and aggregating data from multiple sources and compiling it into a digestible and actionable format  \n4. Analyzing and solving business problems with focus on understanding root causes and driving forward-looking opportunities  \n5. Designing new metrics and enhance existing metrics to support the future state of business processes and ensure sustainability  \n6. Understanding tools and processes and driving seller adoption  \n7. Communicating complex analysis and insights to stakeholders and business leaders, both verbally and in writing.\n\n**BASIC QUALIFICATIONS**\n------------------------\n\n* 1+ years of data analytics or automation experience\n* 1+ years of capacity planning, operations planning, business analysis or similar exper",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 69,
+        "alignedSkills": [
+          "Business Analysis",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, SQL, tailored for Business Analyst Support, IES Titan at Amazon.com.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Amazon.com's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Amazon.com Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst Support, IES Titan at Amazon.com — Ritik Mandal",
+        "body": "Hi Amazon.com Hiring Team,\n\nI saw your recent Business Analyst Support, IES Titan opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-13T15:19:28.264478+00:00",
+      "updatedAt": "2026-12-13T15:19:28.264478+00:00"
+    },
+    {
+      "id": "job_1797175170_1",
+      "title": "Data Analyst",
+      "company": "Spinxhire AI",
+      "location": "TS, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-13T15:19:28.264478+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=55a17bacbea57167",
+      "easyApply": false,
+      "description": "**Job Title:** Data Analyst  \n**Company:** Spinnex Hire AI  \n**Location:** Hyderabad, Telangana (On-site / Hybrid)  \n**Employment Type:** Full-Time**About Spinnex Hire AI:**  \nSpinnex Hire AI is an innovative HR tech and talent acquisition company based in Hyderabad, Telangana. We leverage artificial intelligence and data-driven solutions to streamline recruitment, talent screening, and workforce operations.**Role Overview:**  \nWe are looking for a detail-oriented **Data Analyst** to join our Hyderabad team. In this role, you will analyze hiring metrics, evaluate recruitment funnel performance, and turn complex datasets into actionable insights that optimize our AI-driven talent solutions.**Key Responsibilities:**\n\n* Collect, clean, and validate recruitment, operational, and candidate datasets from internal ATS platforms and external sources.\n* Build and maintain interactive dashboards to track hiring KPIs, turnaround times, and sourcing effectiveness using **Power BI** or **Tableau**.\n* Write efficient **SQL** queries to extract, transform, and analyze large datasets.\n* Identify trends, bottlenecks, and opportunities across talent acquisition workflows to support business decisions.\n* Collaborate with HR operations, product, and leadership teams to present clear, data-backed recommendations.\n\n**Required Qualifications:**\n\n* Bachelor’s degree in Engineering, Computer Science, Statistics, Data Science, or a related field.\n* Strong proficiency in **SQL** and **Advanced Excel** (Pivot Tables, VLOOKUP/XLOOKUP, Macros).\n* Hands-on experience with data visualization tools such as **Power BI** or **Tableau**.\n* Working knowledge of **Python** or **R** for data cleaning and statistical analysis.\n* Strong analytical mindset with clear written and verbal communication skills.\n\n**Preferred Qualifications:**\n\n* Prior experience analyzing HR, recruitment, or Applicant Tracking System (ATS) data.\n* Familiarity with data modeling and basic ETL workflows.\n\n**What We Offer:**\n\n* Competitive compensation package aligned with industry standards.\n* Opportunity to work closely with AI-driven recruitment technologies in a fast-growing Hyderabad tech environment.\n* Career growth and hands-on learning across analytics and HR tech operations.\n\n**How to Apply:**  \nInterested candidates can submit their updated resume (along with any relevant portfolio or GitHub project links) directly through this portal or send it to **[Insert Official Spinnex Hire AI Email]**.\n\nPay: ₹30,000.00 - ",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "SQL",
+          "ATS"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, ATS, tailored for Data Analyst at Spinxhire AI.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Spinxhire AI's requirements.",
+          "Highlighted hands-on delivery in SQL, ATS through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Spinxhire AI Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Data Analyst at Spinxhire AI — Ritik Mandal",
+        "body": "Hi Spinxhire AI Hiring Team,\n\nI saw your recent Data Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL, ATS), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-13T15:19:28.264478+00:00",
+      "updatedAt": "2026-12-13T15:19:28.264478+00:00"
+    },
+    {
+      "id": "job_1797175169_0",
+      "title": "Data Analyst",
+      "company": "Chashma99.com",
+      "location": "BR, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-13T15:19:28.264478+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=ecf10709a0dd7a02",
+      "easyApply": false,
+      "description": "WE ARE HIRING!DATA ANALYST\n\nWe are looking for a skilled, detail-oriented and analytical Data Analyst to join our team. The ideal candidate should have strong analytical abilities, good computer knowledge and the ability to convert raw data into meaningful business insights.\n\nKey Responsibilities\n\n* Collect, clean and analyse business data.\n* Prepare daily, weekly and monthly MIS reports.\n* Maintain sales, purchase, inventory and operational data.\n* Track business performance and identify trends.\n* Prepare Excel reports, dashboards and data presentations.\n* Monitor store-wise and employee-wise performance.\n* Identify business improvement opportunities through data analysis.\n* Coordinate with different departments for data collection and reporting.\n\nRequired Skills\n\n* Strong knowledge of MS Excel (VLOOKUP, XLOOKUP, Pivot Tables, formulas).\n* Knowledge of Google Sheets.\n* Good analytical and problem-solving skills.\n* Knowledge of Power BI is an added advantage.\n* Basic knowledge of SQL is preferred.\n* Good communication and reporting skills.\n* Accuracy, attention to detail and time management.\n\nJob Details\n\n**Position:** Data Analyst  \n**Department:** Operations / MIS  \n**Experience:** Freshers and experienced candidates can apply.\n\nApply Now!\n\nInterested candidates can share their updated resume with us.\n\n**Be a part of our growing team!**\n\nPay: ₹12,000.00 - ₹25,000.00 per month\n\nBenefits:\n\n* Health insurance\n* Leave encashment\n* Provident Fund\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Data Analyst at Chashma99.com.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Chashma99.com's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Chashma99.com Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Data Analyst at Chashma99.com — Ritik Mandal",
+        "body": "Hi Chashma99.com Hiring Team,\n\nI saw your recent Data Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-13T15:19:28.264478+00:00",
+      "updatedAt": "2026-12-13T15:19:28.264478+00:00"
+    },
     {
       "id": "job_1797126250_18",
       "title": "Production & Logistics Lead",
