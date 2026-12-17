@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-17T07:57:06.796640+00:00"
+      "lastRunAt": "2026-12-17T14:51:13.841207+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,170 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1797519133_3",
+      "title": "Junior Consultant",
+      "company": "Archetype",
+      "location": "MP, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T14:51:13.841207+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=640e8bb8a591b0b7",
+      "easyApply": false,
+      "description": "##### **Join Archetype**\n\nAt Archetype, you help clients think bigger, go further, and achieve more. With over 40 years of experience and 21 offices worldwide, you join a team of 650+ creative individuals turning ambitions into success.\n\nOur people are the heart of our achievements. Whether you're starting out or a seasoned pro, if you take pride in your work and have bold ambitions, Archetype might be the place for you. You are a creative thinker, problem solver, and storyteller. You thrive in a high-standard environment, where curiosity is encouraged, ambition celebrated, and kindness valued. As a self-motivated storyteller, you break new ground with strategic, creative campaigns.\n\nWe are committed to diversity, equity, and inclusion. Your unique ideas and perspectives help us do our best work and make a difference in the world.\n\n##### **About You**\n\nWe are looking for a motivated and detail-oriented communications professional to join our team as a Public Relations Associate Consultant. You are eager to learn and excel in executing PR campaigns, supporting the team with various tasks. You understand the importance of aligning PR strategies with broader business goals and can navigate complex challenges with ease.  \n  \nAs an Associate Consultant, you bring strong written and verbal communication skills, a collaborative spirit, and a keen eye for detail. You thrive in a fast-paced environment and are ready to contribute to our team’s success. You will maintain insights and gain understanding of industry trends, competitors, and other macro-factors through research and media monitoring. ensuring that our strategies are always informed and impactful.  \n\n##### **What You Do**\n\nAs an Associate Consultant, you will be an integral part of our dynamic team, responsible for supporting the Consultants in delivering exceptional service to our clients. You will play an important role in executing communication strategies and ensuring the successful implementation of PR campaigns.  \n\n* Primarily responsible for the execution of PR and social media campaigns through managing client accounts\n* Drive smooth execution of PR and social media campaigns\n* Responsible for writing event plans, articles, presentations, press releases, blog posts, etc\n* Collaborate with the client and the team by proposing best public relations ideas through keeping up to date with the latest public relations news of different industries across different markets\n\n##### **What You Offer**\n\n* Und",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Junior Consultant at Archetype.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Archetype's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Archetype Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Junior Consultant at Archetype — Ritik Mandal",
+        "body": "Hi Archetype Hiring Team,\n\nI saw your recent Junior Consultant opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T14:51:13.841207+00:00",
+      "updatedAt": "2026-12-17T14:51:13.841207+00:00"
+    },
+    {
+      "id": "job_1797519123_2",
+      "title": "Business Analyst",
+      "company": "Team Computers Pvt Ltd",
+      "location": "HR, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T14:51:13.841207+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=ffdd761b98ae1a45",
+      "easyApply": false,
+      "description": "### **Location:**\n\nGurgaon, Haryana, India\n\n### **Job Description**\n\nPosition Title: Power BI Developer InternDepartment: Data Analytics / ITRole Type: InternshipOverview & Key Responsibilities:Build, test, and maintain interactive Power BI dashboards, KPI cards, and visual reports.Clean, transform, and model raw data using Power Query.Write DAX measures and calculated columns.Collaborate with stakeholders to gather reporting requirements and validate data accuracy.Required Skills:Proficiency in Power BI (Desktop, DAX, Power Query).Working knowledge of SQL (PostgreSQL/MySQL).Proficiency in Advanced Excel.Background in B.Tech / B.E. or related quantitative field.",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Business Analyst at Team Computers Pvt Ltd.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Team Computers Pvt Ltd's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Team Computers Pvt Ltd Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at Team Computers Pvt Ltd — Ritik Mandal",
+        "body": "Hi Team Computers Pvt Ltd Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T14:51:13.841207+00:00",
+      "updatedAt": "2026-12-17T14:51:13.841207+00:00"
+    },
+    {
+      "id": "job_1797519104_1",
+      "title": "Business Analyst 4A",
+      "company": "Genpact",
+      "location": "TS, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T14:51:13.841207+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=70fc92a127d1c6cf",
+      "easyApply": false,
+      "description": "Business Analyst\n\n**Ready to turn bold ideas into real-world impact?**  \nAt Genpact, we don’t just adapt to change, we lead it. AI and digital innovation are transforming the way businesses work, and we’re at the forefront of it. Genpact’s AI Gigafactory, our industry-first accelerator, exemplifies how we scale advanced technology solutions to help global enterprises work smarter, grow faster, and transform at scale. Whether tackling complex challenges through large-scale models or agentic AI, our breakthrough solutions tackle companies’ most complex challenges.  \n  \nIf you thrive in a fast-moving, innovation-driven environment, love building and deploying cutting-edge AI solutions, and want to push the boundaries of what’s possible, this is your moment.  \n  \nGenpact (NYSE: G) is an agentic and advanced technology solutions company. We leverage process intelligence and artificial intelligence to deliver measurable outcomes. With a strong partner ecosystem and decades of client trust, we provide innovative solutions that transform how businesses run. Powered by a team with an active learning mindset and client centricity at its core, we deliver lasting value for the world’s leading enterprises.  \nGet to know us at genpact.com and on LinkedIn, YouTube, X, and Facebook.\n\n**Job Description**\n\n* Writing T-SQL Queries using joins and Sub queries in MS SQL Server/Oracle.\n* T-SQL development skills to write complex queries involving multiple tables, Joins.\n* Creating & modifying tables, fields, constraints in MS SQL Server/Oracle\n* Strong hands-on experience in optimizing database performance and Query performance\n* Must have good experience in testing and troubleshooting database issues\n* Advance SQL functions\n* Creating / modifying stored procedures in MS SQL Server/Oracle.\n* Knowledge on creating Views / Triggers / Functions\n\n* Analytical mindset and sound knowledge of MS-Excel is Preferred\n* Knowledge on designing Data model (Star / Snowflake Schema).\n\n**Qualifications**\n\nBachelors - Economics, Masters - Business Administration, Masters - Business Analytics\n\n**Certifications**\n\nCertified Business Analysis Professional (CBAP) - Upgrad\n\n**Required Skills**\n\nDatabase Analysis, Database Management\n\n**Language**\n\nEnglish (Required)\n\n**Language Proficiency -**\n\nEnglish (OVERALL - Advanced - C1)\n\n**Additional Job Location -**\n\n**Job Type**\n\nRegular\n\n**Master Skill List -**\n\nTechnology Advisory\n\n**Remote Type -**\n\nHybrid\n\n**Work Shift -**\n\nEvening Job (India)\n\n**Why j",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 69,
+        "alignedSkills": [
+          "Business Analysis",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, SQL, tailored for Business Analyst 4A at Genpact.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Genpact's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Genpact Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst 4A at Genpact — Ritik Mandal",
+        "body": "Hi Genpact Hiring Team,\n\nI saw your recent Business Analyst 4A opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T14:51:13.841207+00:00",
+      "updatedAt": "2026-12-17T14:51:13.841207+00:00"
+    },
+    {
+      "id": "job_1797519101_0",
+      "title": "Business Analyst",
+      "company": "Standard Chartered Bank",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T14:51:13.841207+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=db99345391a834b9",
+      "easyApply": false,
+      "description": "Requisition Number: 68369\n\nJob Location: Bangalore, IND\n\nGlobal Grade: Band 6\n\nWork Type: Office Working\n\nEmployment Type: Permanent\n\nPosting Start Date: 16/12/2026\n\nPosting End Date: 23/12/2026\n\n:\n\n**Job Summary**\n---------------\n\n* The role plays a key role in supporting the delivery of data management and privacy transformation initiatives by translating business needs into clear requirements and effective technology solutions.\n\n* The role works closely with business, technology and compliance stakeholders to analyse and improve processes, define business requirements, support solution design and testing, and facilitate successful implementation.\n\n* Through structured analysis, stakeholder collaboration and Agile delivery practices, the role contributes to enhancing operational efficiency, strengthening data governance and privacy capabilities, and delivering sustainable, business-focused outcomes.\n\n**Key Responsibilities**\n------------------------\n\n**Business Requirements & Analysis**  \n• Engage stakeholders to gather, analyse and validate business requirements.\n  \n• Develop clear Business Requirements Documents (BRDs), user stories and acceptance criteria.\n  \n• Identify business gaps and opportunities for process improvement and simplification.\n  \n• Define reporting and data visualisation requirements to support business decisions.\n\n**Business Process & Solution Design**  \n• Document current-state (AS-IS) and future-state (TO-BE) processes.\n  \n• Collaborate with Technology teams to translate business needs into effective solutions.\n  \n• Maintain traceability between requirements, solution design and business outcomes.\n  \n• Incorporate relevant data governance, privacy and compliance requirements into solution design.\n\n**Solution Delivery & Testing**  \n• Support Program Managers and Project Leads with requirements clarification, developer coordination and delivery documentation.\n  \n• Define test scenarios, coordinate User Acceptance Testing (UAT) and support defect resolution.\n  \n• Validate delivered solutions against agreed business requirements and acceptance criteria.\n\n**Agile Delivery & Change Management**  \n• Participate in Agile ceremonies, backlog refinement and sprint planning.\n  \n• Support implementation readiness, change adoption and transition to business-as-usual operations.\n  \n• Identify and escalate delivery risks, issues and dependencies.\n\n**Stakeholder Engagement & Governance**  \n• Collaborate with Business, Technology, Compliance and C",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [
+          "BRDs",
+          "UAT",
+          "Agile"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for Business Analyst at Standard Chartered Bank.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Standard Chartered Bank's requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Standard Chartered Bank Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at Standard Chartered Bank — Ritik Mandal",
+        "body": "Hi Standard Chartered Bank Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T14:51:13.841207+00:00",
+      "updatedAt": "2026-12-17T14:51:13.841207+00:00"
+    },
     {
       "id": "job_1797494302_6",
       "title": "Strategic Procurement Specialist",
