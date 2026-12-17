@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-17T01:14:33.701929+00:00"
+      "lastRunAt": "2026-12-17T07:57:06.796640+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,290 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1797494302_6",
+      "title": "Strategic Procurement Specialist",
+      "company": "Siemens",
+      "location": "Panaji, Goa, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T07:57:06.796640+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4501142847",
+      "easyApply": false,
+      "description": "Strategic Procurement Specialist at Siemens",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Strategic Procurement Specialist at Siemens.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Siemens's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Siemens Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Strategic Procurement Specialist at Siemens — Ritik Mandal",
+        "body": "Hi Siemens Hiring Team,\n\nI saw your recent Strategic Procurement Specialist opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T07:57:06.796640+00:00",
+      "updatedAt": "2026-12-17T07:57:06.796640+00:00"
+    },
+    {
+      "id": "job_1797494298_5",
+      "title": "Junior Associate",
+      "company": "Lincoln Electric",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T07:57:06.796640+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=dd08b0fb7ded6e0f",
+      "easyApply": false,
+      "description": "Lincoln Electric is a high-performance industrial machinery and technology leader who helps customers manufacture and maintain vital equipment and infrastructure. Lincoln Electric’s innovative solutions enable higher quality and productivity across a variety of processes including welding, cutting, brazing, machining, process automation, and field repair. The Company leverages proprietary technologies and expertise in materials science, power electronics, automation, and intelligent software to help customers build better and achieve resilience in their operations. Headquartered in Cleveland, Ohio, Lincoln Electric is the essential ‘Linc’ that keeps the economy running. The Company operates 71 manufacturing and automation facilities across 20 countries and serves customers in over 160 countries. For more information about Lincoln Electric and its products and services, visit the Company’s website at https://www.lincolnelectric.com.\n\n  \n\nLocation: **Chennai**\n  \nReq ID: **30701**\n\n  \n\n**Job Responsibilities**\n------------------------\n\n**PURPOSE*****:*** Provide first line support to Lincoln Electric global businesses covering SAP’s Financial Accounting (FI) and Controlling (CO) and finance localization in EMEAR region. Primary areas covered will include financial accounting like general ledger, accounts receivables, accounts payables, fixed asset accounting and inventory management and costing like cost center accounting, product costing, profitability analysis and profit center accounting. Support to legal reporting to authorities like DART, JPK, SAFT-PT, SII, SDI. Support EDI intercompany transactions (Invoices),Taxes, Intrastat.\n\n  \n\n* Identify the reported incident as Corrective or Adaptive.\n* Open tickets in Topdesk and follow them until closed and User Acceptance of the solution provided.\n* Corrective incidents identify if it’s related to Security, Data Problem or program issue.\n* Escalate open incidents to second like support if they can’t solve it.\n* Review, research and document all SAP system change requests received from the business affecting the Finance and Accounting areas.\n* Prepare documentation of current SAP incidents. Document time spent on specific projects using Lincoln’s time tracking tools.\n* Perform data analysis as requested; perform and document system testing of configuration changes.\n* Check IDOC in error status and follow up until fixed.\n\n**Job Requirements**\n--------------------\n\n* Solid experience in programming/configuration,",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Junior Associate at Lincoln Electric.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Lincoln Electric's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Lincoln Electric Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Junior Associate at Lincoln Electric — Ritik Mandal",
+        "body": "Hi Lincoln Electric Hiring Team,\n\nI saw your recent Junior Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T07:57:06.796640+00:00",
+      "updatedAt": "2026-12-17T07:57:06.796640+00:00"
+    },
+    {
+      "id": "job_1797494297_4",
+      "title": "Associate Product owner",
+      "company": "Webbee Global",
+      "location": "UP, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T07:57:06.796640+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=3e5ac4a32847f379",
+      "easyApply": false,
+      "description": "Assistant Product Owner – SaaS & E-commerce\n\nIntegrations\n\nLocation: Noida, Sector 62 – Work from Office\n\nExperience: 2–4 years\n\nEmployment Type: Full-time\n\nReports To: Product Head / Founder\n\nRole Purpose\n\nWebBee Global is looking for an Assistant Product Owner to take ownership of a SaaS\n\nproduct\n\ncovering roadmap planning, competitor analysis, requirements, wireframing, delivery a\n\nnd\n\nproduct-growth metrics.\n\nThe ideal candidate may come from a SaaS Business Analyst, Product Analyst, APM or\n\nImplementation/Integration Analyst background and should have strong structured thin\n\nking and\n\nproduct aptitude.\n\nKey Responsibilities\n\nProduct Roadmap & Ownership\n\n•Understand and progressively own the assigned product roadmap.\n\n•Identify product gaps from customers, competitors, partners and internal teams.\n\n•Prioritize improvements based on customer value, business impact and strategic\n\nimportance.\n\n•Differentiate individual customer requests from scalable product capabilities.\n\nCompetitor Analysis\n\n•Regularly analyze competitor features, workflows, pricing, positioning and UX.\n\n•Maintain structured feature-gap analysis.\n\n•Convert competitor observations into roadmap recommendations.\n\n•Monitor developments across relevant e-commerce and integration ecosystems.\n\nProduct Discovery & Requirements\n\n•Convert business problems into clear product requirements.\n\n•Create user stories, acceptance criteria, business rules and edge cases.\n\n•Challenge unclear requests before development starts.\n\n•Break large requirements into development-ready functionality.\n\nUI / Wireframing\n\n•Create low-fidelity wireframes and workflows.\n\n•Simplify complex product settings and integration workflows.\n\n•Define validations, messages, error states and expected behaviors.\n\nDelivery\n\n•Work closely with Development and QA.\n\n•Clarify requirements during implementation.\n\n•Review delivered functionality against intended behavior.\n\n•Participate in product acceptance before release.\n\nProduct Growth\n\nMonitor and improve metrics such as:\n\n•Activation\n\n•Onboarding completion\n\n•Trial-to-paid conversion\n\n•Feature adoption\n\n•Customer engagement\n\n•Retention\n\n•Error/failure rates\n\nCritical Issues\n\n•Participate in critical customer/product issue investigation.\n\n•Understand impact and expected vs actual behavior.\n\n•Identify whether the issue reflects a defect, limitation or product gap.\n\n•Ensure recurring issues feed back into the roadmap.\n\nRequired Profile\n\n•2-\n\n4 years in SaaS Business Analysis, Product Anal",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [
+          "API"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for Associate Product owner at Webbee Global.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Webbee Global's requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "hr@webbeeglobal.com",
+        "hiringManagerName": "Webbee Global Hiring Team",
+        "hiringManagerTitle": "Webbee Global Recruiting",
+        "emailSource": "Public company site (https://webbeeglobal.com/contact)",
+        "subject": "Associate Product owner at Webbee Global — Ritik Mandal",
+        "body": "Hi Webbee Global Hiring Team,\n\nI saw your recent Associate Product owner opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T07:57:06.796640+00:00",
+      "updatedAt": "2026-12-17T07:57:06.796640+00:00"
+    },
+    {
+      "id": "job_1797494295_3",
+      "title": "Business Analyst",
+      "company": "Barclays",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T07:57:06.796640+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=0c35d95fa855d511",
+      "easyApply": false,
+      "description": "Date live: 12/16/2026\n\nBusiness Area: Trade and Working Capital\n\nArea of Expertise: Change\n\nContract: Permanent\n\nReference Code: JR-0000135554\n\n  \n\nJoin us as a Business Analyst at Barclays where you will spearhead the evolution of our infrastructure and deployment pipelines, driving innovation and operational excellence. You will harness cutting-edge technology to build and manage robust, scalable and secure infrastructure, ensuring seamless delivery of our digital solutions.\n\nTo be successful as a Business Analyst, you should have experience with:\n\n* Experience supporting financial services platform replatforming or legacy system replacement programmes, including requirements relating to data migration, system integration, operational processes and client migration.\n* Experience supporting banking requirements throughout the delivery lifecycle, including requirements gathering, process and data review, user story creation, acceptance criteria definition, SIT/UAT activities, and business sign-off.\n* Experience of systems integration, data transformation, feed mapping, financial and operational reconciliation, and downstream reporting.\n\nSome other highly valued skills may include:\n\n  \n  \n\n* Knowledge of Trade and Working Capital products, with an understanding of the end-to-end transaction lifecycle.\n* Experience of the Corporate Technology landscape, particularly with reference to data mapping, reconciliation, and functional/regulatory reporting.\n* Experience working within Agile or SAFe delivery environments, including Jira, backlog refinement, PI Planning and prioritisation activities.\n  \n\n  \n\nYou may be assessed on key critical skills relevant for success in role, such as risk and controls, change and transformation, business acumen, strategic thinking and digital and technology, as well as job-specific technical skills.\n\nThe role is based out of Bengaluru.\n\n**Purpose of the role**\n\nTo support the organisation, achieve its strategic objectives by the identification of business requirements and solutions that address business problems and opportunities.\n\n**Accountabilities**\n\n* Identification and analysis of business problems and client requirements that require change within the organisation.\n* Development of business requirements that will address business problems and opportunities.\n* Collaboration with stakeholders to ensure that proposed solutions meet their needs and expectations.\n* Support the creation of business cases that justify investment in",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 51,
+        "alignedSkills": [
+          "Data Mapping"
+        ],
+        "missingKeywords": [
+          "Jira",
+          "UAT",
+          "API",
+          "Agile",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Data Mapping, tailored for Business Analyst at Barclays.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Barclays's requirements.",
+          "Highlighted hands-on delivery in Data Mapping through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Barclays Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at Barclays — Ritik Mandal",
+        "body": "Hi Barclays Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Data Mapping), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T07:57:06.796640+00:00",
+      "updatedAt": "2026-12-17T07:57:06.796640+00:00"
+    },
+    {
+      "id": "job_1797494239_2",
+      "title": "BUSINESS ANALYST L4",
+      "company": "Wipro",
+      "location": "DL, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T07:57:06.796640+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=a7acda242b871492",
+      "easyApply": false,
+      "description": "**Job Title:** **BUSINESS ANALYST L4**\n======================================\n\nCity: Delhi\n\nState/Province: Delhi\n\nPosting Start Date: 12/16/26\n\nWipro Limited (NYSE: WIT, BSE: 507685, NSE: WIPRO) is a leading technology services and consulting company focused on building innovative solutions that address clients’ most complex digital transformation needs. Leveraging our holistic portfolio of capabilities in consulting, design, engineering, and operations, we help clients realize their boldest ambitions and build future-ready, sustainable businesses. With over 230,000 employees and business partners across 65 countries, we deliver on the promise of helping our customers, colleagues, and communities thrive in an ever-changing world. For additional information, visit us at www.wipro.com.\n\n**Role Purpose**\n\nThe purpose of the role is to liaison and bridging the gap between customer and Wipro delivery team to comprehend and analyze customer requirements and articulating aptly to delivery teams thereby, ensuring right solutioning to the customer.\n\n**͏**\n-----\n\n**Do**\n\n1. Customer requirements gathering and engagement\n\n* Interface and coordinate with client engagement partners to understand the RFP/ RFI requirements\n* Detail out scope documents, functional & non-functional requirements, features etc ensuring all stated and unstated customer needs are captured\n* Construct workflow charts and diagrams, studying system capabilities, writing specification after thorough research and analysis of customer requirements\n* Engage and interact with internal team - project managers, pre-sales team, tech leads, architects to design and formulate accurate and timely response to RFP/RFIs\n* Understand and communicate the financial and operational impact of any changes\n* Periodic cadence with customers to seek clarifications and feedback wrt solution proposed for a particular RFP/ RFI and accordingly instructing delivery team to make changes in the design\n* Empower the customers through demonstration and presentation of the proposed solution/ prototype\n* Maintain relationships with customers to optimize business integration and lead generation\n* Ensure ongoing reviews and feedback from customers to improve and deliver better value (services/ products) to the customers\n\n**͏**\n-----\n\n2. Engage with delivery team to ensure right solution is proposed to the customer\n\na. Periodic cadence with delivery team to:\n\n* Provide them with customer feedback/ inputs on the proposed solution\n* ",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 66,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for BUSINESS ANALYST L4 at Wipro.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Wipro's requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Wipro Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "BUSINESS ANALYST L4 at Wipro — Ritik Mandal",
+        "body": "Hi Wipro Hiring Team,\n\nI saw your recent BUSINESS ANALYST L4 opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T07:57:06.796640+00:00",
+      "updatedAt": "2026-12-17T07:57:06.796640+00:00"
+    },
+    {
+      "id": "job_1797494234_1",
+      "title": "Business Analyst",
+      "company": "SentientGeeks Software and Consultancy Pvt. Ltd.",
+      "location": "WB, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T07:57:06.796640+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=fa5ce75467b03c45",
+      "easyApply": false,
+      "description": "SentientGeeks is seeking a Business Analyst to join our team. This role will involve client interaction, including managing international clients and understanding their requirements. The ideal candidate should possess basic technology knowledge and have the ability to communicate effectively with clients and internal teams. This opening is for the night shift position.\n\nQualifications:\n\n* Bachelor's degree in Business Administration/Computer Application/ Bachelor of Technology / MCA\n* 2-4 years of experience in business analysis in IT industry (Preferably IT service based)\n* Strong analytical and problem-solving skills\n* Proven experience in preparing proposals, BRD.\n* Excellent communication and interpersonal skills\n* Detail-oriented with strong organizational skills\n* Ability to thrive in a fast-paced, dynamic environment\n\nResponsibilities:\n\n* Participate in client calls and meetings for international domain.\n* Act as a liaison between clients and internal teams to ensure clear understanding of requirements.\n* Assist in gathering, documenting, and analyzing business requirements.\n* Collaborate with technical teams to translate business requirements into technical specifications.\n* Preparing Proposal and BRD based on the requirement understanding.\n* Writing Techno-Commercial proposal\n* Deliver good quality artefacts promptly to support decision making required by stakeholders\n* Early identification of project risks\n* Contingency and scenario planning\n* Rapid resolution of any issues\n* Scope change management\n* Provide technical solution support as needed.\n* Basic Understanding regarding Market APIs.\n\nJob Type: Full-time\n\nBenefits:\n\n* Health insurance\n* Leave encashment\n* Life insurance\n* Provident Fund\n\nAbility to commute/relocate:\n\n* Salt Lake, Kolkata, West Bengal: Reliably commute or planning to relocate before starting work (Required)\n\nApplication Question(s):\n\n* Do you have any knowledge in writing BRD,RFQ,FRD ?\n\nExperience:\n\n* Business analysis: 2 years (Required)\n* Proposal writing: 2 years (Required)\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [
+          "API",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for Business Analyst at SentientGeeks Software and Consultancy Pvt. Ltd..",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to SentientGeeks Software and Consultancy Pvt. Ltd.'s requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "SentientGeeks Software and Consultancy Pvt. Ltd. Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at SentientGeeks Software and Consultancy Pvt. Ltd. — Ritik Mandal",
+        "body": "Hi SentientGeeks Software and Consultancy Pvt. Ltd. Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T07:57:06.796640+00:00",
+      "updatedAt": "2026-12-17T07:57:06.796640+00:00"
+    },
+    {
+      "id": "job_1797494233_0",
+      "title": "Business Analyst ServiceNow APO",
+      "company": "Tech Next",
+      "location": "Remote, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T07:57:06.796640+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=2e3d97232b53f5e7",
+      "easyApply": false,
+      "description": "**Business Analyst ServiceNow APO**\n\n**Experience:** 6–10 years as a business analyst, with 3+ years on ServiceNow implementations.\n\n**Shift timing -** 10 A.M to 7 P.M or 2 P.M to 11 P.M (depends on the client).\n\n**Work mode -** Remote. BGV mandatory.\n\n**Role summary**:\n\nYou will turn accounts payable processes into **ServiceNow APO** workflows that agents and people run together. You sit between AP process owners, finance controllers and the ServiceNow build team, and you own requirements from discovery through go-live.\n\n**Responsibilities:**\n\n· Run discovery workshops with AP, procurement and finance stakeholders to map current invoice-to-pay processes, exceptions and controls.\n\n· Translate findings into user stories, acceptance criteria and process flows for ServiceNow APO and the Source-to-Pay Workspace.\n\n· Run fit-gap analysis against out-of-box APO capabilities: invoice intake, invoice case management, PO line mapping, matching, holds, disputes and supplier inquiries.\n\n· Define requirements for generative AI skills in APO (ServiceNow Otto / Now Assist), such as invoice data extraction, case summarisation and inquiry resolution, including human review points.\n\n· Document integration requirements with ERPs (SAP, Oracle, Coupa, Workday) and OCR or intake tools, working with the architect on data mapping.\n\n· Own the product backlog with the product owner: refine, prioritise and keep stories sprint-ready.\n\n· Write test scenarios, support SIT and lead UAT with business users; triage defects.\n\n· Define AP KPIs and reporting needs (cycle time, first-pass match, exception ageing, touchless rate) in Performance Analytics.\n\n· Prepare training material, SOPs and release notes; support change management and hypercare.\n\n**Must-have skills:**\n\n· **6–10 years as a business analyst, with 3+ years on ServiceNow implementations**.\n\n· Hands-on delivery on at least one ServiceNow Finance or Source-to-Pay Operations (APO, Procurement or Supplier Lifecycle Operations) project, or deep FSO/HRSD/CSM experience plus AP domain knowledge.\n\n· Strong procure-to-pay knowledge: 2-way/3-way match, tolerances, holds, credit notes, vendor master, payment runs, accruals.\n\n· Agile delivery (Scrum, SAFe) and tools such as ServiceNow SPM/Agile, Jira or Azure DevOps.\n\n· Clear writing and workshop facilitation with senior finance stakeholders.\n\nPay: ₹80,000.00 - ₹130,000.00 per month\n\nExperience:\n\n* ServiceNow: 3 years (Required)\n* Business analysis: 3 years (Required)\n\nWork Location: Remot",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "Data Mapping"
+        ],
+        "missingKeywords": [
+          "Jira",
+          "UAT",
+          "Agile",
+          "Scrum"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, Data Mapping, tailored for Business Analyst ServiceNow APO at Tech Next.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Tech Next's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, Data Mapping through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "info@technext.ai",
+        "hiringManagerName": "Tech Next Hiring Team",
+        "hiringManagerTitle": "Tech Next Recruiting",
+        "emailSource": "Public company site (https://technext.ai/contact)",
+        "subject": "Business Analyst ServiceNow APO at Tech Next — Ritik Mandal",
+        "body": "Hi Tech Next Hiring Team,\n\nI saw your recent Business Analyst ServiceNow APO opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, Data Mapping), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T07:57:06.796640+00:00",
+      "updatedAt": "2026-12-17T07:57:06.796640+00:00"
+    },
     {
       "id": "job_1797470085_2",
       "title": "Senior Associate - Professional Services",
