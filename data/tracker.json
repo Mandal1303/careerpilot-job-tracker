@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-17T14:51:13.841207+00:00"
+      "lastRunAt": "2026-12-17T19:29:16.080994+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,503 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1797535874_11",
+      "title": "Costing Team Lead",
+      "company": "Siemens",
+      "location": "Panaji, Goa, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T19:29:16.080994+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4493402712",
+      "easyApply": false,
+      "description": "Costing Team Lead at Siemens",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Costing Team Lead at Siemens.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Siemens's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Siemens Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Costing Team Lead at Siemens — Ritik Mandal",
+        "body": "Hi Siemens Hiring Team,\n\nI saw your recent Costing Team Lead opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T19:29:16.080994+00:00",
+      "updatedAt": "2026-12-17T19:29:16.080994+00:00"
+    },
+    {
+      "id": "job_1797535870_10",
+      "title": "Program Manager - Sales Strategy (Tier 1 pedigree)",
+      "company": "Delhivery",
+      "location": "Goa, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T19:29:16.080994+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4501674517",
+      "easyApply": false,
+      "description": "Program Manager - Sales Strategy (Tier 1 pedigree) at Delhivery",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Program Manager - Sales Strategy (Tier 1 pedigree) at Delhivery.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Delhivery's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Delhivery Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Program Manager - Sales Strategy (Tier 1 pedigree) at Delhivery — Ritik Mandal",
+        "body": "Hi Delhivery Hiring Team,\n\nI saw your recent Program Manager - Sales Strategy (Tier 1 pedigree) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T19:29:16.080994+00:00",
+      "updatedAt": "2026-12-17T19:29:16.080994+00:00"
+    },
+    {
+      "id": "job_1797535862_9",
+      "title": "Associate Manager – HR, Administration & Student Alumni Relations",
+      "company": "PROSE EDUCATION ACADEMY PVT LTD",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T19:29:16.080994+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=7abc1ea1204675f4",
+      "easyApply": false,
+      "description": "**Role Purpose**\n\nThe Associate Manager – HR, Administration & Student Alumni Relations is responsible for driving the people and administrative functions of the organization while fostering meaningful and long-lasting relationships with the PROSE alumni community. The role requires an individual who can effectively manage employee lifecycle processes, oversee administrative operations, support organizational culture, and build an engaged alumni network that contributes to the institution's growth and brand value.\n\n**Key Responsibilities**\n\n**A. Human Resource Management**\n\n* •Lead the end-to-end employee lifecycle process including recruitment, onboarding, induction, confirmation, transfers, and separation.\n* •Partner with department heads to understand manpower requirements and coordinate timely hiring.\n* •Facilitate orientation programmes to ensure smooth integration of new employees.\n* •Maintain and update employee records, personnel files, and HR documentation.\n* •Prepare and issue appointment letters, contracts, confirmation letters, experience certificates, and other HR communications.\n* •Review attendance, leave records, and payroll inputs for accuracy and timely processing.\n* •Coordinate the performance management and appraisal process across departments.\n* •Implement employee engagement initiatives to enhance morale, collaboration, and retention.\n* •Address employee concerns and facilitate effective grievance resolution.\n* •Support policy development, implementation, and communication.\n* •Identify training needs and coordinate learning and development initiatives.\n\n**B. Administration & Operations**\n\n* •Oversee the day-to-day administrative functioning of the corporate office and centres.\n* •Manage facilities, housekeeping, maintenance activities, and infrastructure requirements.\n* •Coordinate with vendors and service providers to ensure uninterrupted administrative support.\n* •Monitor procurement of office supplies and maintain inventory controls.\n* •Manage travel, accommodation, and logistics arrangements for official purposes.\n* •Ensure proper maintenance of administrative records and documentation.\n* •Support the planning and execution of organizational events, meetings, annual gatherings, and employee engagement activities.\n* •Monitor service agreements and evaluate vendor performance.\n* •Ensure adherence to safety, security, and operational standards.\n\n**C. Student Alumni Relations**\n\n* •Establish and maintain a comprehensive and updated al",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Manager – HR, Administration & Student Alumni Relations at PROSE EDUCATION ACADEMY PVT LTD.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to PROSE EDUCATION ACADEMY PVT LTD's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "PROSE EDUCATION ACADEMY PVT LTD Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate Manager – HR, Administration & Student Alumni Relations at PROSE EDUCATION ACADEMY PVT LTD — Ritik Mandal",
+        "body": "Hi PROSE EDUCATION ACADEMY PVT LTD Hiring Team,\n\nI saw your recent Associate Manager – HR, Administration & Student Alumni Relations opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T19:29:16.080994+00:00",
+      "updatedAt": "2026-12-17T19:29:16.080994+00:00"
+    },
+    {
+      "id": "job_1797535861_8",
+      "title": "Associate - FIP Support",
+      "company": "adidas",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T19:29:16.080994+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=a4351416e07bde8c",
+      "easyApply": false,
+      "description": "PURPOSE\n\nUnderstand adidas' global transportation activities and processes and apply this knowledge to identify discrepancies and their root causes, provide resolutions, and generate reports for global partners regarding the electronic invoicing process.\n\nThe responsibilities are primarily administrative and support-oriented, helping to maintain approval rates and achieve the KPIs established by the department. To accomplish this, effective planning, organization, and prioritization of work are required to ensure that contracted SLAs are consistently delivered to market users, carriers, and satellite departments.\n\nKEY ACCOUNTABILITIES\n\n  \n\n* Implement and successfully execute agreed processes in day-to-day invoicing activities within the scope of contractual agreements, while driving operational issue resolution.\n* Clarify market queries related to the technical and business setup of the Freight Invoice Portal (FIP).\n* Support the implementation of RFCs raised by the FIP Support team and drive the resolution of RFCs raised by other stakeholders.\n* Ensure the timely posting of invoices from the Freight Invoice Portal into SAP.\n* Monitor and report financial data and LSP invoice performance through aligned KPIs.\n* Assess and analyse operational issues, evaluate their impact, and advise support functions on recommended corrective actions.\n\nKNOWLEDGE SKILLS AND ABILITIES\n\n* Professional knowledge of Ocean, Air, and Land transportation markets.\n* Strong team player with a high degree of self-management, enthusiasm, and a drive to perform.\n* Self-motivated, with the ability to work collaboratively and build strong relationships within a multinational team and matrix organization.\n* Understanding of the basic picture and end-to-end supply chain processes.\n* Ability to solve practical and theoretical problems and deal with a variety of concrete variables in situations where only limited standardization exists.\n* Excellent interpersonal and communication skills, both verbal and written, enabling effective interaction across different levels of the organization and with external service providers.\n* Ability to follow instructions carefully, with strong attention to detail, the ability to identify discrepancies, and provide appropriate solutions.\n* Proven problem-solving and analytical skills.\n* Excellent organizational, and time management skills.\n\nQUALIFICATIONS\n\n* Excellent English language proficiency.\n* Degree from an accredited college or university with emphas",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate - FIP Support at adidas.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to adidas's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "adidas Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate - FIP Support at adidas — Ritik Mandal",
+        "body": "Hi adidas Hiring Team,\n\nI saw your recent Associate - FIP Support opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T19:29:16.080994+00:00",
+      "updatedAt": "2026-12-17T19:29:16.080994+00:00"
+    },
+    {
+      "id": "job_1797535858_7",
+      "title": "Associate - Outreach and Engagement",
+      "company": "Tarq Foundation",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T19:29:16.080994+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=6d922f922be2fbc6",
+      "easyApply": false,
+      "description": "* **Title:** Associate - Outreach and Engagement\n\n* **Location:** Bengaluru\n\n* **Engagement:** Full-time, Contractual up to March 31, 2027 (to be considered for permanent position basis performance review)\n\n* **Remuneration:** INR 3.6 LPA – 4.8 LPA (based on relevant experience)\n\n* **Timeline:** December 23, 2026\n\n**Role Overview:**\n\nAssociate - Outreach and Engagement will support the planning, coordination, and implementation of outreach activities and community engagement initiatives for organisation's social development initiatives. The role involves building relationships with community members and stakeholders, mobilising participants, facilitating awareness sessions and events, coordinating with partner organisations, and documenting project activities and outcomes.\n\n**Key Responsibilities:**\n\n**Outreach, Mobilisation and Training**\n\n* Conduct outreach activities to create awareness about the organisation’s programmes and initiatives.\n* Mobilise community members, beneficiaries, students, volunteers, and other relevant stakeholders to participate in project activities.\n* Establish and maintain relationships with community leaders, local institutions, NGOs, and other stakeholders.\n* Conduct field visits to understand community needs, challenges, and participation barriers.\n* Support the development and dissemination of outreach materials, including brochures, posters, presentations, and digital content.\n* Facilitate training sessions for students and others to equip them with necessary knowledge, skills, and industry-relevant competencies.\n\n**Stakeholder Engagement and Coordination**\n\n* Coordinate with government departments, educational institutions, and other partners.\n* Support stakeholder meetings, consultations, workshops, and networking events.\n* Facilitate communication between the project team, beneficiaries, and partner organisations.\n* Maintain a database of stakeholders, community contacts, and partner institutions.\n* Identify opportunities for collaboration and strengthen stakeholder participation in project activities.\n\n**Programme Implementation Support**\n\n* Assist in planning and implementing community meetings, awareness campaigns, training sessions, workshops, and events.\n* Coordinate event logistics, participant registration, venue arrangements, and communication with resource persons.\n* Assist the project team in addressing operational challenges during field implementation.\n\n**Documentation, Reporting, and Monitoring**\n\n* Maintain",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate - Outreach and Engagement at Tarq Foundation.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Tarq Foundation's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Tarq Foundation Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate - Outreach and Engagement at Tarq Foundation — Ritik Mandal",
+        "body": "Hi Tarq Foundation Hiring Team,\n\nI saw your recent Associate - Outreach and Engagement opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T19:29:16.080994+00:00",
+      "updatedAt": "2026-12-17T19:29:16.080994+00:00"
+    },
+    {
+      "id": "job_1797535856_6",
+      "title": "Business Analyst — Avaloq Banking Transformation",
+      "company": "Synpulse",
+      "location": "Pune Division, Maharashtra, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T19:29:16.080994+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4461022199",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst — Avaloq Banking Transformation at Synpulse.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Synpulse's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Synpulse Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst — Avaloq Banking Transformation at Synpulse — Ritik Mandal",
+        "body": "Hi Synpulse Hiring Team,\n\nI saw your recent Business Analyst — Avaloq Banking Transformation opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T19:29:16.080994+00:00",
+      "updatedAt": "2026-12-17T19:29:16.080994+00:00"
+    },
+    {
+      "id": "job_1797535851_5",
+      "title": "ERP Business Analyst",
+      "company": "Roche",
+      "location": "Hyderabad, Telangana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T19:29:16.080994+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4465627736",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for ERP Business Analyst at Roche.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Roche's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Roche Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "ERP Business Analyst at Roche — Ritik Mandal",
+        "body": "Hi Roche Hiring Team,\n\nI saw your recent ERP Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T19:29:16.080994+00:00",
+      "updatedAt": "2026-12-17T19:29:16.080994+00:00"
+    },
+    {
+      "id": "job_1797535844_4",
+      "title": "Business Analyst",
+      "company": "BNP Paribas",
+      "location": "Tamil Nadu, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T19:29:16.080994+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4494654590",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst at BNP Paribas.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to BNP Paribas's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "BNP Paribas Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at BNP Paribas — Ritik Mandal",
+        "body": "Hi BNP Paribas Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T19:29:16.080994+00:00",
+      "updatedAt": "2026-12-17T19:29:16.080994+00:00"
+    },
+    {
+      "id": "job_1797535841_3",
+      "title": "Sales Business Analyst",
+      "company": "NielsenIQ",
+      "location": "Pune/Pimpri-Chinchwad Area",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T19:29:16.080994+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4479100554",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Sales Business Analyst at NielsenIQ.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to NielsenIQ's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "NielsenIQ Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Sales Business Analyst at NielsenIQ — Ritik Mandal",
+        "body": "Hi NielsenIQ Hiring Team,\n\nI saw your recent Sales Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T19:29:16.080994+00:00",
+      "updatedAt": "2026-12-17T19:29:16.080994+00:00"
+    },
+    {
+      "id": "job_1797535780_2",
+      "title": "Business Analyst",
+      "company": "BNP Paribas",
+      "location": "Mumbai, Maharashtra, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T19:29:16.080994+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4503733206",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst at BNP Paribas.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to BNP Paribas's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "BNP Paribas Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at BNP Paribas — Ritik Mandal",
+        "body": "Hi BNP Paribas Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T19:29:16.080994+00:00",
+      "updatedAt": "2026-12-17T19:29:16.080994+00:00"
+    },
+    {
+      "id": "job_1797535776_1",
+      "title": "Business Analyst",
+      "company": "CRISIL",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T19:29:16.080994+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=c9eceeb92ea15d18",
+      "easyApply": false,
+      "description": "### **About Crisil Limited**\n\nWe are a leading, agile, and innovative global analytics company driven by our purpose to make markets function better. We are a bold organization powered by deep expertise, unparalleled analytics and relentless innovation. We collaborate seamlessly to deliver mission critical insights thereby instilling & amplifying client’s success.\n\n  \n  \n\n### **Life at Crisil**\n\n#### **Be the impact**\n\nDrive growth with a strong sense of purpose.\n\nCreate lasting impact that affects individuals, businesses, and the society at large.\n\nThat's what 'Life@Crisil' is all about.\n\nThis is where you unlock the next chapter of your career - fueled by our caring culture which encourages you to learn and innovate, an environment that fosters positivity through our people-first approach and an attractive rewards & benefits program that puts your growth in the spotlight. An inspiring setting where you will find the brightest minds, inspiring you to unleash your potential.\n\nCrisil is a place where your ideas and opinions are always welcome, and continuous learning is the norm. Because we know that’s what it takes to solve the biggest real-world challenges and move the needle in the direction of unexplored future possibilities. All without compromising on our strong ethics.\n\n**So go ahead. Unlock the next chapter of your career.**\n\n**Be the impact that transforms the world.**\n\nJob Description:\n\n**About Coalition Greenwich**\n-----------------------------\n\nCoalition Greenwich builds analytics and business intelligence products that are integral to how the world’s largest corporate and investment banks, asset managers and fintechs measure, plan and improve their businesses.\n\nThese products include market analysis and benchmarking against peers on market share, revenue performance, client relationship share and quality, operational excellence, return on equity, brand perception, behavioural drivers, and analysis on industry evolution.\n\nOur customers include all the largest financial institutions, and we are the market leader in our space.\n\nCoalition Greenwich is a division of CRISIL, a $4bn market cap global analytics company which is majority owned by S&P Global.\n\n**About the Business Analyst Team**\n-----------------------------------\n\nBusiness Analyst team enables the organisation to turn business and customer needs into clear, actionable solutions that deliver measurable value. You will work closely with customers and several internal teams. These internal",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "Requirement Gathering"
+        ],
+        "missingKeywords": [
+          "Jira",
+          "Confluence",
+          "UAT",
+          "Agile",
+          "Scrum"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, Requirement Gathering, tailored for Business Analyst at CRISIL.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to CRISIL's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "CRISIL Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at CRISIL — Ritik Mandal",
+        "body": "Hi CRISIL Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T19:29:16.080994+00:00",
+      "updatedAt": "2026-12-17T19:29:16.080994+00:00"
+    },
+    {
+      "id": "job_1797535761_0",
+      "title": "Business Analyst - Business Cell, Pulp & Fibre HO",
+      "company": "Aditya Birla Group",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T19:29:16.080994+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=419e8abe14a5ec86",
+      "easyApply": false,
+      "description": "Designation: Manager\n\nLocation: India Maharashtra ABC, Worli, Mumbai\n\nOrganization: Cellulosic Fibre & Textiles\n\n**Job Description:**\n--------------------\n\n#### **Job Purpose**\n\nTo support the Fibre Business leadership team with accurate, timely and decision-oriented financial and operational analysis. The role will lead monthly and quarterly performance reporting, planning and budgeting, working-capital and cash-flow reviews, pulp-business analytics, management presentations, and automation of recurring MIS through Power BI, Excel and Copilot-enabled workflows.\n\n  \n  \n\n#### **Key Result Areas**\n\n**KRA (Accountabilities) (Max 1325 Characters)**\n\n**Supporting Actions (Max 1325 Characters)**\n\nKRA1\n\nBusiness Performance Reporting\n\n* Prepare monthly Grasim and fibre-business performance presentations, including financial statements, flash analysis and management summaries.\n* Analyse actual performance against Budget, Latest Estimate and prior periods across production, sales, realisation, EBITDA, cost, volume losses and key operational drivers.\n* Prepare structured P&L, balance sheet and cash-flow analysis for the current month and forward outlook.\n* Coordinate with business units to validate data, resolve inconsistencies and ensure timely closure of management reporting.\n* Address finance and leadership queries with clear analytical back-up and concise business commentary.\n\n  \n\nKRA2\n\nQuarterly Business Review and Management Presentations\n\n* Lead data collection, validation and analysis for quarterly Business Review Committee presentations.\n* Prepare quarterly financial results and projections, including tallies, cost analysis, key-input trends, fixed-cost movements and profitability bridges.\n* Develop board- and leadership-ready decks covering financial performance, operations, market outlook, capex, working capital and key value drivers.\n* Maintain robust analytical back-up packs and support responses to management, Chairman Cell, CFD and auditor queries.\n\n  \n\nKRA3\n\nPlanning, Budgeting & Forecasting\n\n* Support annual planning and budgeting through preparation and review of assumptions, consumption norms, raw-material prices, sales volumes, realisation, forex, capex and working-capital inputs.\n* Review unit budget submissions, identify major deviations and ensure alignment with approved business assumptions and management guidance.\n* Build sensitivity and scenario analyses for changes in volume, pricing, raw materials, by-product profitability, working capita",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 50,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "API",
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst - Business Cell, Pulp & Fibre HO at Aditya Birla Group.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Aditya Birla Group's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Aditya Birla Group Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst - Business Cell, Pulp & Fibre HO at Aditya Birla Group — Ritik Mandal",
+        "body": "Hi Aditya Birla Group Hiring Team,\n\nI saw your recent Business Analyst - Business Cell, Pulp & Fibre HO opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T19:29:16.080994+00:00",
+      "updatedAt": "2026-12-17T19:29:16.080994+00:00"
+    },
     {
       "id": "job_1797519133_3",
       "title": "Junior Consultant",
