@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-16T19:45:02.918981+00:00"
+      "lastRunAt": "2026-12-17T01:14:33.701929+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,131 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1797470085_2",
+      "title": "Senior Associate - Professional Services",
+      "company": "Euronext",
+      "location": "Bengaluru, Karnataka, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T01:14:33.701929+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4416651453",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Senior Associate - Professional Services at Euronext.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Euronext's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Euronext Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Senior Associate - Professional Services at Euronext — Ritik Mandal",
+        "body": "Hi Euronext Hiring Team,\n\nI saw your recent Senior Associate - Professional Services opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T01:14:33.701929+00:00",
+      "updatedAt": "2026-12-17T01:14:33.701929+00:00"
+    },
+    {
+      "id": "job_1797470077_1",
+      "title": "Associate - L&TD Operations",
+      "company": "AtkinsRéalis",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T01:14:33.701929+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=a600f2d64d86a8da",
+      "easyApply": false,
+      "description": "**Overview**\n------------\n\nThe Associate - Learning & Talent Development (L&TD) Operations is responsible for supporting the administration and delivery of global learning, talent, graduate, and development programmes. The role will manage learning operations, stakeholder support, reporting, financial administration, and process improvement activities while ensuring a high‑quality employee experience and operational excellence across global regions.\n\n**Your role**\n-------------\n\n* Administer learning activities within Workday Learning, including course assignments, enrolments, completions, certifications, and reporting.\n* Manage employee, manager, and stakeholder queries through ServiceNow and other support channels, ensuring timely resolution.\n* Support the coordination and administration of graduate, early careers, leadership, and development programmes.\n* Maintain operational trackers, programme records, learner data, and governance documentation.\n* Support learning recharges, cost allocations, financial tracking, and reporting activities.\n* Partner with Finance and stakeholders to resolve recharge‑related queries and ensure accurate cost recovery.\n* Produce regular reports and insights using Excel and internal systems to support decision‑making.\n* Support testing, user acceptance testing (UAT), and validation activities for learning and talent systems.\n* Create and maintain standard operating procedures, knowledge articles, and process documentation.\n* Identify opportunities to improve operational efficiency through process simplification, automation, and standardisation.\n* Collaborate with global stakeholders across HR, L&TD, Contact Management, and business teams to support programme delivery.\n\n  \n\nRessources humaines\n\nLieu\n\nBangalore, Karnātaka, Inde\n\nType de poste\n\nTemps plein\n\nRéf\n\nR‑173658\n\nÉchelle salariale\n\n  \n\n**About you**\n-------------\n\n*Requirements*\n\n* Bachelor's degree in Human Resources, Business Administration, Commerce, or a related field.\n* 4‑5+ years of experience in Learning Operations, HR Operations, Shared Services, Talent Administration, or Programme Coordination.\n* Strong hands‑on experience with Workday Learning.\n* Experience using ServiceNow (SNOW) for case management and query resolution.\n* Experience supporting learning programmes, employee development initiatives, or early careers operations.\n* Strong Microsoft Excel skills, including reporting, analysis, and data management.\n* Experience supporting recharge processes, fina",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate - L&TD Operations at AtkinsRéalis.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to AtkinsRéalis's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "AtkinsRéalis Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate - L&TD Operations at AtkinsRéalis — Ritik Mandal",
+        "body": "Hi AtkinsRéalis Hiring Team,\n\nI saw your recent Associate - L&TD Operations opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T01:14:33.701929+00:00",
+      "updatedAt": "2026-12-17T01:14:33.701929+00:00"
+    },
+    {
+      "id": "job_1797470075_0",
+      "title": "JR-238965 Business Analyst Middle",
+      "company": "Customertimes",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-17T01:14:33.701929+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=1f4a5a9b80c7bfa3",
+      "easyApply": false,
+      "description": "Hello, our name is Customertimes, but you can call us CT. We are a global digital engineering, product development, and technology consulting company. Headquartered in New York, we have a team of 1000+ experts working across 65+ countries.\n\nLocation: **India (Remote)**\n\n***How you'll make an impact:***\n\n* Gather, analyze, and document business and functional requirements;\n* Translate business needs into clear user stories, acceptance criteria, process flows, and functional specifications;\n* Facilitate requirement discussions with business stakeholders, Product Owners, developers, and QA teams;\n* Work with development and QA teams to clarify requirements throughout the development lifecycle;\n* Support backlog refinement, sprint planning, demos, and other Agile ceremonies;\n* Analyze existing business processes and identify opportunities for improvement;\n* Assist with UAT planning, test scenarios, defect clarification, and business validation;\n* Maintain requirements and project documentation using tools such as Jira and Confluence;\n* Help manage requirement changes, dependencies, and open questions through delivery.\n\n***What makes you a great fit:***\n\n* 5+ years of experience in Business Analysis;\n* US healthcare knowledge preferred;\n* Experience working in global enterprise projects.\n\nIf you're looking to contribute to global projects, grow your skills, shape the way you work, and be part of a connected international community — Customertimes is the place to build your next career chapter. Are you ready to spark the tech with us?",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [
+          "Jira",
+          "Confluence",
+          "UAT",
+          "Agile"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for JR-238965 Business Analyst Middle at Customertimes.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Customertimes's requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "info@customertimes.com",
+        "hiringManagerName": "Customertimes Hiring Team",
+        "hiringManagerTitle": "Customertimes Recruiting",
+        "emailSource": "Public company site (https://customertimes.com/careers)",
+        "subject": "JR-238965 Business Analyst Middle at Customertimes — Ritik Mandal",
+        "body": "Hi Customertimes Hiring Team,\n\nI saw your recent JR-238965 Business Analyst Middle opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-17T01:14:33.701929+00:00",
+      "updatedAt": "2026-12-17T01:14:33.701929+00:00"
+    },
     {
       "id": "job_1797450433_19",
       "title": "Engineer I, CPI",
