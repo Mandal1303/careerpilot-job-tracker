@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-18T03:27:22.526920+00:00"
+      "lastRunAt": "2026-12-18T10:13:23.233609+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,287 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1797588878_6",
+      "title": "HC-IIO-Recruitment-Operations Lead Associate",
+      "company": "Deloitte",
+      "location": "TS, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T10:13:23.233609+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=fb05202b011d51d7",
+      "easyApply": false,
+      "description": "This role sits within Deloitte's BPaaS HR & Payroll practice, in the Talent Acquisition (TA) Operations team that delivers managed recruitment services to global enterprise clients. The Lead Associate is a senior individual contributor and client-facing subject matter resource who independently manages complex TA transactions and escalations, acts as an SME and floor support for the team, and supports the implementation of process improvement opportunities.\n\n**Work you'll do**\n\nAs an Operations Lead Associate on the BPaaS HR & Payroll Talent Acquisition Operations team, you will be responsible for…\n\n* Managing sourcing and screening for complex, niche, and senior-level requisitions; monitoring sourcing and screening trends; and escalating delivery risks.\n* Resolving escalated interview coordination, offer management, and onboarding issues, including cases requiring policy interpretation.\n* Maintaining complete documentation for complex recruitment transactions; reviewing peer work samples; and identifying quality or compliance discrepancies.\n* Updating standard operating procedures (SOPs), checklists, and knowledge articles; and supporting implementation of process-improvement opportunities.\n* Serving as a subject matter expert and floor-support resource for team members; coaching junior staff; and collaborating with recruiters, hiring managers, and client stakeholders on complex cases.\n\n**The team**\n\nDeloitte's BPaaS HR & Payroll practice delivers managed Talent Acquisition and HR shared services to global enterprise clients across 40+ countries. Joining this team means exposure to complex, multi-geography recruitment programmes, cutting-edge TA technology, and Deloitte's structured learning paths and career development frameworks.\n\n**Location: Hyderabad**\n\n**Shift Timings: 24x7 rotational shifts; schedules are planned in advance, and weekend coverage is required based on business needs.**\n\n**Qualifications**\n\nRequired:\n\n* Bachelor’s degree in Human Resources or Business Administration.\n* 5–7 years of experience in talent acquisition operations, recruiting operations, or human resources shared services, including management of complex or escalated cases.\n* Experience using applicant tracking systems (ATS), customer relationship management (CRM) platforms, or human resources information systems (HRIS), and reporting tools.\n* Experience resolving interview scheduling, offer management, or onboarding issues requiring policy interpretation or escalation.\n* Ex",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 66,
+        "alignedSkills": [
+          "ATS"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in ATS, tailored for HC-IIO-Recruitment-Operations Lead Associate at Deloitte.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Deloitte's requirements.",
+          "Highlighted hands-on delivery in ATS through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Deloitte Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "HC-IIO-Recruitment-Operations Lead Associate at Deloitte — Ritik Mandal",
+        "body": "Hi Deloitte Hiring Team,\n\nI saw your recent HC-IIO-Recruitment-Operations Lead Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (ATS), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T10:13:23.233609+00:00",
+      "updatedAt": "2026-12-18T10:13:23.233609+00:00"
+    },
+    {
+      "id": "job_1797588873_5",
+      "title": "Automation and Catalogue Associate",
+      "company": "MAERSK",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T10:13:23.233609+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=6fec7147273baae4",
+      "easyApply": false,
+      "description": "**What you will be accountable for**\n====================================\n\n* **Catalogue foundation.** Own and improve the article, service, supplier and commercial data that supports a consistent buying experience.\n\n* **Shared data language.** Develop and maintain taxonomy, attributes, controlled vocabulary, standards, and cross-system mappings.\n\n* **Automation opportunity pipeline.** Identify and assess process automation, AI and agentic AI opportunities using evidence from process performance, volumes, and pain points.\n\n* **Solution delivery.** Translate validated business needs into requirements, solution designs, test scenarios, implementation plans, and measurable outcomes with platform and technology teams.\n\n* **Value-realization.** Build credible baselines and value cases, define benefit measures, track adoption and outcomes, and provide transparent reporting to support prioritization and investment decisions.\n\n* **Stakeholder outcomes.** Partner across category management, procurement operations, supply chain, suppliers, platform and technology teams to achieve sustainable adoption and resolve issues at source.\n\n**Key responsibilities**\n========================\n\n**1. Catalogue master data and lifecycle management**\n-----------------------------------------------------\n\n* Create, validate, enrich, publish, modify and retire catalogue records, including base item and variant relationships, descriptions, units of measure, pack sizes, validity periods, pricing and lifecycle status.\n\n* Classify content against the agreed taxonomy and attribute model, resolving classification questions and exceptions with category and business stakeholders.\n\n* Maintain traceable mappings between catalogue objects and identifiers used in ERP, purchasing and other connected systems across business units and entities.\n\n* Coordinate supplier catalogue onboarding from submission guidance and validation through reconciliation, upload, publication and ongoing maintenance.\n\n**2. Data governance, quality and connectivity**\n------------------------------------------------\n\n* Define and maintain master data terminology, standards, validation rules, attributes, permissible values, ownership, validity and change history.\n\n* Apply and improve data-quality controls, monitor exceptions and recurring error patterns, coordinate remediation and report the health of catalogue data.\n\n* Work with technology teams on catalogue integrations and data exchange, including API-based connectivity, ",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "API"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Automation and Catalogue Associate at MAERSK.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to MAERSK's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "accommodationrequests@maersk.com",
+        "hiringManagerName": "MAERSK Hiring Team",
+        "hiringManagerTitle": "MAERSK Recruiting",
+        "emailSource": "Found in job description",
+        "subject": "Automation and Catalogue Associate at MAERSK — Ritik Mandal",
+        "body": "Hi MAERSK Hiring Team,\n\nI saw your recent Automation and Catalogue Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T10:13:23.233609+00:00",
+      "updatedAt": "2026-12-18T10:13:23.233609+00:00"
+    },
+    {
+      "id": "job_1797588872_4",
+      "title": "Sr Business Analyst – ServiceNow",
+      "company": "iBeris Software Solutions",
+      "location": "Chennai, Tamil Nadu, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T10:13:23.233609+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4502476883",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Sr Business Analyst – ServiceNow at iBeris Software Solutions.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to iBeris Software Solutions's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "iBeris Software Solutions Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Sr Business Analyst – ServiceNow at iBeris Software Solutions — Ritik Mandal",
+        "body": "Hi iBeris Software Solutions Hiring Team,\n\nI saw your recent Sr Business Analyst – ServiceNow opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T10:13:23.233609+00:00",
+      "updatedAt": "2026-12-18T10:13:23.233609+00:00"
+    },
+    {
+      "id": "job_1797588871_3",
+      "title": "Senior Business Analyst",
+      "company": "Atishay Limited",
+      "location": "Thiruvananthapuram, Kerala, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T10:13:23.233609+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4502087484",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Senior Business Analyst at Atishay Limited.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Atishay Limited's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Atishay Limited Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Senior Business Analyst at Atishay Limited — Ritik Mandal",
+        "body": "Hi Atishay Limited Hiring Team,\n\nI saw your recent Senior Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T10:13:23.233609+00:00",
+      "updatedAt": "2026-12-18T10:13:23.233609+00:00"
+    },
+    {
+      "id": "job_1797588870_2",
+      "title": "Implementation Business Analyst",
+      "company": "EVERSANA",
+      "location": "Pune/Pimpri-Chinchwad Area",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T10:13:23.233609+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4503955231",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Implementation Business Analyst at EVERSANA.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to EVERSANA's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "EVERSANA Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Implementation Business Analyst at EVERSANA — Ritik Mandal",
+        "body": "Hi EVERSANA Hiring Team,\n\nI saw your recent Implementation Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T10:13:23.233609+00:00",
+      "updatedAt": "2026-12-18T10:13:23.233609+00:00"
+    },
+    {
+      "id": "job_1797588839_1",
+      "title": "Business Analyst Associate",
+      "company": "Hitachi Energy",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T10:13:23.233609+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=c3c5f51ac9a347bb",
+      "easyApply": false,
+      "description": "**Location:**\n\nBengaluru, Karnataka, India\n\n**Job ID:**\n\nR0152637\n\n**Date Posted:**\n\n2026-12-17\n\n**Company Name:**\n\nHITACHI ENERGY TECHNOLOGY SERVICES PRIVATE LIMITED\n\n**Profession (Job Category):**\n\nIT, Telecom & Internet\n\n**Job Schedule:**\n\nFull time\n\n**Remote:**\n\nNo\n\n**Job Description:**\n\nThe Opportunity\n\nThe Data Analyst transforms data from multiple sources into actionable insights that support business operations and strategic decision-making. The role uses Microsoft Excel, Power BI, and SQL to analyze data, build data models, develop dashboards, and automate reporting while ensuring data accuracy and integrity. Working closely with business teams, the Data Analyst translates reporting requirements into analytical solutions and communicates findings through clear reports and presentations for stakeholders and leadership.\n\nHow You'll Make an Impact\n\n* Data analysis and insights: Analyze data from multiple sources and translate findings into actionable insights that support business operations and strategic decision-making.\n* Data modeling and visualization: Use Microsoft Excel, Power BI, and SQL to build data models and dashboards that communicate business information clearly.\n* Data quality and integrity: Ensure the accuracy and integrity of data used in analysis, dashboards, and reporting.\n* Reporting automation: Develop reporting to support business reporting needs.\n* Business requirements: Work closely with business teams to understand reporting requirements and translate them into analytical solutions.\n* Stakeholder communication: Present findings through clear reports and business presentations that support stakeholders and leadership in making informed decisions.\n* Advanced Excel: Use advanced Excel capabilities, including PivotTables, Power Query, Power Pivot, VBA/macros, and advanced formulas.\n\nBusiness Presentations: Create impactful business presentations for leadership teams.  \n\n\n\nYour Background\n\n* Bachelor’s degree in supply chain management, Information Systems, Business Administration, or a related field.\n* Must have 2 - 3 years of overall work experience in Data Analytics.\nExcellent communication and stakeholder management skills.  \n\nMore About Us\n\n  \n\nAt Hitachi Energy, we are advancing a sustainable energy future for all. We foster a culture of innovation, collaboration, and continuous learning, empowering employees to leverage technology and automation to create meaningful business impact. We value diversity, inclusion, and equal o",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Business Analyst Associate at Hitachi Energy.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Hitachi Energy's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Hitachi Energy Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst Associate at Hitachi Energy — Ritik Mandal",
+        "body": "Hi Hitachi Energy Hiring Team,\n\nI saw your recent Business Analyst Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T10:13:23.233609+00:00",
+      "updatedAt": "2026-12-18T10:13:23.233609+00:00"
+    },
+    {
+      "id": "job_1797588806_0",
+      "title": "Business Analyst, Growth initiatives",
+      "company": "Apple",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T10:13:23.233609+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=785d5ce13146a59c",
+      "easyApply": false,
+      "description": "Summary\n  \n  \nThe people here at Apple don’t just create products — they create the kind of wonder that’s revolutionised entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it! Apple India is looking for a Business Partner to join its Growth Initiatives team under the SAI (Strategy, Automation & Insights) function. This is an operational role focused on envisioning, designing and implementing growth initiatives across the country and driving business results in close partnership with sales teams. The role combines rigorous, first-principles thinking and deep, nuanced analysis with a strong focus on implementation and measurable business outcomes.\n  \n  \nDescription\n  \n  \nYou’ll identify, prioritise and execute growth initiatives across India, and be accountable for the results they deliver. Impact sits at the centre of the role. From testing new concepts in structured pilots to leading national rollouts, you’ll drive execution through clear operational playbooks, working alongside sales teams in the field to put them into practice, monitor progress, and address issues as they arise. You’ll also establish the governance and operating rhythm for your portfolio to keep momentum high and execution on track. Sales teams are your closest partners, and you’ll serve as a trusted advisor to them. You’ll also work closely with central teams of India such as marketing, finance and operations, and at times with global teams, to keep plans aligned and execution coordinated. Strong analytical and technical skills underpin this work, from using data and controlled tests to identify opportunities and measure impact, to making effective use of AI and automation in your analysis. Responsibilities • Own a portfolio of growth initiatives and drive them through to measurable results. • Partner with sales teams as a trusted advisor to implement initiatives on the ground, track what is working and address gaps quickly. • Design scalable operational playbooks and lead their rollout across India. • Own the operating cadence for your initiatives, including KPIs, dashboards, business reviews and stakeholder updates that keep execution visible and accountable. • Orchestrate cross-functional alignment across sales, marketing, finance, operations and other central teams to ensure",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst, Growth initiatives at Apple.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Apple's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Apple Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst, Growth initiatives at Apple — Ritik Mandal",
+        "body": "Hi Apple Hiring Team,\n\nI saw your recent Business Analyst, Growth initiatives opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T10:13:23.233609+00:00",
+      "updatedAt": "2026-12-18T10:13:23.233609+00:00"
+    },
     {
       "id": "job_1797564462_2",
       "title": "Associate",
