@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-18T10:13:23.233609+00:00"
+      "lastRunAt": "2026-12-18T16:34:59.296398+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,497 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1797611726_11",
+      "title": "SAP-FICO-Associate 2",
+      "company": "PwC Acceleration Center India",
+      "location": "Andhra Pradesh, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T16:34:59.296398+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4502520409",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for SAP-FICO-Associate 2 at PwC Acceleration Center India.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to PwC Acceleration Center India's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "PwC Acceleration Center India Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "SAP-FICO-Associate 2 at PwC Acceleration Center India — Ritik Mandal",
+        "body": "Hi PwC Acceleration Center India Hiring Team,\n\nI saw your recent SAP-FICO-Associate 2 opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T16:34:59.296398+00:00",
+      "updatedAt": "2026-12-18T16:34:59.296398+00:00"
+    },
+    {
+      "id": "job_1797611726_10",
+      "title": "Associate Technical Implementation Engineer",
+      "company": "Qualys",
+      "location": "Pune Division, Maharashtra, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T16:34:59.296398+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4495037449",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Technical Implementation Engineer at Qualys.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Qualys's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "info@qualys.com",
+        "hiringManagerName": "Qualys Hiring Team",
+        "hiringManagerTitle": "Qualys Recruiting",
+        "emailSource": "Public company site (https://qualys.com)",
+        "subject": "Associate Technical Implementation Engineer at Qualys — Ritik Mandal",
+        "body": "Hi Qualys Hiring Team,\n\nI saw your recent Associate Technical Implementation Engineer opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T16:34:59.296398+00:00",
+      "updatedAt": "2026-12-18T16:34:59.296398+00:00"
+    },
+    {
+      "id": "job_1797611725_9",
+      "title": "Adobe Data- AEP/RTCDP-Associate",
+      "company": "PwC Acceleration Center India",
+      "location": "Bengaluru East, Karnataka, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T16:34:59.296398+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4459513020",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Adobe Data- AEP/RTCDP-Associate at PwC Acceleration Center India.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to PwC Acceleration Center India's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "PwC Acceleration Center India Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Adobe Data- AEP/RTCDP-Associate at PwC Acceleration Center India — Ritik Mandal",
+        "body": "Hi PwC Acceleration Center India Hiring Team,\n\nI saw your recent Adobe Data- AEP/RTCDP-Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T16:34:59.296398+00:00",
+      "updatedAt": "2026-12-18T16:34:59.296398+00:00"
+    },
+    {
+      "id": "job_1797611724_8",
+      "title": "Associate Technical Consultant - Oracle ERP",
+      "company": "Argano",
+      "location": "TS, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T16:34:59.296398+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=01d1f04e5f7fb667",
+      "easyApply": false,
+      "description": "**Associate Technical Consultant – Oracle Cloud Technical ERP**\n\n**Job Title:** Associate Consultant – Oracle ERP\n  \n**Department:** Oracle Cloud Applications / Technology Consulting\n  \n**Location:** Hyderabad\n  \n**Experience:** 0–2 Years\n  \n**Employment Type:** Full-Time (Conversion of Interns)\n\n**About the Role**\n\nWe are looking for an enthusiastic and technically driven **Associate Technical Consultant – Oracle Cloud Technical ERP** to join our Oracle Cloud Technology team.\n\nThe ideal candidate should have foundational knowledge of Oracle technologies, SQL, integration concepts, and reporting tools, with a strong willingness to learn and develop expertise in Oracle Fusion Cloud Applications.\n\nThis role provides an opportunity to work on Oracle Cloud implementation, integration, reporting, and enhancement projects while collaborating with experienced consultants and global delivery teams.\n\n**Key Responsibilities**\n\n**1. Oracle Integration Cloud (OIC)**\n\n* Assist in designing, developing, testing, and supporting integrations using Oracle Integration Cloud (OIC).\n* Work with REST and SOAP APIs to integrate Oracle Fusion Cloud Applications with external systems.\n* Support data mapping, transformation, and integration workflows.\n* Gain hands-on experience with OIC adapters, including REST, SOAP, FTP, and Oracle ERP Cloud adapters.\n* Assist in troubleshooting integration errors, monitoring integrations, and resolving technical issues.\n* Support data migration and bulk data loading using FBDI (File-Based Data Import).\n* Understand and apply basic integration security concepts, authentication, and error-handling mechanisms.\n\n**2. Oracle BI Publisher (BIP)**\n\n* Develop and maintain reports using Oracle BI Publisher.\n* Write SQL queries to extract and analyze data from Oracle Fusion Cloud Applications.\n* Assist in creating data models, report layouts, and templates.\n* Work with RTF, Excel, XML, and PDF report outputs.\n* Support report scheduling, parameterization, and bursting requirements.\n* Troubleshoot reporting issues and optimize SQL queries.\n* Collaborate with functional consultants to understand business reporting requirements.\n\n**3. Oracle Fusion Cloud Applications**\n\n* Develop an understanding of Oracle Fusion ERP and HCM modules.\n* Assist in supporting technical requirements across Finance, Procurement, Supply Chain, and Human Capital Management.\n* Understand Oracle Fusion data structures and reporting capabilities.\n* Support integrations between Oracle",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 66,
+        "alignedSkills": [
+          "SQL",
+          "Data Mapping"
+        ],
+        "missingKeywords": [
+          "API",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, Data Mapping, tailored for Associate Technical Consultant - Oracle ERP at Argano.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Argano's requirements.",
+          "Highlighted hands-on delivery in SQL, Data Mapping through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Argano Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate Technical Consultant - Oracle ERP at Argano — Ritik Mandal",
+        "body": "Hi Argano Hiring Team,\n\nI saw your recent Associate Technical Consultant - Oracle ERP opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL, Data Mapping), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T16:34:59.296398+00:00",
+      "updatedAt": "2026-12-18T16:34:59.296398+00:00"
+    },
+    {
+      "id": "job_1797611711_7",
+      "title": "Associate Manager, Customer Support - Rotational Shift",
+      "company": "NAVEX",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T16:34:59.296398+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=1537b9272c4b15b3",
+      "easyApply": false,
+      "description": "At NAVEX, we’re transforming the world—making it safer, more ethical, and ensuring every voice is heard. That’s real impact.\n  \n  \nOur high-performance culture is driven by our values. We move with speed, passion and purpose — as one team. We are bold in our ideas, accountable in our actions, and committed to doing the right things right.\n  \nWe are the worldwide leader in integrated risk and compliance management software and services. As an Associate Manager of Customer Support, you will be responsible for the oversight of Customer Support Specialists dedicated to providing high quality engagement activities and best-in-class support for our customers post-product implementation.\n  \nIn this role, you will coach, motivate, and manage team members to achieve operational excellence while leveraging NAVEX’s award winning methodologies and processes. You will be responsible for the professional development and growth of team resources and for the delivery of best-in-class Customer Support that drives customer satisfaction and retention while promoting expansion in our customer base and in our annual recurring revenue. This role requires an in depth understanding of NAVEX products and services.\n  \nAdditionally, you will interact directly with customers on management escalations to mitigate issues and drive resolution; and you will collaborate with cross-functional teams to ensure customer lifecycle management.\n  \nCome join our outstanding team of high energy, fun and customer centric professionals!\n  \nAt NAVEX, you will work in a hybrid role and thrive alongside an engaged and collaborative team invested in supporting your success!\n  \n  \n**What you’ll get:**  \n\n* Meaningful Purpose. Your work helps organizations operate with integrity and protect their people—at a scale few companies can match.\n* High-Performance Environment. We move with urgency, set ambitious goals, and expect excellence. You’ll be trusted with real ownership and supported to do the best work of your career.\n* Candid, Supportive Culture. We communicate openly, challenge ideas—not people—and value teammates who embrace bold thinking and continuous improvement.\n* Growth That Matters. You can count on authentic feedback, strong accountability, and leaders invested in your success so you can achieve real growth.\n* Rewards for Results. We provide clear, competitive compensation designed to recognize measurable outcomes and real impact.\n\n**What you’ll do:**  \n\n* Lead, coach, and develop a team of C",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Manager, Customer Support - Rotational Shift at NAVEX.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to NAVEX's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "NAVEX Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate Manager, Customer Support - Rotational Shift at NAVEX — Ritik Mandal",
+        "body": "Hi NAVEX Hiring Team,\n\nI saw your recent Associate Manager, Customer Support - Rotational Shift opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T16:34:59.296398+00:00",
+      "updatedAt": "2026-12-18T16:34:59.296398+00:00"
+    },
+    {
+      "id": "job_1797611706_6",
+      "title": "Senior Implementations Associate",
+      "company": "athenahealth",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T16:34:59.296398+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=9602653c4719d1ff",
+      "easyApply": false,
+      "description": "Join us as we work to create a thriving ecosystem that delivers accessible, high-quality, and sustainable healthcare for all.\n\n**Role Summary**\n----------------\n\nThe **Senior Associate** is responsible for leading complex, customer-facing technical projects from discovery through delivery. This role partners closely with clients and internal teams to define scope, shape implementation strategy, manage day-to-day execution, and ensure successful outcomes across multiple concurrent initiatives.\n\nThe ideal candidate combines strong project management and client communication skills with enough technical depth to support data analysis, troubleshooting, and scripting work as needed. This role requires someone who can confidently lead critical customer conversations, manage expectations, navigate ambiguity, and drive progress in a fast-paced environment.\n\n**Team Summary**\n----------------\n\nThe team supports customer-facing technical project delivery, implementation execution, and cross-functional coordination across internal and external stakeholders. Team members work together to manage complex engagements, resolve issues, support delivery quality, and improve customer outcomes.\n\nThe environment values clear communication, accountability, collaboration, and the ability to move between project management, data analysis, and technical problem-solving as needed.\n\n**Essential Job Responsibilities**\n----------------------------------\n\n* Lead end-to-end technical projects, including discovery, scoping, planning, execution, testing, implementation, and post-go-live support.\n* Own customer-facing project conversations, including strategy sessions, status updates, risk management discussions, issue resolution, and executive-level stakeholder communication.\n* Drive project scoping and strategy by translating customer needs into clear requirements, timelines, deliverables, and execution plans.\n* Manage day-to-day project operations, including timelines, dependencies, action items, escalations, and cross-functional coordination.\n* Partner with clients and internal stakeholders to align on goals, priorities, assumptions, and implementation approach.\n* Analyze and validate data to support project decisions, troubleshoot issues, and confirm successful delivery.\n* Write and maintain SQL queries to extract, validate, reconcile, and analyze data as needed.\n* Develop Python scripts or utilities to streamline analysis, automate repetitive work, or support technical troubleshooting",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Jira",
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Senior Implementations Associate at athenahealth.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to athenahealth's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "athenahealth Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Senior Implementations Associate at athenahealth — Ritik Mandal",
+        "body": "Hi athenahealth Hiring Team,\n\nI saw your recent Senior Implementations Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T16:34:59.296398+00:00",
+      "updatedAt": "2026-12-18T16:34:59.296398+00:00"
+    },
+    {
+      "id": "job_1797611704_5",
+      "title": "Senior Business Analyst",
+      "company": "BNP Paribas",
+      "location": "Mumbai, Maharashtra, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T16:34:59.296398+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504129120",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Senior Business Analyst at BNP Paribas.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to BNP Paribas's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "BNP Paribas Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Senior Business Analyst at BNP Paribas — Ritik Mandal",
+        "body": "Hi BNP Paribas Hiring Team,\n\nI saw your recent Senior Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T16:34:59.296398+00:00",
+      "updatedAt": "2026-12-18T16:34:59.296398+00:00"
+    },
+    {
+      "id": "job_1797611701_4",
+      "title": "Business Analyst",
+      "company": "uSiS Technologies",
+      "location": "Coimbatore, Tamil Nadu, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T16:34:59.296398+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4502540158",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst at uSiS Technologies.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to uSiS Technologies's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "uSiS Technologies Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at uSiS Technologies — Ritik Mandal",
+        "body": "Hi uSiS Technologies Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T16:34:59.296398+00:00",
+      "updatedAt": "2026-12-18T16:34:59.296398+00:00"
+    },
+    {
+      "id": "job_1797611701_3",
+      "title": "Business Analyst",
+      "company": "IT infrastructure",
+      "location": "UP, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T16:34:59.296398+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=05a9b1790552489e",
+      "easyApply": false,
+      "description": "**Summary**\n\nWe are looking for a skilled Business Analyst with 3–4 years of experience in business analysis, requirement gathering, and process improvement. The ideal candidate should have strong analytical and communication skills, with the ability to understand business needs, coordinate with stakeholders, and translate requirements into effective technical solutions.\n\n**Key Responsibilities**\n\nGather, analyze, and document business requirements from clients and stakeholders.\n\nPrepare Business Requirement Documents (BRD), Functional Requirement Documents (FRD), and user stories.\n\nConduct stakeholder meetings, interviews, and requirement-gathering sessions.\n\nAnalyze existing business processes and identify opportunities for improvement.\n\nWork closely with development, QA, and project management teams.\n\nCreate process flows, workflows, use cases, and functional specifications.\n\nPerform gap analysis and impact assessments.\n\nCoordinate with technical teams to ensure business requirements are properly implemented.\n\nParticipate in Agile ceremonies, sprint planning, and project reviews.\n\nSupport User Acceptance Testing (UAT) and validate project deliverables.\n\nMaintain project documentation and provide regular status updates.\n\n**Required Skills**\n\n3–4 years of experience as a Business Analyst in the IT or software development industry.\n\nStrong understanding of SDLC, Agile, and Scrum methodologies.\n\nHands-on experience with BRD, FRD, SRS, and user story documentation.\n\nProficiency in MS Excel, Word, and PowerPoint.\n\nExperience with Jira, Confluence, and project management tools.\n\nKnowledge of process modelling tools such as MS Visio or Lucidchart.\n\nBasic understanding of SQL and database concepts.\n\nStrong requirement analysis and problem-solving abilities.\n\nExcellent verbal and written communication skills.\n\nAbility to manage multiple stakeholders and project priorities.\n\n**Preferred Qualifications**\n\nBachelor's or Master's Degree in Computer Science, IT, Business Administration, or a related field.\n\nExperience working on software development or IT projects.\n\nKnowledge of Power BI or Tableau is an added advantage.\n\nExperience in client communication and stakeholder management.\n\n**What We Offer**\n\nCompetitive salary package.\n\nProfessional development and career growth opportunities.\n\nCollaborative work environment.\n\nOpportunity to work on challenging business and technology projects.\n\nPay: ₹30,000.00 - ₹40,000.00 per month\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Jira",
+          "Confluence",
+          "UAT",
+          "Agile",
+          "Scrum"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, Requirement Gathering, SQL, tailored for Business Analyst at IT infrastructure.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to IT infrastructure's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, Requirement Gathering, SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "IT infrastructure Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at IT infrastructure — Ritik Mandal",
+        "body": "Hi IT infrastructure Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, Requirement Gathering, SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T16:34:59.296398+00:00",
+      "updatedAt": "2026-12-18T16:34:59.296398+00:00"
+    },
+    {
+      "id": "job_1797611700_2",
+      "title": "Indian Health Business Analyst",
+      "company": "Artem HealthTech Private Limited",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T16:34:59.296398+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=344fd98da8f03d97",
+      "easyApply": false,
+      "description": "Key Responsibilities 1. Understanding customer requirements and creating SRS & FRS 2. Documenting the architecture, design and user manuals for new products /feature as well as already developed products. 3. Co-ordinate with client, implementation team and software development team for product development and issue resolution. 4. Create prototypes / wireframes for demonstrations to clients. 5. Testing of new products / features, maintain a log of issues and bugs and communicate with stakeholders to ensure timely resolution. 6. Analyse the solutions and propose new features for value addition. 7. Analyse the UI/UX of the solutions and assist for optimizing the same.\n\nPay: ₹700,000.00 - ₹1,000,000.00 per year\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Indian Health Business Analyst at Artem HealthTech Private Limited.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Artem HealthTech Private Limited's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Artem HealthTech Private Limited Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Indian Health Business Analyst at Artem HealthTech Private Limited — Ritik Mandal",
+        "body": "Hi Artem HealthTech Private Limited Hiring Team,\n\nI saw your recent Indian Health Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T16:34:59.296398+00:00",
+      "updatedAt": "2026-12-18T16:34:59.296398+00:00"
+    },
+    {
+      "id": "job_1797611700_1",
+      "title": "Business analyst + Scrum master",
+      "company": "vlitechnologies",
+      "location": "Remote, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T16:34:59.296398+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=e175697569da2f37",
+      "easyApply": false,
+      "description": "Hiring: Business Analyst + Scrum Master – Databricks / Data Engineering We are looking for an experienced Business Analyst + Scrum Master with strong exposure to Databricks and Data Engineering to join our DP&I – Digital Products team. Job Details: - Experience: 3+ Years - Location: Remote – India - Open Positions: 1 - Employment Type: Contract - Working Hours: Flexible 8–9 hours between 10:00 AM and 11:00 PM IST Key Responsibilities: - Gather and document business and technical requirements. - Create user stories, epics, and acceptance criteria. - Work closely with Data Engineers, Developers, Product Owners, and stakeholders. - Understand Databricks Lakehouse architecture, Delta Lake, Notebooks, and Workflows. - Understand ETL/ELT processes and Medallion Architecture (Bronze, Silver, Gold). - Work with SQL for data querying, analysis, and validation. - Understand data pipelines, data quality, and data lineage. - Facilitate Agile ceremonies, sprint planning, daily stand-ups, reviews, and retrospectives. - Manage sprint activities, backlog, and blockers using Jira. Mandatory Skills: - 3+ years of relevant Business Analyst / Scrum Master experience. - Good understanding of Databricks and Data Engineering concepts. - Knowledge of Delta Lake, Databricks Notebooks, and Workflows. - Hands-on SQL experience. - Understanding of ETL/ELT and Medallion Architecture. - Exposure to Unity Catalog and Databricks SQL. - Experience writing user stories and technical requirements. - Strong Agile/Scrum and Jira experience. - Experience collaborating with Data Engineering teams. Good to Have: - Basic Python / PySpark knowledge. - Power BI or Tableau exposure. - Cloud-based or data-driven project experience. Important Candidate Requirements: - Purely functional Business Analyst profiles will not be considered. - Candidates with only Scrum Master experience and no Data Engineering exposure are not suitable. - Candidates must have a good understanding of the Databricks ecosystem and Data Engineering workflows. - Practical SQL knowledge is essential. - Only candidates matching both BA/Scrum and Databricks/Data Engineering requirements will be shortlisted. Note: Please share fresh and relevant profiles only. Previously shared profiles are not under consideration. Interested candidates can share their updated resumes. #Hiring #BusinessAnalyst #ScrumMaster #Databricks #DataEngineering #SQL #Agile #Scrum #Jira #ETL #ELT #DeltaLake #PySpark #Python #RemoteJobs #ContractJobs #IndiaHiri",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Jira",
+          "Agile",
+          "Scrum",
+          "Power BI"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, SQL, tailored for Business analyst + Scrum master at vlitechnologies.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to vlitechnologies's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "vlitechnologies Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business analyst + Scrum master at vlitechnologies — Ritik Mandal",
+        "body": "Hi vlitechnologies Hiring Team,\n\nI saw your recent Business analyst + Scrum master opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T16:34:59.296398+00:00",
+      "updatedAt": "2026-12-18T16:34:59.296398+00:00"
+    },
+    {
+      "id": "job_1797611700_0",
+      "title": "Associate Business Analyst",
+      "company": "MAYURA CONSULTANCY SERVICES",
+      "location": "Remote, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T16:34:59.296398+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=7883fc015a3e0362",
+      "easyApply": false,
+      "description": "Core Responsibilities\n\n* Participate in client meetings and build effective client relationships.\n* Understand client business processes, workflows, needs and requirements.\n* Gather, clarify and document business requirements.\n* Convert requirements into **user stories, tasks and acceptance criteria** for internal teams.\n* Coordinate with developers, QA and other stakeholders to ensure requirements are clearly understood and delivered.\n* Coordinate the operational aspects of client onboarding and implementation.\n* Track action items, dependencies, issues and implementation progress.\n* Keep clients informed about progress, requirements and open issues.\n* Support UAT and coordinate client feedback through to resolution.\n* Maintain clear documentation of requirements, decisions and implementation activities.\n* Ensure that client requirements are translated into a solution that works from the user's perspective.\n\nMust-Have\n\n* Strong **communication and client-facing skills**. The ability to confidently participate in client conversations is essential.\n* Good analytical and problem-solving ability.\n* Ability to understand business processes and translate them into clear requirements.\n* Good understanding of software products and software development processes.\n* Good documentation and coordination skills.\n* Ability to work comfortably with both clients and technical teams.\n* Practical or academic exposure to **software projects**, through work experience, internships, academic projects or hands-on project work.\n* For candidates without a technical background, an **MBA in IT, Technology Management or a related discipline**, or equivalent exposure to software projects, would be relevant.\n* Freshers who demonstrate strong communication, logical thinking, software understanding and the ability to learn quickly will be considered.\n\nIn Simple Terms, the role broadly is\n\nTalk to the client → Understand the requirement → Convert it into actionable work → Coordinate with the team → Validate the solution → Support UAT → Ensure a smooth go-live.\n\nWhat Success Looks Like\n\n* Clients feel heard, understood and well supported throughout the implementation.\n* Requirements are captured clearly and translated into actionable user stories and tasks.\n* Internal teams have the context they need to deliver the right solution.\n* Onboarding activities, dependencies and client actions are well coordinated and followed through.\n* Issues and requirement gaps are identified early rather t",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [
+          "UAT"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for Associate Business Analyst at MAYURA CONSULTANCY SERVICES.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to MAYURA CONSULTANCY SERVICES's requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "MAYURA CONSULTANCY SERVICES Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate Business Analyst at MAYURA CONSULTANCY SERVICES — Ritik Mandal",
+        "body": "Hi MAYURA CONSULTANCY SERVICES Hiring Team,\n\nI saw your recent Associate Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T16:34:59.296398+00:00",
+      "updatedAt": "2026-12-18T16:34:59.296398+00:00"
+    },
     {
       "id": "job_1797588878_6",
       "title": "HC-IIO-Recruitment-Operations Lead Associate",
