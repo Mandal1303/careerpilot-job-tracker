@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-18T16:34:59.296398+00:00"
+      "lastRunAt": "2026-12-18T20:54:50.284030+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,376 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1797627350_8",
+      "title": "Associate Implementation Manager — Healthcare Deployments",
+      "company": "Augnito",
+      "location": "Bengaluru, Karnataka, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T20:54:50.284030+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4503956994",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Implementation Manager — Healthcare Deployments at Augnito.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Augnito's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Augnito Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate Implementation Manager — Healthcare Deployments at Augnito — Ritik Mandal",
+        "body": "Hi Augnito Hiring Team,\n\nI saw your recent Associate Implementation Manager — Healthcare Deployments opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T20:54:50.284030+00:00",
+      "updatedAt": "2026-12-18T20:54:50.284030+00:00"
+    },
+    {
+      "id": "job_1797627343_7",
+      "title": "Associate - Identity Access Management (IAM)",
+      "company": "RSM US LLP",
+      "location": "Greater Hyderabad Area",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T20:54:50.284030+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4502948612",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate - Identity Access Management (IAM) at RSM US LLP.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to RSM US LLP's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "RSM US LLP Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate - Identity Access Management (IAM) at RSM US LLP — Ritik Mandal",
+        "body": "Hi RSM US LLP Hiring Team,\n\nI saw your recent Associate - Identity Access Management (IAM) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T20:54:50.284030+00:00",
+      "updatedAt": "2026-12-18T20:54:50.284030+00:00"
+    },
+    {
+      "id": "job_1797627342_6",
+      "title": "Associate Manager, Ethics",
+      "company": "PhonePe",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T20:54:50.284030+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=9ae72d71f287ddb9",
+      "easyApply": false,
+      "description": "**Company Description**\n\nPhonePe Limited (Formerly PhonePe Private Limited) is a technology company that builds digital platforms for Payments, Digital Distribution Services and Financial Services. Headquartered in India, the PhonePe digital payments app was launched in 2016. As of April 2026, PhonePe has over 70 Crore life-till-date registered users and a digital payments acceptance network spread across over 5 Crore merchants. PhonePe’s products and services include Consumer Payments (including Digital Distribution Services), Merchant Payments, Lending and Insurance Distribution services, and New Platforms, which comprise Share.Market (stock broking and mutual funds distribution platform), and Indus Appstore (Android-based mobile app marketplace). Culture:\n\nAt PhonePe, we go the extra mile to make sure you can bring your best self to work, Everyday!. And that starts with creating the right environment for you. We empower people and trust them to do the right thing. Here, you own your work from start to finish, right from day one. PhonePe-rs solve complex problems and execute quickly; often building frameworks from scratch. If you’re excited by the idea of building platforms that touch millions, ideating with some of the best minds in the country and executing on your dreams with purpose and speed, join us!\n\n **Job Description**\n\n**About PhonePe Compliance**\n\nPhonePe considers its Compliance function a core strategic strength vital for maintaining stakeholder trust and ensuring strict adherence to global and local regulatory requirements. Led by the Chief Ethics & Compliance Officer, the team’s primary responsibility is to identify and mitigate risks, utilizing Subject Matter Experts (SMEs) across various vertical (business-focused) and horizontal domains. This comprehensive structure ensures that the Compliance function works closely with teams across the entire organization.\n\n**A. Position objective:**\n\nThis position is responsible for the management, execution, and oversight of key components of the Ethics program for PhonePe Group. The position reports to the Lead - Ethics and Investigations and rolls down to the overall Compliance Org. of the PhonePe Group, with a responsibility for the strategic design, planning, execution and integration of all elements as well as ensuring consistent interpretation and application of the Statement of Ethics / Code of Conduct policy.\n\n**B. Major Responsibilities:**  \n1. Supports managing and overseeing the Ethics ca",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Manager, Ethics at PhonePe.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to PhonePe's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "PhonePe Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate Manager, Ethics at PhonePe — Ritik Mandal",
+        "body": "Hi PhonePe Hiring Team,\n\nI saw your recent Associate Manager, Ethics opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T20:54:50.284030+00:00",
+      "updatedAt": "2026-12-18T20:54:50.284030+00:00"
+    },
+    {
+      "id": "job_1797627324_5",
+      "title": "Implementation Middle Office Test Associate- Assistant Manager",
+      "company": "State Street",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T20:54:50.284030+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=381c3ec377d56cde",
+      "easyApply": false,
+      "description": "**Who we are looking for**\n\nWe seek a professional with strong testing, domain, and coordination experience to manage execution at a workstream level from offshore (India) within Alpha implementations. The Alpha Global Testing Practice focuses on strategy, planning, execution, and management of end-to-end platform testing during Alpha implementations. These programs span front, middle, and back office operations and involve complex data flows across State Street, Charles River Development, clients, and industry partners.\n\nThe ideal candidate will ensure effective planning, execution, and coordination while contributing as an individual contributor and supporting program-level activities\n\n**Why this role is important to us**\n\nAlpha is the industry’s first global interoperable platform connecting the front, middle, and back office under one provider. Rigorous end-to-end testing of Alpha’s applications, data, and workflows is essential to accelerate implementation timelines, ensure reliable delivery, and provide a seamless client experience.\n\n**What you will be responsible for**\n\n* Support the Test Manager and Test Lead at the program level by reinforcing testing expectations, ensuring adherence to defined testing processes, and enabling consistent quality delivery.\n\n* Maintain a strong understanding of the overall project context, dependencies, and delivery objectives, while owning and managing execution within the assigned workstream.\n\n* Participate in requirement and scope discussions to ensure clear understanding of testing objectives and coverage.\n\n* Own test preparation and execution within the assigned workstream, including test scenario creation, test case design, and execution management.\n\n* Plan, execute( Functional & Automation Scripts) , and track testing activities, providing regular/daily execution status updates, metrics, and inputs for weekly reporting.\n\n* Coordinate with global teams, third party vendors, and stakeholders to support smooth execution and dependency management across workstreams.\n\n* Proactively identify, track, and escalate workstream level risks and issues to the Test Manager, ensuring timely resolution.\n\n* Maintain end to end visibility of workstream progress, milestones, risks, and delivery status.\n\n* Drive adoption of testing standards, best practices, and process excellence, while ensuring adherence to project timelines.\n\n* Support preparation and maintenance of standard testing artefacts and reports, including Test Plan, ",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Jira",
+          "Confluence",
+          "API",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Implementation Middle Office Test Associate- Assistant Manager at State Street.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to State Street's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "State Street Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Implementation Middle Office Test Associate- Assistant Manager at State Street — Ritik Mandal",
+        "body": "Hi State Street Hiring Team,\n\nI saw your recent Implementation Middle Office Test Associate- Assistant Manager opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T20:54:50.284030+00:00",
+      "updatedAt": "2026-12-18T20:54:50.284030+00:00"
+    },
+    {
+      "id": "job_1797627308_4",
+      "title": "Senior Associate Payment Services",
+      "company": "HSBC",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T20:54:50.284030+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=d621283d6465f850",
+      "easyApply": false,
+      "description": "#### **Job ID**\n\n71477\n\n#### **Work Style**\n\nOffice Worker\n\n#### **Brand**\n\nHSBC\n\n#### **Department**\n\nCommercial Banking\n\n#### **Job Type**\n\nFull Time\n\n#### **Date Posted**\n\n18 December 2026\n\n#### **Apply By**\n\n01 January 2027\n\n**Some careers open more doors than others.**\n\nIf you’re looking for a career that will unlock new opportunities, join HSBC and experience the possibilities. Whether you want a career that could take you to the top, or simply take you in an exciting new direction, HSBC offers opportunities, support and rewards that will take you further.\n\n  \n\n**Business Description:**\n\n  \n\nHSBC Corporate and Institutional Banking is a markets-led, financing-focused business that provides investment and financial solutions. Through our international network, we connect emerging and mature markets, covering key growth areas. We partner with our corporate, government and institutional clients to help them achieve consistent, long-term performance. Our products and services include advisory, financing, prime services, research and analysis, securities services, trading and sales and transaction banking.\n\n  \n\nWe are currently seeking an experienced professional to join the Payment Operations team, Mumbai.\n\n  \n\n**Job Introduction**\n\n  \n\nThe Assistant Manager, Payment Operations, will support the Manager of Payment Operations in the day-to-day payment processing activities. This role involves ensuring the processing, efficiency, accuracy, and compliance of payment transactions, as well as assisting in the continuous improvement of payment processes.\n\n  \n\n**Principal Responsibilities**\n\n  \n\n* Manage and control daily operations and administration of the Payment services unit (which includes Payment Processing, Vendor management, etc.). In order to achieve a high level of efficiency and customer service, which would help attain strategic and operating objectives of the Bank.\n* Monitor performance of employees and vendor staff in the given unit\n* Ensure standardization of processes. Process notes to be updated on a regular basis.\n* Ensure an effective Business Continuity plan is in place for the unit.\n* Ensure day to day processes are run as per defined procedure notes and policies. Continuously strive to ensure process improvements.\n* Ensure Daily Control Functional Checklist is updated by all team members and held on records.\n* Guide the team to excel in all performance parameters which include cost management, key process performance indicators (TAT, accu",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Senior Associate Payment Services at HSBC.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to HSBC's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "HSBC Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Senior Associate Payment Services at HSBC — Ritik Mandal",
+        "body": "Hi HSBC Hiring Team,\n\nI saw your recent Senior Associate Payment Services opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T20:54:50.284030+00:00",
+      "updatedAt": "2026-12-18T20:54:50.284030+00:00"
+    },
+    {
+      "id": "job_1797627300_3",
+      "title": "Senior, Business Analyst",
+      "company": "Teladoc Health",
+      "location": "Greater Hyderabad Area",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T20:54:50.284030+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4502475889",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Senior, Business Analyst at Teladoc Health.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Teladoc Health's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "careers@teladochealth.com",
+        "hiringManagerName": "Teladoc Health Hiring Team",
+        "hiringManagerTitle": "Teladoc Health Recruiting",
+        "emailSource": "Public company site (https://teladochealth.com/careers)",
+        "subject": "Senior, Business Analyst at Teladoc Health — Ritik Mandal",
+        "body": "Hi Teladoc Health Hiring Team,\n\nI saw your recent Senior, Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T20:54:50.284030+00:00",
+      "updatedAt": "2026-12-18T20:54:50.284030+00:00"
+    },
+    {
+      "id": "job_1797627299_2",
+      "title": "Business analyst",
+      "company": "DBA TECH PVT LTD",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T20:54:50.284030+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=fefb4c36404a0edd",
+      "easyApply": false,
+      "description": "Business analyst work role in company urgent vacancy.......\n\nPay: ₹25,000.00 - ₹30,000.00 per month\n\nBenefits:\n\n* Flexible schedule\n* Food provided\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business analyst at DBA TECH PVT LTD.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to DBA TECH PVT LTD's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "DBA TECH PVT LTD Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business analyst at DBA TECH PVT LTD — Ritik Mandal",
+        "body": "Hi DBA TECH PVT LTD Hiring Team,\n\nI saw your recent Business analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T20:54:50.284030+00:00",
+      "updatedAt": "2026-12-18T20:54:50.284030+00:00"
+    },
+    {
+      "id": "job_1797627297_1",
+      "title": "Business Analyst",
+      "company": "Persistent Systems",
+      "location": "TS, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T20:54:50.284030+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=2be04a832b045e0a",
+      "easyApply": false,
+      "description": "Job Description\n\n**About Persistent**\n\n  \n\nWe are an AI-led, platform-driven Digital Engineering and Enterprise Modernization partner, combining deep technical expertise and industry experience to help our clients anticipate what?s next. Our offerings and proven solutions create a unique competitive advantage for our clients by giving them the power to see beyond and rise above. We work with many industry-leading organizations across the world, including 18 of the Fortune 50 companies, 7 of the 10 top US banks, 9 of the 10 technology companies, and numerous innovators across the healthcare ecosystem.\n\n  \n\nOur disruptor?s mindset, commitment to client success, and agility to thrive in the dynamic environment have enabled us to sustain our growth momentum. Persistent has been recognized across top industry platforms for innovation, leadership, and inclusion. We have delivered 26 sequential quarters of growth with $487.6M in Q2 FY27 revenue, up 7.8% Q-o-Q and 20.0% Y-o-Y. Our 29,500+ global team members, located in 21 countries, have been instrumental in helping the market leaders transform their industries. We received five awards at the ISG (Information Services Group) Provider Lens? Awards 2026 and, for the second year in a row, were awarded the Growth Honor of the Year at the Everest Group Elevate 2026.\n\n  \n\n**About Position:**\n\n  \n\nWe are looking for an experienced Business Analyst with strong domain knowledge in Capital Markets, Trading, or Investment Banking. The candidate will collaborate with business stakeholders, product owners, technology teams, and operations to translate business needs into functional solutions and support delivery across the trade or deal lifecycle.\n\n  \n\n* **Role: Business Analyst**\n* **Location: Hyderabad**\n* **Experience: 14 to 16 Years**\n* **Job Type: Full-Time Employment**\n  \n\n**What You'll Do:**\n\n  \n\n* Engage with business, operations, product, risk, compliance, and technology stakeholders to gather, analyze, and document business requirements.\n* Prepare business requirement documents, functional specifications, user stories, process flows, use cases, data mappings, and acceptance criteria.\n* Analyze current-state processes, identify gaps, define future-state workflows, and recommend practical process improvements.\n* Work closely with development, architecture, and QA teams to clarify requirements and support solution design and implementation.\n* Support user acceptance testing through scenario preparation, test-data valid",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "SQL",
+          "Data Mapping"
+        ],
+        "missingKeywords": [
+          "Jira",
+          "Confluence",
+          "API",
+          "Agile",
+          "Scrum"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, SQL, Data Mapping, tailored for Business Analyst at Persistent Systems.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Persistent Systems's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, SQL, Data Mapping through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Persistent Systems Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at Persistent Systems — Ritik Mandal",
+        "body": "Hi Persistent Systems Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, SQL, Data Mapping), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T20:54:50.284030+00:00",
+      "updatedAt": "2026-12-18T20:54:50.284030+00:00"
+    },
+    {
+      "id": "job_1797627294_0",
+      "title": "Business Analyst",
+      "company": "jbbsoftech",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-18T20:54:50.284030+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=147fcb17921f09aa",
+      "easyApply": false,
+      "description": "**Job Description:** Business Analyst\n\n**Company:** JBB Softech PVT LTD\n\n**Location:** Chennai / On-site\n\n**Experience:** 0–2 Years\n\n**Employment Type:** Full-time\n\n**Salary Package:** Upto 3LPA\n\n**Job Overview**\n\nWe are looking for a detail-oriented **Business Analytics professional** who can analyze business data, identify trends, and provide actionable insights to support strategic decision-making. The ideal candidate should be strong in data analysis, reporting, and communication, and able to work closely with stakeholders across teams.\n\n**Required Skills**\n\n· Strong analytical and problem-solving skills\n\n· Proficiency in **Excel (Advanced)**\n\n· Knowledge of **SQL** for data querying\n\n· Experience with **Power BI / Tableau / Looker**\n\n· Understanding of business processes and KPIs\n\n· Basic knowledge of statistics and data modeling\n\n· Strong communication and presentation skills\n\n**Preferred Skills**\n\n· Knowledge of **Python / R** for data analysis\n\n· Experience with CRM or ERP systems\n\n· Familiarity with data warehousing concepts\n\n· Understanding of industry-specific analytics (IT, finance, retail, etc.)\n\n**Roles & Responsibilities**\n\n· Collect, clean, and analyze business data from multiple sources\n\n· Prepare dashboards, reports, and visualizations for management\n\n· Identify trends, patterns, and opportunities for business improvement\n\n· Work closely with product, sales, marketing, and finance teams\n\n· Translate business requirements into analytical solutions\n\n· Monitor KPIs and track business performance\n\n· Support forecasting, budgeting, and strategic planning activities\n\n· Present insights and recommendations clearly to stakeholders\n\n· Ensure data accuracy and consistency across reports\n\nPay: Up to ₹300,000.00 per year\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Business Analyst at jbbsoftech.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to jbbsoftech's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "jbbsoftech Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at jbbsoftech — Ritik Mandal",
+        "body": "Hi jbbsoftech Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-18T20:54:50.284030+00:00",
+      "updatedAt": "2026-12-18T20:54:50.284030+00:00"
+    },
     {
       "id": "job_1797611726_11",
       "title": "SAP-FICO-Associate 2",
