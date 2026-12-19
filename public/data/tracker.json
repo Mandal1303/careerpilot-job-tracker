@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-19T20:00:26.747602+00:00"
+      "lastRunAt": "2026-12-19T22:52:40.440923+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,46 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1797720762_0",
+      "title": "Business Analyst",
+      "company": "Sate Development",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-19T22:52:40.440923+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=147fbcc2e29d477e",
+      "easyApply": false,
+      "description": "Job description  \nResponsibilities:  \nThis role is ideal for a someone with 1 year of experience in Business Analyst. A  \nGood understanding of software development lifecycle including the ability to create storyboard, data models, BRD/PRD and wireframes is essential.  \nThis role will be interacting with the multi-disciplinary Software & Services division of the  \ncompany, and has responsibility to help reach out to clients, cold emails, send proposals, find  \npotential clients, and manage the scoping of requirements.  \nFind potential client  \nSend proposals  \nBid on projects  \nCold emails  \nTranslates product strategy into detailed requirements and prototypes  \nActs as a product evangelist to build training material and understanding for new product  \nreleases  \nCreates and maintains product release plans in collaboration with the product owner  \nCommunicates project status including timeline, risks, delays, and the overall progress to  \nselect key stakeholders  \nDefines the scope of the product release in collaboration with the executive team  \nWorks with the Product Owner and scrum masters to facilitate the communication across  \nteams  \nReviews the quality of the work completed with the technical team on a regular basis to  \nensure that it met the release standards – Both technical and product perspectives  \nKey Responsibilities:  \nRequirement Gathering and Analysis:  \nResearch to understand business needs and objectives.  \nGather detailed business and technical requirements.  \nDocumentation:  \nCreate comprehensive Business Requirements Documents (BRD).  \nDevelop Software Requirements Specifications (SRS) to guide development teams.  \nPrepare Scope Documentation to define project boundaries and deliverables.  \nTechnical Architecture:  \nWork closely with the technical team to ensure requirements align with the technical architecture.  \nProvide input on the design and implementation of technical solutions.  \nQualifications & Experience:  \nDegree in IT, Computer Science or related technical field with proven ability to learn  \ntechnical concepts quickly  \nStrong desire for a Product and/or Software Project Management  \nPossess a strong technical background and able to learn & apply new topics quickly and  \nefficiently  \nAbility to act as liaison between customer and development teams to communicate  \nsoftware solutions and coordinate software technology planning and implementation  \nExposure to an Agile, technical environment  \nSolution o",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Requirement Gathering"
+        ],
+        "missingKeywords": [
+          "Agile",
+          "Scrum"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Requirement Gathering, tailored for Business Analyst at Sate Development.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Sate Development's requirements.",
+          "Highlighted hands-on delivery in Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Sate Development Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at Sate Development — Ritik Mandal",
+        "body": "Hi Sate Development Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-19T22:52:40.440923+00:00",
+      "updatedAt": "2026-12-19T22:52:40.440923+00:00"
+    },
     {
       "id": "job_1797710486_12",
       "title": "Associate Technical Consultant (SAP BTP CPI)",
