@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-18T20:54:50.284030+00:00"
+      "lastRunAt": "2026-12-19T00:01:49.898123+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,126 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1797638524_2",
+      "title": "AGM-Business Support Service & Regulatory -",
+      "company": "GMR Group",
+      "location": "Goa, Goa, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-19T00:01:49.898123+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4503963935",
+      "easyApply": false,
+      "description": "AGM-Business Support Service & Regulatory - at GMR Group",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for AGM-Business Support Service & Regulatory - at GMR Group.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to GMR Group's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "GMR Group Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "AGM-Business Support Service & Regulatory - at GMR Group — Ritik Mandal",
+        "body": "Hi GMR Group Hiring Team,\n\nI saw your recent AGM-Business Support Service & Regulatory - opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-19T00:01:49.898123+00:00",
+      "updatedAt": "2026-12-19T00:01:49.898123+00:00"
+    },
+    {
+      "id": "job_1797638518_1",
+      "title": "Business Analyst",
+      "company": "kredxpert Advisors Private Limited",
+      "location": "CT, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-19T00:01:49.898123+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=cbebb1624dab6db6",
+      "easyApply": false,
+      "description": "**Company Name:** Kredxpert  \n**Job Role:** Business Development  \n**Department:** Business Development / Operations\n\nJob Summary\n\nWe are looking for a detail-oriented and responsible Business Analyst who can handle client calling, maintain business data, coordinate with clients, and support daily business operations. The candidate should have good communication skills and basic knowledge of MS Excel.\n\nKey Responsibilities\n\n* Make outbound calls to potential and existing clients to introduce company services.\n* Follow up with clients regarding business enquiries and service requirements.\n* Collect client information and maintain accurate records in Excel or CRM.\n* Regularly update client databases, calling reports, and follow-up status.\n* Coordinate with the internal team regarding client enquiries and business opportunities.\n* Prepare daily calling reports and maintain proper documentation.\n* Track leads, follow-ups, and client responses.\n* Ensure data accuracy and timely reporting of daily activities.\n\nRequired Skills\n\n* Good verbal communication and calling skills.\n* Basic to good knowledge of MS Excel and MS Office.\n* Data entry and data management skills.\n* Good coordination and follow-up skills.\n* Ability to maintain reports and databases.\n* Attention to detail and time management.\n\nQualification\n\nGraduate in any stream. MBA,BCOM candidates will be preferred.\n\nExperience\n\nFreshers and experienced candidates can apply.\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst at kredxpert Advisors Private Limited.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to kredxpert Advisors Private Limited's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "kredxpert Advisors Private Limited Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at kredxpert Advisors Private Limited — Ritik Mandal",
+        "body": "Hi kredxpert Advisors Private Limited Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-19T00:01:49.898123+00:00",
+      "updatedAt": "2026-12-19T00:01:49.898123+00:00"
+    },
+    {
+      "id": "job_1797638517_0",
+      "title": "Analyst -Microsoft PowerBI,Data Visualization,Business Analysis",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-19T00:01:49.898123+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=bf0bd80d8c74b425",
+      "easyApply": false,
+      "description": "**Job Summary**\n---------------\n\nThis role is responsible for delivering foundational support and operations services using Microsoft PowerBI within the organization. The position focuses on providing initial troubleshooting, resolving assigned tickets, and ensuring adherence to service quality standards. The individual will contribute to a positive customer experience while maintaining compliance with established processes and requirements.\n\n**Key Responsibilities**\n------------------------\n\n1 Provide basic support by using Microsoft PowerBI to assist users with dashboard access issues report viewing problems and initial troubleshooting within defined SLAs  \n2 Apply fundamental data visualization skills in Microsoft PowerBI to verify report integrity and assist users in understanding basic report functionalities  \n3 Document support activities in ticketing tools and update worklogs to ensure accurate tracking of PowerBI related issues  \n4 Escalate unresolved or complex PowerBI problems to higher level support following established shift and escalation protocols  \n5 Adhere to organizational quality standards and regulatory requirements during all support interactions involving PowerBI  \n6 Participate in updating internal knowledge bases with learnings from resolved PowerBI support tickets to improve team efficiency\n\n**Skill Requirements**\n----------------------\n\n1. Basic understanding of Microsoft PowerBI for troubleshooting report and dashboard access or display issues  \n2. Familiarity with data visualization concepts and business analysis fundamentals  \n3. Fundamental knowledge of support ticketing systems and remote desktop support tools  \n4. Ability to follow standard operating procedures and document actions accurately\n\n**Must Have Skill**\n-------------------\n\nBusiness Analysis,Data Visualization,Microsoft PowerBI\n\n**Good to Have Skill**\n----------------------\n\n**Other Requirements**\n----------------------\n\n1. Microsoft Certified: Data Analyst Associate (PL-300) â optional but valuable.",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 66,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for Analyst -Microsoft PowerBI,Data Visualization,Business Analysis at HCLTech.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to HCLTech's requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "HCLTech Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Analyst -Microsoft PowerBI,Data Visualization,Business Analysis at HCLTech — Ritik Mandal",
+        "body": "Hi HCLTech Hiring Team,\n\nI saw your recent Analyst -Microsoft PowerBI,Data Visualization,Business Analysis opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-19T00:01:49.898123+00:00",
+      "updatedAt": "2026-12-19T00:01:49.898123+00:00"
+    },
     {
       "id": "job_1797627350_8",
       "title": "Associate Implementation Manager — Healthcare Deployments",
