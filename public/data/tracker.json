@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-19T00:01:49.898123+00:00"
+      "lastRunAt": "2026-12-19T05:51:53.922007+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,261 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1797659552_5",
+      "title": "Associate Territory Manager - Jammu",
+      "company": "DHL",
+      "location": "JK, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-19T05:51:53.922007+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=3bd7b0cdc28fa5c6",
+      "easyApply": false,
+      "description": "**Job Title**\n\n**Senior Business Development Executive/Associate Territory Manager**\n\n  \n\n**Function**\n\n**Commercial**\n\n  \n\n**Reports To**\n\nBranch Manager/Senior Branch Manager\n\n  \n\n**Location**\n\n**Region**\n\n  \n\n**Travel Required**\n\n**25%** **50%** **þ** **75%**\n\n**About DHL Blue Dart Express India:**\n\n**Blue Dart Express Limited**, a listed company, is a leader in courier, integrated air express package distribution, and eCommerce in South Asia, offering a wide range of logistics solutions. Founded in 1983, it is recognised for reliable, time-bound, and secure delivery services across 55,000+ locations in India as well as internationally. Its competencies span across evaluation and contracting, planning and transition, delivery and execution, and specific service capabilities. We pride ourselves on innovation, digitalization, service excellence, and creating long-term partnerships with our clients, enabling businesses to thrive in the fast-paced logistics environment and ever-evolving supply-chains. It wholly-owns India’s only scheduled air cargo airline, Blue Dart Aviation Limited, since May 1994, and the Concorde Air Logistics Limited, a transport, storage, and communications business, since May 2004.\n\nBlue Dart Express Limited is a part of the DHL Group's DHL eCommerce division, leveraging this global logistics leader’s network across 220 countries and territories to provide comprehensive express and logistics solutions to our clients. Our robust network and unmatched infrastructure have positioned the Blue Dart brand as a key India-grown logistics player with an unmatched and phenomenal global outreach rooted in the DHL brand of its majority shareholder.\n\nWe are proud to be consistently ranked among **India’s Top 100 Great Places to Work**, combining it with DHL Group’s Top Employer certification. Being an **Employer of Choice** is not just a goal; it’s a fundamental part of who we are, committed to creating a workplace where people are valued, empowered, and wear the sobriquet “Blue Darter” with honour.\n\nIf you are looking to join a purpose-led, people-first, company that shapes India’s supply-chains with integrity and safety, **Blue Dart is where you belong**. Blue Dart offers competitive compensation and comprehensive benefits, access to cross-functional, succession planning and global career paths, and strong culture of recognition.\n\n**Position Overview:**\n\nThe Senior Business Development Executive/Associate Territory Manager is responsible for dr",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 51,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "API",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Territory Manager - Jammu at DHL.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to DHL's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "bdjobs@bluedart.com",
+        "hiringManagerName": "DHL Hiring Team",
+        "hiringManagerTitle": "DHL Recruiting",
+        "emailSource": "Found in job description",
+        "subject": "Associate Territory Manager - Jammu at DHL — Ritik Mandal",
+        "body": "Hi DHL Hiring Team,\n\nI saw your recent Associate Territory Manager - Jammu opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-19T05:51:53.922007+00:00",
+      "updatedAt": "2026-12-19T05:51:53.922007+00:00"
+    },
+    {
+      "id": "job_1797659552_4",
+      "title": "Sr Business Analyst – ServiceNow",
+      "company": "iBeris Software Solutions",
+      "location": "Chennai, Tamil Nadu, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-19T05:51:53.922007+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4503305380",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Sr Business Analyst – ServiceNow at iBeris Software Solutions.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to iBeris Software Solutions's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "iBeris Software Solutions Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Sr Business Analyst – ServiceNow at iBeris Software Solutions — Ritik Mandal",
+        "body": "Hi iBeris Software Solutions Hiring Team,\n\nI saw your recent Sr Business Analyst – ServiceNow opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-19T05:51:53.922007+00:00",
+      "updatedAt": "2026-12-19T05:51:53.922007+00:00"
+    },
+    {
+      "id": "job_1797659551_3",
+      "title": "BUSINESS ANALYST L3",
+      "company": "Wipro",
+      "location": "Chennai, Tamil Nadu, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-19T05:51:53.922007+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504193442",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for BUSINESS ANALYST L3 at Wipro.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Wipro's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Wipro Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "BUSINESS ANALYST L3 at Wipro — Ritik Mandal",
+        "body": "Hi Wipro Hiring Team,\n\nI saw your recent BUSINESS ANALYST L3 opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-19T05:51:53.922007+00:00",
+      "updatedAt": "2026-12-19T05:51:53.922007+00:00"
+    },
+    {
+      "id": "job_1797659545_2",
+      "title": "KBS Process Analyst – Customer Master Data",
+      "company": "KONE",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-19T05:51:53.922007+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=3026d83234ddd4ae",
+      "easyApply": false,
+      "description": "**Did you know KONE moves over one billion people every day? We employ over 60,000 professionals in over 60 countries worldwide joined together by a shared vision to ‘Deliver the best people flow experience’. As a global leader, we provide elevators, escalators, automatic building doors as well as solutions for maintenance and modernization to add value to buildings throughout their lifecycle. Through more effective People Flow®, we make people’s journeys safe, convenient and reliable, in taller, smarter buildings.**  \n  \n**Job Title –** KBS Process Analyst – Customer Master Data\n  \n**Job Location** – Chennai, India\n  \n  \n**Role Overview**\n\nAre you a detail-oriented professional with a passion for data accuracy, process excellence, and responsible use of digital tools? Do you enjoy working in structured environments where data quality, compliance, stakeholder collaboration, AI awareness, and automation-enabled ways of working are key to business success?\n\nJoin KONE Business Services (KBS) as a Process Analyst – Customer Master Data, where you will play a critical role in maintaining accurate and standardized customer master data. Your contribution will directly support Finance, Sales, and Operations by ensuring seamless, compliant, and data-driven business processes while actively supporting automation adoption, AI-assisted productivity, and continuous improvement from a business user perspective.\n\n  \n\n**What You’ll Do** ?\n\n* Perform **Customer Master Data (CMD)** creation, modification, and extension activities in ERP systems (e.g., SAP)\n\n* Manage customer-related master data such as **General Data, Company Code, and Sales Area data**\n\n* Ensure **accuracy, completeness, and consistency** of all customer records\n\n* Validate incoming requests and supporting documents before processing\n\n* Maintain compliance with **master data governance policies and regulatory requirements**\n\n* Perform **data quality checks** and resolve discrepancies proactively\n\n* Perform the **data specialist** activities of duplicate & hierarchy management\n\n* Generate the **reports** , do the analysis, and share with the unit stakeholders as requested\n\n* **Mass upload** handling and SAP Release **testing** involvement\n\n* Conduct **business meetings** to showcase the operational performance\n\n* Supports global initiatives for **data quality** improvements\n\n* Coordinate with internal stakeholders such as **Sales, Finance, and Operations teams**\n\n* Support **customer data cleansing initiati",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 51,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for KBS Process Analyst – Customer Master Data at KONE.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to KONE's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "KONE Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "KBS Process Analyst – Customer Master Data at KONE — Ritik Mandal",
+        "body": "Hi KONE Hiring Team,\n\nI saw your recent KBS Process Analyst – Customer Master Data opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-19T05:51:53.922007+00:00",
+      "updatedAt": "2026-12-19T05:51:53.922007+00:00"
+    },
+    {
+      "id": "job_1797659521_1",
+      "title": "Business Analyst",
+      "company": "Expleo Group",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-19T05:51:53.922007+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=b79809cac564bcd3",
+      "easyApply": false,
+      "description": "**Requirements Discovery & Analysis**\n\n* Partner with business stakeholders, Product Managers, and technical teams to understand business objectives, customer needs, and operational challenges.\n* Facilitate workshops, interviews, and discovery sessions to gather and clarify requirements.\n* Analyze business processes and identify opportunities for process improvement and automation.\n* Translate business requirements into epics, features, user stories, process flows, and functional specifications.\n\n**Product & Sprint Backlog Management**\n\n* Create, maintain, refine product backlog items and support sprint planning, and release planning activities.\n* Ensure user stories meet the agreed definitions of readiness and acceptance.\n* Identify dependencies, risks, and impacts affecting delivery commitments.\n* Support change management and adoption activities where required.\n\n**Delivery & Quality Support**\n\n* Work closely with Product, Engineering, UX, QA and Validation teams throughout the delivery lifecycle.\n* Support system testing, user acceptance testing (UAT), and validation of delivered functionality.\n* Ensure solutions meet documented business requirements and intended outcomes.\n\n**Stakeholder Collaboration**\n\n* Build effective working relationships across business and technology teams.\n* Communicate requirements, priorities, dependencies, and delivery impacts clearly to stakeholders.\n* Facilitate discussions to drive alignment and informed decision-making.\n\n**Continuous Improvement**\n\n* Analyze customer feedback, product performance, and operational metrics to identify enhancement opportunities.\n* Contribute recommendations that improve customer experience, operational efficiency, and business value.\n* Support Product Managers by providing insights and analysis to inform backlog prioritization and roadmap discussions.\n\n**Working Arrangements & Collaboration Expectations**\n\n* This hybrid role requires a minimum of **three days per week** in the Chennai office\n* Focus on **core working hours** at office for active collaboration and productive outputs.\n* Bachelor’s degree in Business, Information Systems, Technology, or a related field.\n* 5–8 years of Business Analysis experience with a strong understanding of Agile methodologies, Scrum, SDLC, and product delivery practices.\n* Experience creating and managing user stories, acceptance criteria, and product backlogs.\n* Excellent analytical, problem-solving, and organizational skills.\n* Strong verbal and written c",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 50,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [
+          "Jira",
+          "Confluence",
+          "UAT",
+          "Agile",
+          "Scrum"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for Business Analyst at Expleo Group.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Expleo Group's requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Expleo Group Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at Expleo Group — Ritik Mandal",
+        "body": "Hi Expleo Group Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-19T05:51:53.922007+00:00",
+      "updatedAt": "2026-12-19T05:51:53.922007+00:00"
+    },
+    {
+      "id": "job_1797659515_0",
+      "title": "Data Analyst",
+      "company": "Just Sales Jobs",
+      "location": "MP, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-19T05:51:53.922007+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=c32c27566576582b",
+      "easyApply": false,
+      "description": "We're Hiring! | Executive – Business Ideation & Strategy Location: Indore Experience: 3–7 Years Industry: Media & Publishing \\*About the Role\\* We are looking for a creative and business-oriented professional who can contribute to business growth through innovative ideas, strategic initiatives and data-driven insights. \\*Key Responsibilities:\\* \\*Business Ideation & Strategy (80%)\\* 1. Generate innovative ideas for business growth and revenue enhancement. 2. Identify new business opportunities and revenue streams. 3. Suggest strategies for revenue generation and customer retention. 4. Analyse market trends and competitor activities. 5. Develop and implement business improvement initiatives. 6. Coordinate with teams to drive strategic projects. \\*Data Analytics & Executive Assistance (20%)\\* Manage business data, MIS and dashboards. Prepare reports and management presentations. Handle calendar and travel management. Coordinate meetings and prepare Minutes of Meetings (MOMs). Track action points and provide executive support. \\*Desired Candidate Profile\\* Graduate/Postgraduate in Management, Business Administration or related fields. Experience in Business Strategy, Business Development, Ideation or Analytics. Strong analytical, creative thinking and problem-solving skills. Good command of Excel, PowerPoint and data management. Knowledge of Power BI and AI tools will be an added advantage. Excellent communication and coordination skills.\n\nPay: ₹50,000.00 - ₹55,000.00 per month\n\nBenefits:\n\n* Health insurance\n* Provident Fund\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 51,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Data Analyst at Just Sales Jobs.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Just Sales Jobs's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "toptalent@justsalesjobs.com",
+        "hiringManagerName": "Just Sales Jobs Hiring Team",
+        "hiringManagerTitle": "Just Sales Jobs Recruiting",
+        "emailSource": "Public company site (https://justsalesjobs.com/contact)",
+        "subject": "Data Analyst at Just Sales Jobs — Ritik Mandal",
+        "body": "Hi Just Sales Jobs Hiring Team,\n\nI saw your recent Data Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-19T05:51:53.922007+00:00",
+      "updatedAt": "2026-12-19T05:51:53.922007+00:00"
+    },
     {
       "id": "job_1797638524_2",
       "title": "AGM-Business Support Service & Regulatory -",
