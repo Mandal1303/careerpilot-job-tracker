@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-19T05:51:53.922007+00:00"
+      "lastRunAt": "2026-12-19T11:18:08.222154+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,244 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1797679108_5",
+      "title": "AI Forward Deployed Engineer",
+      "company": "Visteon Corporation",
+      "location": "Panaji, Goa, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-19T11:18:08.222154+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4486960948",
+      "easyApply": false,
+      "description": "AI Forward Deployed Engineer at Visteon Corporation",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for AI Forward Deployed Engineer at Visteon Corporation.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Visteon Corporation's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Visteon Corporation Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "AI Forward Deployed Engineer at Visteon Corporation — Ritik Mandal",
+        "body": "Hi Visteon Corporation Hiring Team,\n\nI saw your recent AI Forward Deployed Engineer opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-19T11:18:08.222154+00:00",
+      "updatedAt": "2026-12-19T11:18:08.222154+00:00"
+    },
+    {
+      "id": "job_1797679107_4",
+      "title": "Team Leader",
+      "company": "Concentrix",
+      "location": "HR, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-19T11:18:08.222154+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=7e321fc3321ff7a6",
+      "easyApply": false,
+      "description": "**Essential Functions/Core Responsibilities**\n---------------------------------------------\n\n* Responsible for the day-to-day supervision of a group of call center associates including work and attendance monitoring in accordance with organization policy and applicable legal requirements\n* Effectively coach direct reports on their performance on a regular basis to ensure performance metrics are achieved at a minimum weekly\n* Identify performance related issues, develop an action plan for improvement, implement corrective action, up to and including termination of employment\n* Ensure service delivered to our customers meets contractual Key Performance Indicator (‘KPIs’) and financial expectations\n* Communicate expectations to employees and provide timely updates\n* Provide subject matter expertise in handling escalated customer calls as needed\n* Conduct Team Meetings to ensure expedient communication of relevant information and as an open forum for input. Schedule and organize team activities\n* Stay current on internal work processes, policies and procedures. Attend required manager development training\n* Promote the Concentrix values through both behavior and attitude, including being an advocate for team members\n\n**Candidate Profile**\n---------------------\n\n* Associate's degree in related field with two to four years of relevant experience preferred\n* Highly motivated individual with skills to develop and coach team members to achieve performance expectations\n* Work well under pressure and follow through on items to completion\n* Strong communication skills, both written and verbal\n* Ability to lead team in multi-tasking, prioritization, and meeting timelines on deliverable\n* Ability to mentor, coach and provide direction to a team of employees\n* Willingness to work a flexible schedule\n\n**Career Level Description**\n----------------------------\n\nReceives assignments in tasks oriented terms and supervises subordinates to set priorities and complete assignments. Coordinates and supervises the daily activities of business or technical support or production team members. In charge of handling single and medium-sized line of business. Decisions are guided by policies, procedures and business plan; receives guidance and oversight from manager. Drives direct reports to achieve set metrics and business goals thru coaching, mentoring and providing regular feedback. Typically does not spend more than 20% of time performing the work supervised. Handles escalated issues",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Team Leader at Concentrix.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Concentrix's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Concentrix Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Team Leader at Concentrix — Ritik Mandal",
+        "body": "Hi Concentrix Hiring Team,\n\nI saw your recent Team Leader opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-19T11:18:08.222154+00:00",
+      "updatedAt": "2026-12-19T11:18:08.222154+00:00"
+    },
+    {
+      "id": "job_1797679103_3",
+      "title": "BUSINESS ANALYST L5",
+      "company": "Wipro",
+      "location": "Hyderabad, Telangana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-19T11:18:08.222154+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504193443",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for BUSINESS ANALYST L5 at Wipro.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Wipro's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Wipro Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "BUSINESS ANALYST L5 at Wipro — Ritik Mandal",
+        "body": "Hi Wipro Hiring Team,\n\nI saw your recent BUSINESS ANALYST L5 opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-19T11:18:08.222154+00:00",
+      "updatedAt": "2026-12-19T11:18:08.222154+00:00"
+    },
+    {
+      "id": "job_1797679097_2",
+      "title": "Business Analyst",
+      "company": "Codebucket Solutions Private Limited",
+      "location": "BR, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-19T11:18:08.222154+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=2a6b8e3adc4405a6",
+      "easyApply": false,
+      "description": "**Company:** Codebucket Solutions Private Limited  \n**Work Location:** Patna, Bihar (Work from Office)  \n**Position:** Business Analyst  \n**Salary:** 40,000 INR *(negotiable & as per interview and client budget)*\n\n**Eligibility Criteria:**  \nEducation- *Mandatory*\n\n* **B.E / B.Tech** in Computer Science, Information Technology, Electronics, or related field.\n\nExperience- *Mandatory*\n\n* Minimum **8 years of post-qualification work experience** with atleast **5 years of work experience** in business analysis, IT systems, or project management support.\n\n**Job Summary:**  \nThe Business Analyst will support the project in analyzing program data, improving business processes, and supporting digital and MIS systems used under the program. The role involves gathering requirements from stakeholders, analyzing operational processes, and providing insights to improve project efficiency and decision-making.\n\nKey Responsibilities-\n\n* Business & Requirement Analysis\n* Data Analysis & Reporting\n* Process Improvement\n* Coordination & Stakeholder Management\n* Documentation & Monitoring\n\n**Skills Required:**\n\n* Strong analytical and problem-solving skills\n* Knowledge of **data analysis and reporting tools**\n* Proficiency in **MS Excel and MS Office tools**\n* Good understanding of **database systems and MIS platforms**\n* Experience in **government projects, development sector, or large program management**\n* Knowledge of **data visualization tools (Power BI / Tableau)**\n* Understanding of **business process mapping and requirement documentation**\n\n**Other Requirements:**\n\n* Good communication and documentation skills\n* Ability to work in a **multi-stakeholder environment**.\n* Strong organizational and coordination skills.\n* Knowledge of **Hindi and English** preferred\n\n**Note:** Share Your Updated Resume/CV.\n\nPay: From ₹40,000.00 per month\n\nBenefits:\n\n* Paid sick time\n* Paid time off\n* Provident Fund\n\nAbility to commute/relocate:\n\n* Patna, Bihar: Reliably commute or planning to relocate before starting work (Required)\n\nExperience:\n\n* overall post qualification work: 8 years (Required)\n* post qualification business analysis work: 5 years (Required)\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for Business Analyst at Codebucket Solutions Private Limited.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Codebucket Solutions Private Limited's requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Codebucket Solutions Private Limited Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at Codebucket Solutions Private Limited — Ritik Mandal",
+        "body": "Hi Codebucket Solutions Private Limited Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-19T11:18:08.222154+00:00",
+      "updatedAt": "2026-12-19T11:18:08.222154+00:00"
+    },
+    {
+      "id": "job_1797679096_1",
+      "title": "BUSINESS ANALYST L3",
+      "company": "Wipro",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-19T11:18:08.222154+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=5fe69eb6b2fda917",
+      "easyApply": false,
+      "description": "**Job Title:** **BUSINESS ANALYST L3**\n======================================\n\nCity: Chennai\n\nState/Province: Tamil Nadu\n\nPosting Start Date: 12/19/26\n\nWipro Limited (NYSE: WIT, BSE: 507685, NSE: WIPRO) is a leading technology services and consulting company focused on building innovative solutions that address clients’ most complex digital transformation needs. Leveraging our holistic portfolio of capabilities in consulting, design, engineering, and operations, we help clients realize their boldest ambitions and build future-ready, sustainable businesses. With over 230,000 employees and business partners across 65 countries, we deliver on the promise of helping our customers, colleagues, and communities thrive in an ever-changing world. For additional information, visit us at www.wipro.com.\n\nRole Purpose\n\nThe purpose of this role is to perform initial business analysis and create basic process documents in line with defined guidelines to assist team members in understanding client requirements and supporting early-stage analysis and documentation activities.\n\n**͏**\n-----\n\nArea of Responsibility\n\nBusiness process analysis-Perform basic data analysis and prepare simple dashboards and reports as per defined guidelines.\n\nMarket research & benchmarking-Gather basic information from predefined sources to support in identifying alternate third party products.\n\nDocumentation-\"Create drafts of process notes and workflow documents by following predefined formats and templates.\n\nAssist in updating requirement logs maintained for clients, under the guidance of senior team members.\"\n\nRevenue Growth-Assist in gathering clarifications and feedback on proposed RFP/RFI solutions.\n\n**͏**\n-----\n\n**͏**\n-----\n\n**͏**\n-----\n\nMandatory Skills: Project Management .  \nExperience: 3-5 Years .  \nReinvent your world. We are building a modern Wipro. We are an end-to-end digital transformation partner with the boldest ambitions. To realize them, we need people inspired by reinvention. Of yourself, your career, and your skills. We want to see the constant evolution of our business and our industry. It has always been in our DNA - as the world around us changes, so do we. Join a business powered by purpose and a place that empowers you to design your own reinvention.",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 72,
+        "alignedSkills": [
+          "Business Analysis",
+          "ATS"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, ATS, tailored for BUSINESS ANALYST L3 at Wipro.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Wipro's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, ATS through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Wipro Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "BUSINESS ANALYST L3 at Wipro — Ritik Mandal",
+        "body": "Hi Wipro Hiring Team,\n\nI saw your recent BUSINESS ANALYST L3 opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, ATS), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-19T11:18:08.222154+00:00",
+      "updatedAt": "2026-12-19T11:18:08.222154+00:00"
+    },
+    {
+      "id": "job_1797679089_0",
+      "title": "Business Analyst",
+      "company": "Codebucket Solutions Private Limited",
+      "location": "BR, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-19T11:18:08.222154+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=f29ed58ea560b16d",
+      "easyApply": false,
+      "description": "**Company:** Codebucket Solutions Private Limited  \n**Work Location:** Patna, Bihar (Work from Office)  \n**Position:** Business Analyst  \n**Salary:** 40,000 INR *(negotiable & as per interview and client budget)*\n\n**Eligibility Criteria:**  \nEducation- *Mandatory*\n\n* **B.E / B.Tech** in Computer Science, Information Technology, Electronics, or related field.\n\nExperience- *Mandatory*\n\n* Minimum **8 years of post-qualification work experience** with atleast **5 years of work experience** in business analysis, IT systems, or project management support.\n\n**Job Summary:**  \nThe Business Analyst will support the project in analyzing program data, improving business processes, and supporting digital and MIS systems used under the program. The role involves gathering requirements from stakeholders, analyzing operational processes, and providing insights to improve project efficiency and decision-making.\n\nKey Responsibilities-\n\n* Business & Requirement Analysis\n* Data Analysis & Reporting\n* Process Improvement\n* Coordination & Stakeholder Management\n* Documentation & Monitoring\n\n**Skills Required:**\n\n* Strong analytical and problem-solving skills\n* Knowledge of **data analysis and reporting tools**\n* Proficiency in **MS Excel and MS Office tools**\n* Good understanding of **database systems and MIS platforms**\n* Experience in **government projects, development sector, or large program management**\n* Knowledge of **data visualization tools (Power BI / Tableau)**\n* Understanding of **business process mapping and requirement documentation**\n\n**Other Requirements:**\n\n* Good communication and documentation skills\n* Ability to work in a **multi-stakeholder environment**.\n* Strong organizational and coordination skills.\n* Knowledge of **Hindi and English** preferred\n\n**Note:**  Share Your Updated Resume/CV.\n\nPay: From ₹40,000.00 per month\n\nBenefits:\n\n* Paid sick time\n* Paid time off\n* Provident Fund\n\nAbility to commute/relocate:\n\n* Patna, Bihar: Reliably commute or planning to relocate before starting work (Required)\n\nExperience:\n\n* overall post qualification work: 8 years (Required)\n* post qualification business analysis work: 5 years (Required)\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for Business Analyst at Codebucket Solutions Private Limited.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Codebucket Solutions Private Limited's requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Codebucket Solutions Private Limited Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at Codebucket Solutions Private Limited — Ritik Mandal",
+        "body": "Hi Codebucket Solutions Private Limited Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-19T11:18:08.222154+00:00",
+      "updatedAt": "2026-12-19T11:18:08.222154+00:00"
+    },
     {
       "id": "job_1797659552_5",
       "title": "Associate Territory Manager - Jammu",
