@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-20T18:11:01.672266+00:00"
+      "lastRunAt": "2026-12-20T22:02:31.360315+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,246 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1797804166_5",
+      "title": "TECHNO FUNCTIONAL CONSULTANT L1",
+      "company": "Wipro",
+      "location": "Pune Division, Maharashtra, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T22:02:31.360315+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504377840",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for TECHNO FUNCTIONAL CONSULTANT L1 at Wipro.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Wipro's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Wipro Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "TECHNO FUNCTIONAL CONSULTANT L1 at Wipro — Ritik Mandal",
+        "body": "Hi Wipro Hiring Team,\n\nI saw your recent TECHNO FUNCTIONAL CONSULTANT L1 opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T22:02:31.360315+00:00",
+      "updatedAt": "2026-12-20T22:02:31.360315+00:00"
+    },
+    {
+      "id": "job_1797804156_4",
+      "title": "Associate Project Engineer I",
+      "company": "Aspen Technology",
+      "location": "Bengaluru, Karnataka, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T22:02:31.360315+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4260729610",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Project Engineer I at Aspen Technology.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Aspen Technology's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Aspen Technology Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate Project Engineer I at Aspen Technology — Ritik Mandal",
+        "body": "Hi Aspen Technology Hiring Team,\n\nI saw your recent Associate Project Engineer I opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T22:02:31.360315+00:00",
+      "updatedAt": "2026-12-20T22:02:31.360315+00:00"
+    },
+    {
+      "id": "job_1797804154_3",
+      "title": "Oracle FDI - Associate",
+      "company": "PwC Acceleration Center India",
+      "location": "Andhra Pradesh, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T22:02:31.360315+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4460415037",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Oracle FDI - Associate at PwC Acceleration Center India.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to PwC Acceleration Center India's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "PwC Acceleration Center India Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Oracle FDI - Associate at PwC Acceleration Center India — Ritik Mandal",
+        "body": "Hi PwC Acceleration Center India Hiring Team,\n\nI saw your recent Oracle FDI - Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T22:02:31.360315+00:00",
+      "updatedAt": "2026-12-20T22:02:31.360315+00:00"
+    },
+    {
+      "id": "job_1797804153_2",
+      "title": "EPM FCC Techno / Functional - Associate",
+      "company": "PwC Acceleration Center India",
+      "location": "Bengaluru East, Karnataka, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T22:02:31.360315+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4470966644",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for EPM FCC Techno / Functional - Associate at PwC Acceleration Center India.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to PwC Acceleration Center India's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "PwC Acceleration Center India Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "EPM FCC Techno / Functional - Associate at PwC Acceleration Center India — Ritik Mandal",
+        "body": "Hi PwC Acceleration Center India Hiring Team,\n\nI saw your recent EPM FCC Techno / Functional - Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T22:02:31.360315+00:00",
+      "updatedAt": "2026-12-20T22:02:31.360315+00:00"
+    },
+    {
+      "id": "job_1797804152_1",
+      "title": "BCM-Business Analyst - Cards and Payments-Senior-GDSF02",
+      "company": "EY",
+      "location": "Kolkata, West Bengal, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T22:02:31.360315+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4476003145",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for BCM-Business Analyst - Cards and Payments-Senior-GDSF02 at EY.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to EY's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "EY Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "BCM-Business Analyst - Cards and Payments-Senior-GDSF02 at EY — Ritik Mandal",
+        "body": "Hi EY Hiring Team,\n\nI saw your recent BCM-Business Analyst - Cards and Payments-Senior-GDSF02 opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T22:02:31.360315+00:00",
+      "updatedAt": "2026-12-20T22:02:31.360315+00:00"
+    },
+    {
+      "id": "job_1797804151_0",
+      "title": "Business Intelligence Analyst (Fresher)",
+      "company": "Stage-X",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T22:02:31.360315+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=cca777ae4a554992",
+      "easyApply": false,
+      "description": "Starting your tech career? STAGE X SPACE is hiring a Business Intelligence Analyst. Build analytics and dashboards that leaders actually use.\n\nWhat you'll do\n\n- Build Dashboards (Power BI, Tableau)\n\n- Model the Data (SQL, Data Modelling)\n\n- Track KPIs (Reporting, Insights)\n\nWhat we're looking for\n\n- Freshers only (0-1 year, no full-time work experience)\n\n- SQL, Excel, Power BI or Tableau basics\n\n- Curiosity, ownership and eagerness to learn\n\nLocations: Bengaluru, Hyderabad, Chennai, Pune, Mumbai, Delhi NCR, Kolkata, Ahmedabad, Kochi, Coimbatore, Jaipur, Chandigarh, Indore, Bhubaneswar, Lucknow, Nagpur, Visakhapatnam, Mysuru, Thiruvananthapuram, Mangaluru\n\nStep 1: Book your AI Virtual Interview slot (21-26 Dec):\n\nhttps://calendly.com/nikitha-stage-x/stage-x-ai-virtual-interview-freshers\n\nStep 2: Send your resume to nikitha@stage-x.space\n\nSubject: Application - Business Intelligence Analyst\n\nPay: ₹300,000.00 - ₹500,000.00 per year\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Business Intelligence Analyst (Fresher) at Stage-X.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Stage-X's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "nikitha@stage-x.space",
+        "hiringManagerName": "Stage-X Hiring Team",
+        "hiringManagerTitle": "Stage-X Recruiting",
+        "emailSource": "Found in job description",
+        "subject": "Business Intelligence Analyst (Fresher) at Stage-X — Ritik Mandal",
+        "body": "Hi Stage-X Hiring Team,\n\nI saw your recent Business Intelligence Analyst (Fresher) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T22:02:31.360315+00:00",
+      "updatedAt": "2026-12-20T22:02:31.360315+00:00"
+    },
     {
       "id": "job_1797790303_5",
       "title": "Business Analyst - Pune, India",
