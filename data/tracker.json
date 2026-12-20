@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-20T13:58:43.110792+00:00"
+      "lastRunAt": "2026-12-20T18:11:01.672266+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,252 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1797790303_5",
+      "title": "Business Analyst - Pune, India",
+      "company": "ESP Global Services",
+      "location": "Pune Division, Maharashtra, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T18:11:01.672266+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4476259438",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst - Pune, India at ESP Global Services.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to ESP Global Services's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "ESP Global Services Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst - Pune, India at ESP Global Services — Ritik Mandal",
+        "body": "Hi ESP Global Services Hiring Team,\n\nI saw your recent Business Analyst - Pune, India opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T18:11:01.672266+00:00",
+      "updatedAt": "2026-12-20T18:11:01.672266+00:00"
+    },
+    {
+      "id": "job_1797790299_4",
+      "title": "Business Analyst – Veeva Vault",
+      "company": "Talentgigs",
+      "location": "Hyderabad, Telangana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T18:11:01.672266+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4503608682",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst – Veeva Vault at Talentgigs.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Talentgigs's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "hr@talentgigs.in",
+        "hiringManagerName": "Talentgigs Hiring Team",
+        "hiringManagerTitle": "Talentgigs Recruiting",
+        "emailSource": "Public company site (https://talentgigs.in/contact)",
+        "subject": "Business Analyst – Veeva Vault at Talentgigs — Ritik Mandal",
+        "body": "Hi Talentgigs Hiring Team,\n\nI saw your recent Business Analyst – Veeva Vault opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T18:11:01.672266+00:00",
+      "updatedAt": "2026-12-20T18:11:01.672266+00:00"
+    },
+    {
+      "id": "job_1797790297_3",
+      "title": "AM Transformation Business Analyst",
+      "company": "UBS",
+      "location": "Pune Division, Maharashtra, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T18:11:01.672266+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4476824075",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for AM Transformation Business Analyst at UBS.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to UBS's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "UBS Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "AM Transformation Business Analyst at UBS — Ritik Mandal",
+        "body": "Hi UBS Hiring Team,\n\nI saw your recent AM Transformation Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T18:11:01.672266+00:00",
+      "updatedAt": "2026-12-20T18:11:01.672266+00:00"
+    },
+    {
+      "id": "job_1797790291_2",
+      "title": "Data Analyst Training Program",
+      "company": "Groot Institute Of Technology",
+      "location": "PB, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T18:11:01.672266+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=4f4f66c7fd0502b8",
+      "easyApply": false,
+      "description": "IT Training Program – Students , Freshers\n\nJoin Groot Institute of Technology, Zirakpur, and gain industry-oriented skills through practical training.\n\nTraining Domains:\n\nPython & Full Stack Development\n\nArtificial Intelligence & Generative AI\n\nData Analytics & Power BI\n\nWeb Development\n\nSoftware Testing\n\nDigital Marketing with AI\n\nProgram Details:\n\nDuration: 6 Months\n\nTotal Fees: ₹35,000 (Depends on course)\n\nWhat We Offer:\n\nHands-on practical training\n\nIndustry-based projects\n\nInterview preparation\n\nCommunication & personality development\n\nCareer guidance\n\nJob placement assistance and support\n\nEligibility: Students, graduates & freshers.\n\nBBD Business Central, Zirakpur\n\ncontact 9876404319\n\nBuild your skills. Boost your career. Apply Now!\n\nPay: From ₹6,000.00 per month\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Power BI"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Data Analyst Training Program at Groot Institute Of Technology.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Groot Institute Of Technology's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Groot Institute Of Technology Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Data Analyst Training Program at Groot Institute Of Technology — Ritik Mandal",
+        "body": "Hi Groot Institute Of Technology Hiring Team,\n\nI saw your recent Data Analyst Training Program opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T18:11:01.672266+00:00",
+      "updatedAt": "2026-12-20T18:11:01.672266+00:00"
+    },
+    {
+      "id": "job_1797790290_1",
+      "title": "SAP Master Data Manager and Functional Analyst SD MM",
+      "company": "Muller's Solutions",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T18:11:01.672266+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=74c1dc43701da304",
+      "easyApply": false,
+      "description": "**Location: Al Khobar, Saudi Arabia (on-site).** Candidates based in the UAE, Egypt, Pakistan and India are welcome to apply if they are willing to relocate to Al Khobar.Müller's Solutions is hiring an SAP Master Data Manager & Functional Analyst for a greenfield SAP S/4HANA implementation. You'll own master data quality, migration and governance across all SAP streams. You'll also be the functional analyst for Sales, Supply Chain and Procurement (SD/MM), working closely with the implementation partner and department Key Users.\n\n**Key responsibilities**\n\n* Own the data migration plan: objects, templates, owners and timelines\n* Lead extraction from legacy systems and data cleansing with each department, including materials, BOMs/recipes, inspection plans and warehouse data\n* Validate mock loads and cutover data, and reconcile migrated balances with Finance\n* Set master data standards, approval workflows and governance for after go-live\n* Prepare Key Users for Fit-to-Standard workshops in sales, planning, warehousing, logistics and procurement, and track decisions, gaps and open points\n* Follow up SD and MM deliverables, including e-invoicing and sales integrations\n* Prepare test scenarios, coordinate SIT and UAT, and track defects to closure\n* Support Finance on customer, vendor and material master data, and act as second-line support during hypercare\n\n  \n**Requirements**\n\n**Requirements**\n\n* At least 2 SAP data migration cycles (ECC or S/4HANA), including the S/4HANA Migration Cockpit or equivalent\n* Functional knowledge of SAP SD and/or MM\n* Experience on the business side of an SAP implementation, working with an external implementation partner\n* Fluent English, plus strong Excel and data analysis skills\n\n**Nice to have**\n\n* Full-cycle S/4HANA implementation experience\n* ZATCA e-invoicing and KSA VAT knowledge\n* FMCG or food manufacturing background\n* Arabic\n\n  \n**Benefits**  \n\n* Full-time, on-site role on a large-scale SAP S/4HANA programme\n* Exposure to the full implementation lifecycle, from design to go-live and hypercare",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for SAP Master Data Manager and Functional Analyst SD MM at Muller's Solutions.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Muller's Solutions's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Muller's Solutions Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "SAP Master Data Manager and Functional Analyst SD MM at Muller's Solutions — Ritik Mandal",
+        "body": "Hi Muller's Solutions Hiring Team,\n\nI saw your recent SAP Master Data Manager and Functional Analyst SD MM opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T18:11:01.672266+00:00",
+      "updatedAt": "2026-12-20T18:11:01.672266+00:00"
+    },
+    {
+      "id": "job_1797790287_0",
+      "title": "Business Analysis",
+      "company": "GFI PVT LTD",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T18:11:01.672266+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=622ab5f8bf7da7f6",
+      "easyApply": false,
+      "description": "Urgent vacancy for business analysts work role\n\nPay: ₹23,000.00 - ₹26,000.00 per month\n\nBenefits:\n\n* Flexible schedule\n* Food provided\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analysis at GFI PVT LTD.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to GFI PVT LTD's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "GFI PVT LTD Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analysis at GFI PVT LTD — Ritik Mandal",
+        "body": "Hi GFI PVT LTD Hiring Team,\n\nI saw your recent Business Analysis opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T18:11:01.672266+00:00",
+      "updatedAt": "2026-12-20T18:11:01.672266+00:00"
+    },
     {
       "id": "job_1797775136_9",
       "title": "Implementation Specialist, Single",
