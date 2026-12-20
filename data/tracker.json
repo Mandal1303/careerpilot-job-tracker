@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-20T07:26:52.406909+00:00"
+      "lastRunAt": "2026-12-20T13:58:43.110792+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,419 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1797775136_9",
+      "title": "Implementation Specialist, Single",
+      "company": "Weave",
+      "location": "India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T13:58:43.110792+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4487732461",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Implementation Specialist, Single at Weave.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Weave's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Weave Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Implementation Specialist, Single at Weave — Ritik Mandal",
+        "body": "Hi Weave Hiring Team,\n\nI saw your recent Implementation Specialist, Single opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T13:58:43.110792+00:00",
+      "updatedAt": "2026-12-20T13:58:43.110792+00:00"
+    },
+    {
+      "id": "job_1797775134_8",
+      "title": "Microsoft Customer Engagement Senior Associate",
+      "company": "RSM US LLP",
+      "location": "Bengaluru, Karnataka, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T13:58:43.110792+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4451675955",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Microsoft Customer Engagement Senior Associate at RSM US LLP.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to RSM US LLP's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "RSM US LLP Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Microsoft Customer Engagement Senior Associate at RSM US LLP — Ritik Mandal",
+        "body": "Hi RSM US LLP Hiring Team,\n\nI saw your recent Microsoft Customer Engagement Senior Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T13:58:43.110792+00:00",
+      "updatedAt": "2026-12-20T13:58:43.110792+00:00"
+    },
+    {
+      "id": "job_1797775133_7",
+      "title": "TOT tax ERP Delivery - Experienced Associate",
+      "company": "PwC Acceleration Center India",
+      "location": "Bengaluru East, Karnataka, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T13:58:43.110792+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4494204679",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for TOT tax ERP Delivery - Experienced Associate at PwC Acceleration Center India.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to PwC Acceleration Center India's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "PwC Acceleration Center India Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "TOT tax ERP Delivery - Experienced Associate at PwC Acceleration Center India — Ritik Mandal",
+        "body": "Hi PwC Acceleration Center India Hiring Team,\n\nI saw your recent TOT tax ERP Delivery - Experienced Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T13:58:43.110792+00:00",
+      "updatedAt": "2026-12-20T13:58:43.110792+00:00"
+    },
+    {
+      "id": "job_1797775133_6",
+      "title": "Assistant Director of Sales-Sales & Marketing",
+      "company": "Marriott International",
+      "location": "GJ, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T13:58:43.110792+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=38d158ed1697f7d8",
+      "easyApply": false,
+      "description": "**Additional Information**  \n**Job Number**26164913  \n**Job Category**Sales & Marketing  \n**Location**Behind Ganesh Meridian Complex, Sola Road, Sarkhej Gandhinagar Highway, Ahmedabad Gujar 380060, India  \n**Schedule**Full Time  \n**Located Remotely?**N  \n**Position Type** Management  \n\n**JOB SUMMARY**\n\nAssists in leading the property’s segmented sales effort (e.g., group, transient, association, corporate, etc.) and assists in the implementation of the segment sales strategy and achieving segment revenue goals, property revenue goals and guest and employee satisfaction. Conducts all day-to-day activities related to the sales function with a focus on building long-term, value-based customer relationships that enable achievement of property sales objectives. Achieves personal booking goals.\n\n**CANDIDATE PROFILE**\n\n**Education and Experience**\n\n* 2-year degree from an accredited university in Business Administration, Marketing, Hotel and Restaurant Management, or related major; 3 years experience in the sales and marketing or related professional area.\n\nOR\n\n* 4-year bachelor's degree in Business Administration, Marketing, Hotel and Restaurant Management, or related major; 1 year experience in the sales and marketing or related professional area.\n\n**CORE WORK ACTIVITIES**\n\n**Developing & Executing Sales Strategies**\n\n* Works with sales leader to ensure understanding of sales strategy and effective implementation of this strategy for the segment.\n\n* Assists in the development, implementation and sustaining of aggressive solicitation program focused on increasing business.\n\n* Works with management team to create and implement a sales plan addressing revenue, customers and the market for the segment led by the DOS.\n\n* Assists with the development and implementation of promotions, both internal and external.\n\n**Maximizing Revenue**\n\n* Provides positive and aggressive leadership to ensure maximum revenue potential (e.g., sets example with personal booking goals).\n\n* Recommends booking goals for sales team members.\n\n**Managing Sales Activities**\n\n* Approves space release for catering to maximize revenue (DOS, Group) in the absence of a Business Evaluation Manager.\n\n* Participates in sales calls with members of sales team to acquire new business and/or close on business.\n\n* Executes and supports the operational aspects of business booked (e.g., generating proposal, writing contract, customer correspondence).\n\n**Analyzing & Reporting on Sales and Financial Data**\n\n* A",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Assistant Director of Sales-Sales & Marketing at Marriott International.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Marriott International's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Marriott International Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Assistant Director of Sales-Sales & Marketing at Marriott International — Ritik Mandal",
+        "body": "Hi Marriott International Hiring Team,\n\nI saw your recent Assistant Director of Sales-Sales & Marketing opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T13:58:43.110792+00:00",
+      "updatedAt": "2026-12-20T13:58:43.110792+00:00"
+    },
+    {
+      "id": "job_1797775129_5",
+      "title": "Software Development Engineering - Sr Professional II",
+      "company": "Fiserv",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T13:58:43.110792+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=763bc5b0ac39b992",
+      "easyApply": false,
+      "description": "Location: Chennai, Tamil Nādu, India\n\nJob ID: R-10408643\n\nCategory: Technology\n\nundefined: Onsite\n\nPosting Start Date: Posting Start Date: 19-December-2026\n\nPosting End Date: Posting End Date: 21-December-2026\n\n  \n\n**Calling all innovators – find your future at Fiserv.**\n\nWe’re Fiserv, a global leader in Fintech and payments, and we move money and information in a way that moves the world. We connect financial institutions, corporations, merchants, and consumers to one another millions of times a day – quickly, reliably, and securely. Any time you swipe your credit card, pay through a mobile app, or withdraw money from the bank, we’re involved. If you want to make an impact on a global scale, come make a difference at Fiserv.\n\n**Job Title**\n\nSoftware Development Engineering - Sr Professional II\n\n**What does a successful API Developer**, **Tech Lead do?**\n\n**A successful API Tech Lead Developer in our BFSI (Banking, Financial Services, and Insurance) Fintech IT organization is responsible for leading the API development team, overseeing multiple technical projects, and ensuring the delivery of high-quality, scalable, and secure APIs. They play a critical role in shaping the technical strategy, fostering a collaborative team environment, and driving innovation. Key responsibilities include:**\n\n* **Technical Leadership:** Provide strong technical leadership and vision for the API development team.\n* **Project Management**:Oversee the planning, execution, and delivery of multiple API projects, ensuring they meet business requirements and deadlines**.**\n* **Integration Strategy:** Develop and implement strategies for integrating APIs with various systems and applications.\n* **Team Collaboration:** Foster a collaborative environment, working closely with cross-functional teams including product managers, architects, developers, and QA teams**.**\n* **Quality Assurance:** Ensure the quality, performance, and security of APIs through rigorous testing and optimization.\n* **Mentorship:** Mentor and guide junior and mid-level developers, promoting best practices and continuous learning.\n* undefined**What you will do:****Lead Development Efforts:** Oversee the design, development, and implementation of high-performance, secure, and scalable APIs.**Manage Projects:** Plan, manage, and deliver multiple API projects, ensuring they align with business goals and timelines.**Collaborate and Coordinate:** Work closely with other teams and stakeholders to understand requiremen",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "API",
+          "Agile",
+          "Scrum",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Software Development Engineering - Sr Professional II at Fiserv.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Fiserv's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "askhr.us@fiserv.com",
+        "hiringManagerName": "Fiserv Hiring Team",
+        "hiringManagerTitle": "Fiserv Recruiting",
+        "emailSource": "Public company site (https://fiserv.com/careers)",
+        "subject": "Software Development Engineering - Sr Professional II at Fiserv — Ritik Mandal",
+        "body": "Hi Fiserv Hiring Team,\n\nI saw your recent Software Development Engineering - Sr Professional II opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T13:58:43.110792+00:00",
+      "updatedAt": "2026-12-20T13:58:43.110792+00:00"
+    },
+    {
+      "id": "job_1797775127_4",
+      "title": "Associate - Data Analyst, Research & Training Programs",
+      "company": "Centre for Civil Society",
+      "location": "DL, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T13:58:43.110792+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=86c3695f31e622bc",
+      "easyApply": false,
+      "description": "Job Information\n\nWork Experience\n\n2-4 years\n\nClosing Date\n\n05/01/2027\n\nCity\n\nNew Delhi\n\nJob Type\n\nFull Time\n\n  \n\n**About Centre for Civil Society**\n\nCentre for Civil Society (CCS) is India's leading public policy think tank advancing social change through public policy. Founded in 1997, CCS works to expand opportunity and choice through evidence-based research, pilot interventions, policy engagement and capacity-building. CCS works across education, livelihoods, governance and institutional reform.\n\nThe Research & Training Department is the intellectual backbone of the organisation. Its work is organised in three workstreams: K-12 Education (Freedom to Choose), including the Ease of Operating Schools Index and education financing; Urban Livelihoods (Freedom to Vend), currently focused on street vendors; and Governance, covering Trust-Based Governance (economic freedom, decriminalisation and regulatory reform) and Digital Governance (Freedom to Innovate).\n\n**Role profile**\n\nThe Data Analyst will be the department's shared quantitative resource. The role builds and maintains the data behind CCS's indices, financing analysis and surveys, and sets common standards so that every number CCS publishes can be traced, checked and reproduced.\n\nThe Data Analyst will work across all three workstreams rather than lead a single project. The role suits someone who wants to apply rigorous quantitative methods to live policy questions, and to grow, on performance, towards a senior analyst role and the leadership of quantitative research products.\n\n**Key responsibilities**\n\n**I. Indices and scoring**\n\n* Build and maintain the scoring pipeline for the Ease of Operating Schools (EoOS) Index: one master dataset that feeds every score, rank, table and state profile.\n* Design and test scoring rules with the research team: normalisation, weighting, aggregation, treatment of missing provisions and rounding.\n* Run sensitivity tests and document how methodological choices affect scores and ranks.\n* Lead the quantitative methods of the Street Vendors Act Implementation Index (SVAII), working with its research lead.\n* Support benchmarking and comparative analysis for CCS's economic freedom work.\n\n**II. Education financing and TAB-Ed**\n\n* Analyse state education budgets: budget estimates, revised estimates and actuals, per-child expenditure, salary and non-salary spending, and RTE reimbursement.\n* Build and maintain the model behind TAB-Ed (The Alternative Budget-Education), CCS's upco",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate - Data Analyst, Research & Training Programs at Centre for Civil Society.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Centre for Civil Society's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Centre for Civil Society Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate - Data Analyst, Research & Training Programs at Centre for Civil Society — Ritik Mandal",
+        "body": "Hi Centre for Civil Society Hiring Team,\n\nI saw your recent Associate - Data Analyst, Research & Training Programs opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T13:58:43.110792+00:00",
+      "updatedAt": "2026-12-20T13:58:43.110792+00:00"
+    },
+    {
+      "id": "job_1797775126_3",
+      "title": "Business Analyst- Global Markets IT",
+      "company": "BNP Paribas",
+      "location": "Mumbai, Maharashtra, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T13:58:43.110792+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4488428803",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst- Global Markets IT at BNP Paribas.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to BNP Paribas's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "BNP Paribas Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst- Global Markets IT at BNP Paribas — Ritik Mandal",
+        "body": "Hi BNP Paribas Hiring Team,\n\nI saw your recent Business Analyst- Global Markets IT opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T13:58:43.110792+00:00",
+      "updatedAt": "2026-12-20T13:58:43.110792+00:00"
+    },
+    {
+      "id": "job_1797775124_2",
+      "title": "Marketing Data and Insight Analyst",
+      "company": "LEDFLEX",
+      "location": "TS, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T13:58:43.110792+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=104a13b8595f6b11",
+      "easyApply": false,
+      "description": "**Experience:** 2-4 Years\n\n**Role and Company Overview:**\n\nLEDFlex, a pioneer in linear LED luminaires, has been designing, developing, and manufacturing innovative linear LED lighting solutions for over 10 years, with a strong focus on performance, sustainability, and energy efficiency. Our products illuminate everything from commercial spaces to architectural landmarks, combining functionality with refined design.\n\nWe are seeking a Marketing Data & Insights Analyst to support data-driven decision-making across LEDFlex and Millora's global marketing activities.\n\nReporting to the Digital Growth & MarTech Lead, the successful candidate will be responsible for consolidating marketing data, developing reporting frameworks and translating performance insights into actionable recommendations across brands, markets and channels.\n\nWorking closely with departmental leads and the wider Brand & Communications team, the role will provide a comprehensive view of marketing performance, supporting campaign evaluation, strategic planning and continuous improvement.\n\n**Roles and Responsibilities:**\n\n**1.** **Marketing Analytics & Reporting**\n\n* Consolidate and analyse marketing data across paid media, organic social, websites, search, email, PR and events, covering all established and emerging digital platforms.\n\n* Develop and maintain centralised dashboards and reporting frameworks across both brands and their respective markets.\n\n* Produce weekly performance updates, comprehensive monthly brand reports and annual marketing performance reviews for both brands.\n\n* Present key findings, performance trends and strategic recommendations to departmental leads and senior leadership.\n\n* Monitor marketing KPIs against established benchmarks and evaluate product launches, events and integrated marketing campaigns against agreed objectives.\n\n**2. Insights & Performance Analysis**\n\n* Analyse performance across regions, channels, audiences and content formats, including LinkedIn, Instagram, Facebook, YouTube, X and TikTok. global and regional websites.\n\n* Translate data into actionable insights and recommendations to inform departmental strategies and future marketing initiatives.\n\n* Evaluate campaign experiments and A/B testing outcomes to support continuous optimisation.\n\n* Conduct competitor benchmarking and market analysis across digital, social, traditional search and AI search platforms.\n\n* Support marketing attribution, lead quality analysis and customer journey evaluation in",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "SQL",
+          "ATS"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, ATS, tailored for Marketing Data and Insight Analyst at LEDFLEX.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to LEDFLEX's requirements.",
+          "Highlighted hands-on delivery in SQL, ATS through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "recruitment@ledflexgroup.com",
+        "hiringManagerName": "LEDFLEX Hiring Team",
+        "hiringManagerTitle": "LEDFLEX Recruiting",
+        "emailSource": "Found in job description",
+        "subject": "Marketing Data and Insight Analyst at LEDFLEX — Ritik Mandal",
+        "body": "Hi LEDFLEX Hiring Team,\n\nI saw your recent Marketing Data and Insight Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL, ATS), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T13:58:43.110792+00:00",
+      "updatedAt": "2026-12-20T13:58:43.110792+00:00"
+    },
+    {
+      "id": "job_1797775124_1",
+      "title": "Senior Product Owner REQ_213",
+      "company": "3Pillar Global",
+      "location": "Remote, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T13:58:43.110792+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=cc6d2a27610eda47",
+      "easyApply": false,
+      "description": "Employee\n\nRegular\n\nApply Now\n\nJob Description\n\nEmbark on an exciting journey into the realm of product management with 3Pillar! We extend an invitation for you to join our team and gear up for a thrilling adventure. At 3Pillar, our focus is on crafting cutting-edge technologies that revolutionize industries. Do you like to create order out of chaos, help make better products, and get your hands dirty with release plans and user stories? 3Pillar is looking for a Scrum Product Owner to join our growing PM Team. This Product Owner will be a key member of our global team, working directly with our US clients on mission-critical engagements.\n\nThe Product Owner is responsible for ensuring the development team is consistently fed with high-quality stories. In particular, this includes working closely with clients to understand requirements, writing and prioritizing user stories, and ensuring the delivery team (engineers) clearly understands the what and the why of what we’re building. The Product Owner will work closely and partner with global delivery teams (Engineering) and the Client Services team to support delivery execution efforts, consult with clients on business challenges, deliver best-of-breed products using Agile practices, and drive growth.\n\n**Role: Senior Product Owner**\n\n**Key Responsibilities**\n\n**Strategy and Planning**\n\nWork with the Product Manager, deliver the highest priority features on the product roadmap that are aligned to the product vision and organizational priorities\n\nAssist in development of sprint and deployment plans aligned to our product’s go-to-market strategy, defining feature set releases that deliver value to our customers\n\nCollaborate with Product Manager(s) to gather and monitor data on product usage and user behaviors to inform prioritization of features\n\nWork with the team to identify and execute upon opportunities for continuous improvement of team dynamics, enjoyment, and performance in an environment of collaboration and innovation\n\n**Delivery and Execution**\n\nWork with dual-track design and development agile teams that are geographically dispersed in the world.\n\nDocument requirements and acceptance criteria for features, epics, and stories. The product team should contribute to the writing, but the PO owns accepting the story\n\nOwn the backlog, maintain consistent prioritization of work, and facilitate backlog refinement with the on-site development team(s).\n\nAttend and actively participate in ceremonies such as sprint",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Data Mapping"
+        ],
+        "missingKeywords": [
+          "Agile",
+          "Scrum"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Data Mapping, tailored for Senior Product Owner REQ_213 at 3Pillar Global.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to 3Pillar Global's requirements.",
+          "Highlighted hands-on delivery in Data Mapping through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "sample@3pillarglobal.com",
+        "hiringManagerName": "3Pillar Global Hiring Team",
+        "hiringManagerTitle": "3Pillar Global Recruiting",
+        "emailSource": "Found in job description",
+        "subject": "Senior Product Owner REQ_213 at 3Pillar Global — Ritik Mandal",
+        "body": "Hi 3Pillar Global Hiring Team,\n\nI saw your recent Senior Product Owner REQ_213 opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Data Mapping), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T13:58:43.110792+00:00",
+      "updatedAt": "2026-12-20T13:58:43.110792+00:00"
+    },
+    {
+      "id": "job_1797775124_0",
+      "title": "Marketing Analyst Intern",
+      "company": "Startoon Labs Pvt. Ltd",
+      "location": "TS, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T13:58:43.110792+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=6d92d0039808fe1a",
+      "easyApply": false,
+      "description": "Job Function\n\nOperations\n\nDesignation\n\nLevel\n\nIntern\n\nEmployment Type\n\nIntern\n\nExperience level\n\nWorkplace Type\n\nOnsite\n\nLocation\n\nHyderabad, India - 500003\n\nJob role\n\n### **Job Summary**\n\nWe are looking for a smart, creative, analytical, and proactive Marketing Analyst Intern to support our marketing and business development activities. The role involves market research, competitor analysis, lead generation analysis, campaign performance tracking, digital marketing analytics, content performance monitoring, and coordination with internal teams and external stakeholders.\n\nThe candidate should be curious, willing to explore new marketing strategies, comfortable working with data, and enthusiastic about learning different aspects of marketing and business operations.\n\n**STIPEND:** 12K - 15K PER MONTH\n\n**DURATION:** 3-6 months\n\n  \n  \n\n### **Roles & Responsibilities**\n\n* Conduct market research to identify potential markets, customer segments, industry trends, and business opportunities.\n\n* Perform competitor analysis, including product offerings, pricing, positioning, marketing strategies, and promotional activities.\n\n* Analyse marketing campaigns across digital platforms and track their performance.\n\n* Monitor website traffic, social media engagement, campaign reach, impressions, and lead generation.\n\n* Analyse lead sources, lead quality, marketing-generated leads, and lead conversion trends.\n\n* Track and evaluate marketing campaign performance against defined targets and budgets.\n\n* Research relevant healthcare, rehabilitation, physiotherapy, and medical-device markets for Pheezee.\n\n* Identify potential customers, institutions, hospitals, clinics, distributors, and business partners.\n\n* Prepare marketing reports, dashboards, competitor analysis reports, and campaign performance trackers.\n\n* Coordinate with internal teams and external stakeholders, including marketing agencies, vendors, influencers, partners, and customers, to ensure timely completion of deliverables.\n\n* Support content planning, marketing campaigns, promotional activities, and brand-building initiatives.\n\n* Identify marketing gaps and recommend data-driven strategies to improve brand visibility, engagement, and lead generation.\n\n* Explore AI tools, marketing automation, and emerging digital marketing strategies to improve marketing efficiency.\n\nMust have skills\n\nStrong analytical and research skills. Familiarity with AI tools and marketing automation. Good knowledge of MS Excel / Google She",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Marketing Analyst Intern at Startoon Labs Pvt. Ltd.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Startoon Labs Pvt. Ltd's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Startoon Labs Pvt. Ltd Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Marketing Analyst Intern at Startoon Labs Pvt. Ltd — Ritik Mandal",
+        "body": "Hi Startoon Labs Pvt. Ltd Hiring Team,\n\nI saw your recent Marketing Analyst Intern opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T13:58:43.110792+00:00",
+      "updatedAt": "2026-12-20T13:58:43.110792+00:00"
+    },
     {
       "id": "job_1797751620_4",
       "title": "BUSINESS ANALYST L4",
