@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-20T01:35:29.858171+00:00"
+      "lastRunAt": "2026-12-20T07:26:52.406909+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,212 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1797751620_4",
+      "title": "BUSINESS ANALYST L4",
+      "company": "Wipro",
+      "location": "Hyderabad, Telangana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T07:26:52.406909+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504386319",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for BUSINESS ANALYST L4 at Wipro.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Wipro's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Wipro Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "BUSINESS ANALYST L4 at Wipro — Ritik Mandal",
+        "body": "Hi Wipro Hiring Team,\n\nI saw your recent BUSINESS ANALYST L4 opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T07:26:52.406909+00:00",
+      "updatedAt": "2026-12-20T07:26:52.406909+00:00"
+    },
+    {
+      "id": "job_1797751616_3",
+      "title": "Sales Analyst Intern",
+      "company": "Startoon Labs Pvt. Ltd",
+      "location": "TS, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T07:26:52.406909+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=502db433fba6edf9",
+      "easyApply": false,
+      "description": "Job Function\n\nOperations\n\nDesignation\n\nLevel\n\nIntern\n\nEmployment Type\n\nIntern\n\nExperience level\n\nWorkplace Type\n\nOnsite\n\nLocation\n\nHyderabad, India - 500003\n\nJob role\n\n### **Job Summary**\n\nWe are looking for a smart, proactive, and analytical Sales Analyst Intern to support our Sales and Business Operations team. The role involves daily CRM tracking, lead generation analysis, customer requirement gathering, sales performance monitoring, reporting, and coordination with internal teams and external stakeholders to ensure timely completion of deliverables.\n\nThe candidate should be curious, willing to explore new areas, take ownership of responsibilities, and have an eagerness to learn different aspects of business operations.\n\n**STIPEND:** 12K - 15K PER MONTH\n\n**DURATION**: 3-6 MONTHS\n\n  \n  \n\n### **Roles & Responsibilities**\n\n* Monitor and track the Sales CRM daily, ensuring timely updates of leads, calls, follow-ups, demos, and opportunities.\n\n* Analyse lead generation activities, lead sources, lead quality, and conversion trends.\n\n* Gather and document customer requirements, business needs, and product-specific requirements.\n\n* Analyse lead qualification, customer potential, and sales conversion opportunities.\n\n* Track the sales funnel, including lead-to-demo, demo-to-quotation, and quotation-to-closure ratios.\n\n* Monitor individual and team-wise sales performance, targets, achievements, and productivity.\n\n* Prepare daily, weekly, and monthly sales reports, dashboards, and performance trackers.\n\n* Track the sales pipeline, revenue, pending opportunities, and expected closures.\n\n* Coordinate with internal teams and external stakeholders, including customers, partners, and vendors, to track deliverables and ensure timely completion.\n\n* Follow up with stakeholders on pending requirements, commitments, documentation, and deliverables.\n\n* Identify gaps in lead generation, customer engagement, and sales conversion and recommend improvements.\n\n* Support sales forecasting, target tracking, and business performance reviews.\n\n* Explore opportunities for improving sales processes through AI tools, automation, and data analysis.\n\n* Provide data-driven insights and recommendations to management for improving sales performance and business growth.\n\nMust have skills\n\nStrong analytical and data interpretation skills. Good proficiency in MS Excel / Google Sheets. Good AI Prompt Skills Ability to monitor CRM data and maintain sales trackers. Strong attention to detail and nu",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 66,
+        "alignedSkills": [
+          "Business Analysis",
+          "Requirement Gathering"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, Requirement Gathering, tailored for Sales Analyst Intern at Startoon Labs Pvt. Ltd.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Startoon Labs Pvt. Ltd's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Startoon Labs Pvt. Ltd Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Sales Analyst Intern at Startoon Labs Pvt. Ltd — Ritik Mandal",
+        "body": "Hi Startoon Labs Pvt. Ltd Hiring Team,\n\nI saw your recent Sales Analyst Intern opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T07:26:52.406909+00:00",
+      "updatedAt": "2026-12-20T07:26:52.406909+00:00"
+    },
+    {
+      "id": "job_1797751615_2",
+      "title": "MIS cum Data Analyst",
+      "company": "cubic solution",
+      "location": "WB, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T07:26:52.406909+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=3fdcff18714a47ba",
+      "easyApply": false,
+      "description": "**Job Description – MIS cum Data Analyst**Salary: ₹25,000–30,000/month\n\n**Location:** Salt Lake, Kolkata**Experience:** 2–5 Years**Skills Required:** MS Excel & Tally\n\n**Job Responsibilities:**\n\n* Prepare daily, weekly and monthly MIS reports.\n* Maintain and analyse business data using MS Excel.\n* Handle data entry, data validation and record maintenance.\n* Work on Excel formulas, Pivot Tables, VLOOKUP and reporting.\n* Manage accounting-related data and entries using Tally.\n* Prepare sales, purchase and financial reports.\n* Identify data discrepancies and maintain accuracy.\n* Coordinate with internal departments for data collection.\n\n**Required Skills:**\n\n* Strong knowledge of MS Excel.\n* Working knowledge of Tally.\n* Good analytical and numerical skills.\n* Ability to prepare MIS reports independently.\n* Good attention to detail\n\nPay: ₹25,000.00 - ₹30,000.00 per month\n\nApplication Question(s):\n\n* How many years of experience do you have in MIS and Data Analysis?\n* Are you currently working with MS Excel and Tally?\n* Do you have hands-on experience with Pivot Tables, VLOOKUP and Excel formulas?\n* Have you independently prepared daily, weekly and monthly MIS reports?\n* Have you handled sales, purchase and financial data?\n* What type of reports have you prepared in your current or previous company?\n* Are you comfortable working at Salt Lake, Kolkata?\n* What is your current salary?\n* What is your expected salary?\n* What is your notice period?\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for MIS cum Data Analyst at cubic solution.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to cubic solution's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "cubic solution Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "MIS cum Data Analyst at cubic solution — Ritik Mandal",
+        "body": "Hi cubic solution Hiring Team,\n\nI saw your recent MIS cum Data Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T07:26:52.406909+00:00",
+      "updatedAt": "2026-12-20T07:26:52.406909+00:00"
+    },
+    {
+      "id": "job_1797751614_1",
+      "title": "Research Analyst Intern (UK Housing Data)",
+      "company": "UrbanRoof Private Limited",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T07:26:52.406909+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=18fa0dc048f938a5",
+      "easyApply": false,
+      "description": "FoxScan, Pune, is doing international market entry research on the UK property and housing services sector. We're looking for a Research Analyst Intern for 3 months, hybrid, to build clean, verified datasets from public UK sources.\n\nWhat you will do:\n\n- Build deduplicated lists of UK organisations from Find a Tender, Contracts Finder, Companies House, the Regulator of Social Housing register, the Housing Ombudsman and the RICS directory\n\n- Collect UK procurement notices and contract awards, and verify each one at source\n\n- Build a competitor matrix (owner, base, offering, customer evidence)\n\n- Summarise regulation and demand data, with citations\n\nWho we're looking for:\n\n- A final-year student or recent graduate in business, economics, engineering or a similar field\n\n- Strong written English, and confident with Google Sheets or Excel\n\n- Comfortable using AI research tools, and careful to check every figure against its source\n\n- Able to do an occasional UK-evening overlap (about 5:30 to 9:30 pm IST)\n\nSelection: 6 short screening questions and a 90-minute research exercise, then an interview.\n\nPay: ₹15,000.00 per month\n\nWork Location: Hybrid remote in Pune, Maharashtra",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Research Analyst Intern (UK Housing Data) at UrbanRoof Private Limited.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to UrbanRoof Private Limited's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "UrbanRoof Private Limited Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Research Analyst Intern (UK Housing Data) at UrbanRoof Private Limited — Ritik Mandal",
+        "body": "Hi UrbanRoof Private Limited Hiring Team,\n\nI saw your recent Research Analyst Intern (UK Housing Data) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T07:26:52.406909+00:00",
+      "updatedAt": "2026-12-20T07:26:52.406909+00:00"
+    },
+    {
+      "id": "job_1797751613_0",
+      "title": "Business Analyst",
+      "company": "Indegene",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-20T07:26:52.406909+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=aaa899d189eda377",
+      "easyApply": false,
+      "description": "Date: 12/20/26\n\nDescription:\n\n**Company Description**\n\nWe are a technology-led healthcare solutions provider. We are driven by our purpose to enable healthcare organizations to be future-ready. We offer accelerated, global growth opportunities for talent that’s bold, industrious, and nimble. With Indegene, you gain a unique career experience that celebrates entrepreneurship and is guided by passion, innovation, collaboration, and empathy. To explore exciting opportunities at the convergence of healthcare and technology, check out www.careers.indegene.com Looking to jump-start your career? We understand how important the first few years of your career are, which create the foundation of your entire professional journey. At Indegene, we promise you a differentiated career experience. You will not only work at the exciting intersection of healthcare and technology but also will be mentored by some of the most brilliant minds in the industry. We are offering a global fast-track career where you can grow along with Indegene’s high-speed growth. We are purpose-driven. We enable healthcare organizations to be future ready and our customer obsession is our driving force. We ensure that our customers achieve what they truly want. We are bold in our actions, nimble in our decision-making, and industrious in the way we work.\n\n**Job Description**\n\nThis demand is created to generate the Indegene credentials for Rohan Sambasivan. He would be supporting Indegene from Value Health Services as a contractor for Ipsen project.\n\n**Qualifications**\n\nBachelor's Degree\n\n**Additional Information**\n\nThis demand is created to generate the Indegene credentials for Rohan Sambasivan. He would be supporting Indegene from Value Health Services as a contractor for Ipsen project.\n\nPreviously viewed",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst at Indegene.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Indegene's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Indegene Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at Indegene — Ritik Mandal",
+        "body": "Hi Indegene Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-20T07:26:52.406909+00:00",
+      "updatedAt": "2026-12-20T07:26:52.406909+00:00"
+    },
     {
       "id": "job_1797720762_0",
       "title": "Business Analyst",
