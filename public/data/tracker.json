@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-20T22:02:31.360315+00:00"
+      "lastRunAt": "2026-12-21T01:45:04.331050+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,169 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1797817550_3",
+      "title": "Customer Service Executive - Provisioning & Configuration",
+      "company": "Tata Communications",
+      "location": "Pune Division, Maharashtra, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-21T01:45:04.331050+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4503626053",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Customer Service Executive - Provisioning & Configuration at Tata Communications.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Tata Communications's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Tata Communications Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Customer Service Executive - Provisioning & Configuration at Tata Communications — Ritik Mandal",
+        "body": "Hi Tata Communications Hiring Team,\n\nI saw your recent Customer Service Executive - Provisioning & Configuration opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-21T01:45:04.331050+00:00",
+      "updatedAt": "2026-12-21T01:45:04.331050+00:00"
+    },
+    {
+      "id": "job_1797817518_2",
+      "title": "Advisory Services Consultant - .Net FSD, Azure or GCP, AI DLC",
+      "company": "Optum",
+      "location": "UP, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-21T01:45:04.331050+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=6b9ccf5282cf1a47",
+      "easyApply": false,
+      "description": "Optum is a global organization that delivers care, aided by technology to help millions of people live healthier lives. The work you do with our team will directly improve health outcomes by connecting people with the care, pharmacy benefits, data and resources they need to feel their best. Here, you will find a culture guided by inclusion, talented peers, comprehensive benefits and career development opportunities. Come make an impact on the communities we serve as you help us advance health optimization on a global scale. Join us to start **Caring. Connecting. Growing together.**\n\nIf you are a Full Stack Engineer who takes pride in what you deliver and are passionate about building highly scalable applications, we have a great opportunity for you. We are looking for a technical engineering lead focused on the design and development of applications on new digital platforms like cloud. You will lead delivery of small teams and help us meet requirements with clients.\n\n**Primary Responsibilities:**\n\n* Provide technology leadership to a solid engineering team\n* Define long-term architecture roadmap for existing products\n* Develop pioneering approaches to emerging technology and industry trends\n* Manage end-to-end application design, development and maintenance\n* Work with stakeholders to define and manage scope and approach for projects\n* Take ownership of application design and architecture discipline and related activities\n* Use enterprise-approved AI coding assistants to support code generation, refactoring, code review, test creation, technical documentation, and developer productivity\n* Validate AI-generated outputs for functional correctness, security, performance, maintainability, intellectual property, and compliance before use\n* Apply AI-assisted analysis to application modernization, dependency understanding, log investigation, production troubleshooting, and defect resolution\n* Integrate approved AI/LLM APIs or intelligent services into applications where required, following enterprise architecture, privacy, and security standards\n* Quickly grasp product functionalities and apply technical skills to excel\n* Define, use and communicate design patterns and best practices\n* Present and evaluate design solutions objectively\n* Participate in design reviews, test case reviews, and production readiness for new releases, provide inputs for Go/No Go decisions and customer issue resolution\n* Collaborate closely with business teams, onshore partners, deployme",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 51,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "API",
+          "Agile",
+          "Scrum",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Advisory Services Consultant - .Net FSD, Azure or GCP, AI DLC at Optum.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Optum's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Optum Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Advisory Services Consultant - .Net FSD, Azure or GCP, AI DLC at Optum — Ritik Mandal",
+        "body": "Hi Optum Hiring Team,\n\nI saw your recent Advisory Services Consultant - .Net FSD, Azure or GCP, AI DLC opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-21T01:45:04.331050+00:00",
+      "updatedAt": "2026-12-21T01:45:04.331050+00:00"
+    },
+    {
+      "id": "job_1797817515_1",
+      "title": "BUSINESS ANALYST L4",
+      "company": "Wipro",
+      "location": "Hyderabad, Telangana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-21T01:45:04.331050+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4503626494",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for BUSINESS ANALYST L4 at Wipro.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Wipro's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Wipro Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "BUSINESS ANALYST L4 at Wipro — Ritik Mandal",
+        "body": "Hi Wipro Hiring Team,\n\nI saw your recent BUSINESS ANALYST L4 opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-21T01:45:04.331050+00:00",
+      "updatedAt": "2026-12-21T01:45:04.331050+00:00"
+    },
+    {
+      "id": "job_1797817509_0",
+      "title": "ANALYST L2",
+      "company": "Wipro",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-21T01:45:04.331050+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=0fa174af7c961e3b",
+      "easyApply": false,
+      "description": "**Job Title:** **ANALYST L2**\n=============================\n\nCity: Chennai\n\nState/Province: Tamil Nadu\n\nPosting Start Date: 12/21/26\n\nWipro Limited (NYSE: WIT, BSE: 507685, NSE: WIPRO) is a leading technology services and consulting company focused on building innovative solutions that address clients’ most complex digital transformation needs. Leveraging our holistic portfolio of capabilities in consulting, design, engineering, and operations, we help clients realize their boldest ambitions and build future-ready, sustainable businesses. With over 230,000 employees and business partners across 65 countries, we deliver on the promise of helping our customers, colleagues, and communities thrive in an ever-changing world. For additional information, visit us at www.wipro.com.\n\n**͏**\n-----\n\n**͏**\n-----\n\n**͏**\n-----\n\n**͏**\n-----\n\nMandatory Skills: Business Analyst/ Data Analyst(Media) .  \nExperience: 1-3 Years .  \nReinvent your world. We are building a modern Wipro. We are an end-to-end digital transformation partner with the boldest ambitions. To realize them, we need people inspired by reinvention. Of yourself, your career, and your skills. We want to see the constant evolution of our business and our industry. It has always been in our DNA - as the world around us changes, so do we. Join a business powered by purpose and a place that empowers you to design your own reinvention.",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for ANALYST L2 at Wipro.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Wipro's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Wipro Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "ANALYST L2 at Wipro — Ritik Mandal",
+        "body": "Hi Wipro Hiring Team,\n\nI saw your recent ANALYST L2 opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-21T01:45:04.331050+00:00",
+      "updatedAt": "2026-12-21T01:45:04.331050+00:00"
+    },
     {
       "id": "job_1797804166_5",
       "title": "TECHNO FUNCTIONAL CONSULTANT L1",
