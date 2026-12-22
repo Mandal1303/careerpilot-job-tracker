@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-22T16:23:50.492834+00:00"
+      "lastRunAt": "2026-12-22T21:46:19.159861+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,176 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1797975999_3",
+      "title": "Senior Associate Consultant - Quality",
+      "company": "Infosys",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-22T21:46:19.159861+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=27e66b3ad4a7f08a",
+      "easyApply": false,
+      "description": "**Key Responsibilities:**\n-------------------------\n\n  \n\n* Process Excellence culture building\n* Deploy Process Improvement framework for the engagement s\n* On need basis conduct short or refresher 3hrs sessions on continuous improvement at engagement level\n* Improvement opportunity identification\n* Drive Bottom up and Top down opportunity identification workshops for creation of pipeline of opportunities\n* Process operations business data analysis to identify improvement opportunities\n* Validation of opportunities creation of the projects\n* Improvement projects implementation\n* Mentor Process Improvement projects YB GB BB to enable the operations resources to implement the improvement through structured approach\n* Facilitate meetings with various stakeholders for tollgate reviews and appropriate sign offs\n* Co ordinate with lead developer for automation opportunity identification and project execution\n* Govern the process of validation and sign off of the project closures in the project management portal\n* Guide the project leaders for appropriate storyboard creation and update in the project management tool of PI projects\n* Branding\n* Creating awareness by training and bringing visibility to process excellence initiatives in the engagement\n* Creating process improvement case studies and socializing with teams on various success initiatives of engagement performance\n* Client Management\n* Participate in client interactions to present the process improvement case studies",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Senior Associate Consultant - Quality at Infosys.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Infosys's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Infosys Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Senior Associate Consultant - Quality at Infosys — Ritik Mandal",
+        "body": "Hi Infosys Hiring Team,\n\nI saw your recent Senior Associate Consultant - Quality opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-22T21:46:19.159861+00:00",
+      "updatedAt": "2026-12-22T21:46:19.159861+00:00"
+    },
+    {
+      "id": "job_1797975987_2",
+      "title": "Customer Success Associate",
+      "company": "Aapna Infotheek Pvt. Ltd.",
+      "location": "Remote, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-22T21:46:19.159861+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=2114a3b516d5f5a1",
+      "easyApply": false,
+      "description": "### **Customer Success Associate**\n\n**Position –** Customer Success Associate\n  \n**Number of Positions** – 1\n  \n**Location** – Work from Home (India)\n  \n**Experience** – Freshers / 0–1 Year\n  \n**Education** – Bachelor’s degree in any discipline. Graduates from Business Administration, Computer Applications, Information Technology, or related fields are preferred.\n  \n**Compensation** – Best in Class\n\n**Build Customer Relationships. Drive Product Adoption. Deliver Exceptional Customer Experiences.**\n\nAt Mera.Work, we are looking for enthusiastic, customer-focused, and quick-learning individuals who are interested in building a career in Customer Success.\n\nMera.Work is a workforce visibility and productivity platform that helps organisations understand employee work patterns, monitor productivity, and improve workforce management.\n\nAs a Customer Success Associate, you will work closely with customers and help them get started with Mera Work. You will assist with onboarding, product demonstrations, basic troubleshooting, customer queries, and ongoing engagement.\n\nThis is a great opportunity for fresh graduates who enjoy interacting with people, solving problems, and learning about technology and SaaS products.\n\n**What We’re Looking For**\n\n* Fresh graduates or candidates with up to 1 year of experience in any customer-facing role.\n* Good spoken and written English communication skills.\n* Basic computer knowledge and familiarity with Windows.\n* Interest in learning new software applications and technology.\n* Basic understanding of how applications are installed and used.\n* Good problem-solving and listening skills.\n* Comfortable communicating with customers over calls, emails, and online meetings.\n* Basic knowledge of MS Excel, Word, and email communication.\n* Willingness to learn technical concepts such as Linux, application deployment, and troubleshooting.\n* Willingness to learn and work with AI-powered tools and automation solutions.\n* Basic understanding of AI tools such as ChatGPT and automation platforms like n8n is an added advantage.\n* Interest in Artificial Intelligence (AI), automation, and emerging technologies.\n* Ability to manage tasks, follow up with customers, and work independently.\n* A positive attitude, patience, and a customer-first mindset.\n\n**Key Responsibilities**\n\n* Assist customers with onboarding and getting started with Mera Work.\n* Help customers understand the product and its features.\n* Conduct basic product demonstrations and user t",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 51,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "API",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Customer Success Associate at Aapna Infotheek Pvt. Ltd..",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Aapna Infotheek Pvt. Ltd.'s requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Aapna Infotheek Pvt. Ltd. Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Customer Success Associate at Aapna Infotheek Pvt. Ltd. — Ritik Mandal",
+        "body": "Hi Aapna Infotheek Pvt. Ltd. Hiring Team,\n\nI saw your recent Customer Success Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-22T21:46:19.159861+00:00",
+      "updatedAt": "2026-12-22T21:46:19.159861+00:00"
+    },
+    {
+      "id": "job_1797975985_1",
+      "title": "Sr. Business Analyst",
+      "company": "Cognizant",
+      "location": "Chennai, Tamil Nadu, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-22T21:46:19.159861+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4496629565",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Sr. Business Analyst at Cognizant.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Cognizant's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Cognizant Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Sr. Business Analyst at Cognizant — Ritik Mandal",
+        "body": "Hi Cognizant Hiring Team,\n\nI saw your recent Sr. Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-22T21:46:19.159861+00:00",
+      "updatedAt": "2026-12-22T21:46:19.159861+00:00"
+    },
+    {
+      "id": "job_1797975981_0",
+      "title": "Business Analyst",
+      "company": "Matrix Global",
+      "location": "Remote, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-22T21:46:19.159861+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=3930816afbf851eb",
+      "easyApply": false,
+      "description": "**Position Overview**\n\nWe are looking for an experienced Senior Business Analyst with strong expertise in NICE Actimize ActOne Case Manager (RCM) implementations and customization. The ideal candidate will have a solid understanding of case management platforms, database technologies, business and functional requirements, and software testing processes.\n\nThe candidate should have experience working on platform ingestion and migration projects, particularly migrating from legacy or third-party case management systems to NICE Actimize. This role requires someone who can independently lead business analysis activities, prepare functional documentation, and coordinate closely with technical and project delivery teams.\n\n### **Key Responsibilities**\n\n* Gather, analyze, and document business and functional requirements for NICE Actimize ActOne Case Manager (RCM) implementations.\n* Support Actimize RCM customization activities and translate business requirements into functional solutions.\n* Develop Functional Specification Documents (FSDs), process flows, and other business and functional documentation.\n* Work on data ingestion and migration initiatives involving the transition from legacy or third-party platforms to NICE Actimize.\n* Collaborate with technical teams to understand database requirements, data mapping, and integration dependencies.\n* Leverage SQL and Oracle knowledge to support data analysis, validation, and reconciliation activities.\n* Prepare System Integration Testing (SIT) plans, test cases, and test scripts.\n* Support UAT planning and execution, track defects, and prepare UAT status and execution reports.\n* Coordinate with the Scrum Master, development teams, QA, and business stakeholders to drive deliverables and resolve dependencies.\n* Take ownership of business analysis activities and proactively lead discussions to ensure requirements are clearly understood and delivered.\n* Participate in Agile ceremonies, functional walkthroughs, and solution discussions.\n\n### **Required Qualifications – Must Have**\n\n* Minimum 5+ years of relevant experience as a Business Analyst in banking, financial services, or technology implementations.\n* Strong hands-on knowledge of NICE Actimize ActOne Case Manager (RCM).\n* Experience with Actimize RCM customization and case management workflows.\n* Mandatory database knowledge, including SQL and Oracle.\n* Experience preparing Functional Specification Documents (FSDs), SIT test plans, test cases, test scripts, and UAT",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 66,
+        "alignedSkills": [
+          "Business Analysis",
+          "SQL",
+          "Data Mapping"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Agile",
+          "Scrum",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, SQL, Data Mapping, tailored for Business Analyst at Matrix Global.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Matrix Global's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, SQL, Data Mapping through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "contact@matrixglobal.io",
+        "hiringManagerName": "Matrix Global Hiring Team",
+        "hiringManagerTitle": "Matrix Global Recruiting",
+        "emailSource": "Public company site (https://matrixglobal.io)",
+        "subject": "Business Analyst at Matrix Global — Ritik Mandal",
+        "body": "Hi Matrix Global Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, SQL, Data Mapping), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-22T21:46:19.159861+00:00",
+      "updatedAt": "2026-12-22T21:46:19.159861+00:00"
+    },
     {
       "id": "job_1797956682_11",
       "title": "Senior Data Engineer",
