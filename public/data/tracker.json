@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-22T08:17:41.210550+00:00"
+      "lastRunAt": "2026-12-22T16:23:50.492834+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,488 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1797956682_11",
+      "title": "Senior Data Engineer",
+      "company": "Miratech",
+      "location": "Panaji, Goa, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-22T16:23:50.492834+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4503516035",
+      "easyApply": false,
+      "description": "Senior Data Engineer at Miratech",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Senior Data Engineer at Miratech.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Miratech's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "contact@miratech.com",
+        "hiringManagerName": "Miratech Hiring Team",
+        "hiringManagerTitle": "Miratech Recruiting",
+        "emailSource": "Public company site (https://miratech.com/contact)",
+        "subject": "Senior Data Engineer at Miratech — Ritik Mandal",
+        "body": "Hi Miratech Hiring Team,\n\nI saw your recent Senior Data Engineer opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-22T16:23:50.492834+00:00",
+      "updatedAt": "2026-12-22T16:23:50.492834+00:00"
+    },
+    {
+      "id": "job_1797956680_10",
+      "title": "CLM - Associate",
+      "company": "PwC Acceleration Center India",
+      "location": "Bengaluru East, Karnataka, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-22T16:23:50.492834+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4494848017",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for CLM - Associate at PwC Acceleration Center India.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to PwC Acceleration Center India's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "PwC Acceleration Center India Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "CLM - Associate at PwC Acceleration Center India — Ritik Mandal",
+        "body": "Hi PwC Acceleration Center India Hiring Team,\n\nI saw your recent CLM - Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-22T16:23:50.492834+00:00",
+      "updatedAt": "2026-12-22T16:23:50.492834+00:00"
+    },
+    {
+      "id": "job_1797956679_9",
+      "title": "Oracle Cloud Technical - Associate 2",
+      "company": "PwC Acceleration Center India",
+      "location": "Bengaluru East, Karnataka, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-22T16:23:50.492834+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4461185570",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Oracle Cloud Technical - Associate 2 at PwC Acceleration Center India.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to PwC Acceleration Center India's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "PwC Acceleration Center India Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Oracle Cloud Technical - Associate 2 at PwC Acceleration Center India — Ritik Mandal",
+        "body": "Hi PwC Acceleration Center India Hiring Team,\n\nI saw your recent Oracle Cloud Technical - Associate 2 opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-22T16:23:50.492834+00:00",
+      "updatedAt": "2026-12-22T16:23:50.492834+00:00"
+    },
+    {
+      "id": "job_1797956678_8",
+      "title": "Associate Consultant - Zoho Consulting",
+      "company": "CBOSIT (Premium Zoho Partner)",
+      "location": "Dehradun, Uttarakhand, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-22T16:23:50.492834+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504434657",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Consultant - Zoho Consulting at CBOSIT (Premium Zoho Partner).",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to CBOSIT (Premium Zoho Partner)'s requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "CBOSIT (Premium Zoho Partner) Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate Consultant - Zoho Consulting at CBOSIT (Premium Zoho Partner) — Ritik Mandal",
+        "body": "Hi CBOSIT (Premium Zoho Partner) Hiring Team,\n\nI saw your recent Associate Consultant - Zoho Consulting opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-22T16:23:50.492834+00:00",
+      "updatedAt": "2026-12-22T16:23:50.492834+00:00"
+    },
+    {
+      "id": "job_1797956673_7",
+      "title": "Associate Functional Consultant (SAP DMC/MII/ME)",
+      "company": "Fujitsu",
+      "location": "Pune/Pimpri-Chinchwad Area",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-22T16:23:50.492834+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4487758257",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Functional Consultant (SAP DMC/MII/ME) at Fujitsu.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Fujitsu's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Fujitsu Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate Functional Consultant (SAP DMC/MII/ME) at Fujitsu — Ritik Mandal",
+        "body": "Hi Fujitsu Hiring Team,\n\nI saw your recent Associate Functional Consultant (SAP DMC/MII/ME) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-22T16:23:50.492834+00:00",
+      "updatedAt": "2026-12-22T16:23:50.492834+00:00"
+    },
+    {
+      "id": "job_1797956663_6",
+      "title": "Actuarial Associate",
+      "company": "HSBC",
+      "location": "HR, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-22T16:23:50.492834+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=dc487ace7960200b",
+      "easyApply": false,
+      "description": "#### **Job ID**\n\n70037\n\n#### **Work Style**\n\nHybrid Worker\n\n#### **Brand**\n\nHSBC\n\n#### **Job Type**\n\nFull Time\n\n#### **Date Posted**\n\n22 December 2026\n\n#### **Apply By**\n\n27 December 2026\n\n**Some careers shine brighter than others.**\n\nIf you’re looking for a career that will help you stand out, join HSBC and fulfil your potential. Whether you want a career that could take you to the top, or simply take you in an exciting new direction, HSBC offers opportunities, support and rewards that will take you further.\n\nHSBC is one of the largest banking and financial services organisations in the world, with operations in 64 countries and territories. We aim to be where the growth is, enabling businesses to thrive and economies to prosper, and, ultimately, helping people to fulfil their hopes and realise their ambitions.\n\nWe are currently seeking an experienced professional to join our team in the role of **Actuarial Associate.**\n\n  \n\n**In this role, you will:**\n\n  \n\n* Undertake measures to independently execute end-to-end model validations as dictated by the Global Model Risk Policy including the assessment of; model inputs, calculations, reporting outputs, conceptual soundness of the underlying theory and the suitability of the use for its intended purpose, relevance and completeness of data, qualitative information and judgements, documentation, and implementation of the model.\n* Adopt the risk management and internal control structure, referred to as the Three Lines of Defence. All staff must familiarise themselves and adhere at all times with the role and supporting responsibilities they play in the Three Lines of Defence.\n* Develop and ensure high-quality, comprehensive validation reports with clear, concise, and defensible findings and recommendations.\n* Conduct discussions with model developers and business stakeholders regarding validation findings, model limitations, and remediation actions, escalating to Model Risk Lead as required.\n* Model types include but are not limited to Credit Risk models (Retail and Wholesale)- IRB/IFRS9 models, Stress Testing and Scenario Analysis models, Economic Capital models, Financial Vulnerability models, Pricing models, Traded Risk models, Insurance Risk models and models covering non-financial areas e.g., transaction monitoring, customer selection and human resources. This includes the traditional model types as well as modern approaches such as machine learning (ML) and artificial intelligence (AI) techniques.\n  \n\n**To ",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "API"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Actuarial Associate at HSBC.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to HSBC's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "HSBC Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Actuarial Associate at HSBC — Ritik Mandal",
+        "body": "Hi HSBC Hiring Team,\n\nI saw your recent Actuarial Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-22T16:23:50.492834+00:00",
+      "updatedAt": "2026-12-22T16:23:50.492834+00:00"
+    },
+    {
+      "id": "job_1797956655_5",
+      "title": "Monitoring & Evaluation (M&E) Executive / Associate",
+      "company": "LOCHAN & CO",
+      "location": "UP, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-22T16:23:50.492834+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=46f1f07d80db6fa2",
+      "easyApply": false,
+      "description": "Job Title: Monitoring & Evaluation (M&E) Executive / Associate\n\n**Location:** Noida, Uttar Pradesh  \n**Experience:** 2–5 Years  \n**No. of Vacancies:** 1  \n**Job Type:** Full-Time\n\nJob Description\n\nWe are looking for a qualified and detail-oriented **Monitoring & Evaluation (M&E) Executive / Associate** with relevant experience in survey design, implementation, monitoring, and evaluation of development sector projects.\n\nThe ideal candidate should have experience in handling project-related surveys, monitoring project progress, collecting data, and evaluating project outcomes.\n\nKey Responsibilities\n\n* Design and implement surveys for development sector projects.\n* Monitor and evaluate ongoing projects and their progress.\n* Collect, analyse, and interpret project-related data.\n* Prepare monitoring reports and evaluation findings.\n* Track project performance against defined objectives.\n* Support project teams in monitoring and evaluation activities.\n\nRequired Skills & Qualifications\n\n* Minimum 2 years of relevant experience in Monitoring & Evaluation.\n* Experience in survey design and implementation.\n* Knowledge of monitoring and evaluation of development sector projects.\n* Strong analytical and reporting skills.\n* Good communication and coordination skills.\n* Ability to work with project-related data and documentation.\n\nCandidate Profile\n\nCandidates with experience in **Monitoring & Evaluation, Survey Design, Data Collection, Project Monitoring, and Development Sector Projects** will be preferred.\n\nHow to Apply?\n\nInterested candidates can share their updated resumes at:\n\n**Email:** shikha.mishra@lochanco.com  \n**Contact:** 9217588660\n\nPay: ₹25,000.00 - ₹40,000.00 per month\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Monitoring & Evaluation (M&E) Executive / Associate at LOCHAN & CO.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to LOCHAN & CO's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "shikha.mishra@lochanco.com",
+        "hiringManagerName": "LOCHAN & CO Hiring Team",
+        "hiringManagerTitle": "LOCHAN & CO Recruiting",
+        "emailSource": "Found in job description",
+        "subject": "Monitoring & Evaluation (M&E) Executive / Associate at LOCHAN & CO — Ritik Mandal",
+        "body": "Hi LOCHAN & CO Hiring Team,\n\nI saw your recent Monitoring & Evaluation (M&E) Executive / Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-22T16:23:50.492834+00:00",
+      "updatedAt": "2026-12-22T16:23:50.492834+00:00"
+    },
+    {
+      "id": "job_1797956655_4",
+      "title": "Application Support Engineering Associate",
+      "company": "DTCC",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-22T16:23:50.492834+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=0cda3da3d919378e",
+      "easyApply": false,
+      "description": "**Are you ready to make an impact at DTCC?**  \n  \nDo you want to work on innovative projects, collaborate with a dynamic and supportive team, and receive investment in your professional development? At DTCC, we are at the forefront of innovation in the financial markets. We are committed to helping our employees grow and succeed. We believe that you have the skills and drive to make a real impact. We foster a thriving internal community and are committed to creating a workplace that looks like the world that we serve.  \n  \nThe Information Technology group delivers secure, reliable technology solutions that enable DTCC to be the trusted infrastructure of the global capital markets. The team delivers high-quality information through activities that include development of essential, building infrastructure capabilities to meet client needs and implementing data standards and governance.\n\n**Pay and Benefits:**\n\n* Competitive compensation, including base pay and annual incentive\n* Comprehensive health and life insurance and well-being benefits, based on location\n* Pension / Retirement benefits\n* Paid Time Off and Personal/Family Care, and other leaves of absence when needed to support your physical, financial, and emotional well-being.\n* DTCC offers a flexible/hybrid model of 3 days onsite and 2 days remote (onsite Tuesdays, Wednesdays and a third day unique to each team or employee).\n\n**The Impact you will have in this role:**\n\nAs an Application Support Engineer, you will play an important role in maintaining the stability, availability, and performance of critical business applications. You will work closely with development, infrastructure, and business teams to troubleshoot production issues, support application deployments, improve monitoring capabilities, and drive operational efficiency.\n\nThis role offers the opportunity to work with modern technologies across cloud, messaging, monitoring, and financial services platforms while supporting applications that are essential to day-to-day business operations.\n\n**Your Primary Responsibilities:**\n\n* Provide production support for critical applications, ensuring timely resolution of incidents, production defects, and application issues.\n* Monitor application health and respond to alerts using enterprise monitoring and observability tools.\n* Perform troubleshooting and root cause analysis to identify and resolve recurring issues.\n* Collaborate with development and infrastructure teams to investigate and resolve t",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "API"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Application Support Engineering Associate at DTCC.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to DTCC's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "contact@localhost.com",
+        "hiringManagerName": "DTCC Hiring Team",
+        "hiringManagerTitle": "DTCC Recruiting",
+        "emailSource": "Public company site (https://dtcc.com/careers)",
+        "subject": "Application Support Engineering Associate at DTCC — Ritik Mandal",
+        "body": "Hi DTCC Hiring Team,\n\nI saw your recent Application Support Engineering Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-22T16:23:50.492834+00:00",
+      "updatedAt": "2026-12-22T16:23:50.492834+00:00"
+    },
+    {
+      "id": "job_1797956653_3",
+      "title": "Business Analyst Intern",
+      "company": "Jangras Corporation",
+      "location": "HR, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-22T16:23:50.492834+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=4901619d54c757ef",
+      "easyApply": false,
+      "description": "Strategy & Business Analyst Intern Company: Jangras Corporation Department: Business Strategy & Analysis Employment Type: Full-Time Internship Duration: 3–6 Months Experience: Freshers / Recent Graduates About Jangras Corporation Jangras Corporation is looking for analytical, ambitious, and business-oriented individuals to join its Business Strategy & Analysis team. We believe in data-driven decision-making, strategic thinking, market understanding, and continuous innovation to identify new business opportunities and achieve sustainable growth. About the Role As a Strategy & Business Analyst Intern, you will assist management in analyzing business performance, researching market opportunities, evaluating business models, and supporting strategic planning initiatives. You will work closely with the management team to understand business challenges, evaluate opportunities, and develop insights that support organizational growth and decision-making. This role is ideal for individuals interested in business strategy, entrepreneurship, financial analysis, market research, and corporate management. Key Responsibilities - Conduct business and industry research across different sectors. - Analyze business models, market trends and competitive positioning. - Assist in identifying new business opportunities and growth strategies. - Collect, organize and analyze business data. - Prepare business reports, presentations and strategic recommendations. - Support management in business planning and decision-making. - Evaluate business performance and identify improvement opportunities. - Conduct competitor analysis and market benchmarking. - Assist in developing business proposals and strategic plans. - Research potential partnerships, markets and expansion opportunities. - Monitor industry developments and emerging business trends. - Coordinate with different departments for business insights and information. Skills & Qualifications - Bachelor's degree or currently pursuing graduation. - Freshers are welcome to apply. - Strong analytical and critical-thinking abilities. - Good research and problem-solving skills. - Excellent written and verbal communication skills. - Basic knowledge of MS Excel, Word and PowerPoint. - Ability to interpret information and present findings. - Interest in business strategy, management and entrepreneurship. - Attention to detail and willingness to learn. Who Can Apply? - College students and recent graduates. - Candidates interested in busin",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for Business Analyst Intern at Jangras Corporation.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Jangras Corporation's requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Jangras Corporation Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst Intern at Jangras Corporation — Ritik Mandal",
+        "body": "Hi Jangras Corporation Hiring Team,\n\nI saw your recent Business Analyst Intern opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-22T16:23:50.492834+00:00",
+      "updatedAt": "2026-12-22T16:23:50.492834+00:00"
+    },
+    {
+      "id": "job_1797956652_2",
+      "title": "Business Analyst Operations",
+      "company": "Attentive",
+      "location": "UP, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-22T16:23:50.492834+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=912b9264ccfe3ef2",
+      "easyApply": false,
+      "description": "**About the Role:**\n\nWe are looking for a Business Analyst to own operational reports and dashboards, automate recurring reporting, and help teams understand performance trends. The role partners with Operations, Quality, and Data Engineering to define KPIs, validate data, investigate discrepancies, and share findings that support business decisions.\n\n**Key Responsibilities:**\n\n* Own daily, weekly, and monthly reports from data validation and refresh through publication and stakeholder follow-up\n* Build and maintain Apache Superset dashboards for metrics such as turnaround time, productivity, and quality\n* Write SQL to extract and reconcile data, investigate KPI changes, and explain the drivers behind them\n* Collaborate with cross-functional teams across Operations, Quality, and Data Engineering to gather reporting\n\nrequirements, agree on KPI definitions, and resolve reporting issues. Document metric logic and share findings with stakeholders\n\n* Use Google Apps Script to automate Google Sheets workflows, scheduled report refreshes, and alerts\n* Validate source data and report outputs, investigate discrepancies, and maintain clear documentation of KPI definitions and data sources\n* Use GPT and Claude to assist with SQL, scripting, and documentation. Apply MCP integrations to analytics workflows and validate AI-generated outputs before use\n* Track reporting delivery and key metric movements, communicate relevant changes, and coordinate follow-up with stakeholders\n\n**Must have skills and experience:**\n\n* 2 to 4 years of experience in business analysis, operations analytics, or reporting\n* Hands-on experience with SQL, Google Sheets, and data validation\n* Hands-on experience building dashboards in Apache Superset\n* Experience automating workflows and reports with Google Apps Script\n* Practical experience using AI tools such as GPT and Claude. Familiarity with MCP and BigQuery is an advantage\n* Strong analytical, communication, and stakeholder-management skills, with the ability to collaborate across teams and explain findings clearly\n\n**Good-to-have skills:**\n\n* Experience in a technology, operations, or high-volume business environment\n* Experience with BigQuery, Apps Script automation, or connecting AI tools to approved data sources using MCP\n* Experience with another BI tool or with recurring operational performance reporting",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 72,
+        "alignedSkills": [
+          "Business Analysis",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, SQL, tailored for Business Analyst Operations at Attentive.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Attentive's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "info@attentive.com",
+        "hiringManagerName": "Attentive Hiring Team",
+        "hiringManagerTitle": "Attentive Recruiting",
+        "emailSource": "Public company site (https://attentive.com)",
+        "subject": "Business Analyst Operations at Attentive — Ritik Mandal",
+        "body": "Hi Attentive Hiring Team,\n\nI saw your recent Business Analyst Operations opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-22T16:23:50.492834+00:00",
+      "updatedAt": "2026-12-22T16:23:50.492834+00:00"
+    },
+    {
+      "id": "job_1797956650_1",
+      "title": "Business Analysis",
+      "company": "GFI PVT LTD",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-22T16:23:50.492834+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=9ad60e6a2b967484",
+      "easyApply": false,
+      "description": "Urgent vacancy for business analysts work role\n\nBenefits:\n\n* Flexible schedule\n* Food provided\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analysis at GFI PVT LTD.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to GFI PVT LTD's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "GFI PVT LTD Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analysis at GFI PVT LTD — Ritik Mandal",
+        "body": "Hi GFI PVT LTD Hiring Team,\n\nI saw your recent Business Analysis opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-22T16:23:50.492834+00:00",
+      "updatedAt": "2026-12-22T16:23:50.492834+00:00"
+    },
+    {
+      "id": "job_1797956636_0",
+      "title": "Business Analyst",
+      "company": "iFC pvt ltd",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-22T16:23:50.492834+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=a4cbdfe1ab677444",
+      "easyApply": false,
+      "description": "Identify business problems and suggest solutions. Gather and understand client requirements. Prepare reports and presentations. Coordinate with different teams and management. Improve business performance and productivity.\n\nUrgent need......\n\nPay: ₹25,000.00 - ₹1,550,000.00 per month\n\nBenefits:\n\n* Food provided\n\nWork Location: Hybrid remote in Hosur, Tamil Nadu",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst at iFC pvt ltd.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to iFC pvt ltd's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "iFC pvt ltd Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at iFC pvt ltd — Ritik Mandal",
+        "body": "Hi iFC pvt ltd Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-22T16:23:50.492834+00:00",
+      "updatedAt": "2026-12-22T16:23:50.492834+00:00"
+    },
     {
       "id": "job_1797927483_6",
       "title": "Program Manager / Associate Program Manager",
