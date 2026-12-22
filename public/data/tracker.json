@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-21T18:28:43.016678+00:00"
+      "lastRunAt": "2026-12-22T01:08:46.201437+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,249 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1797901753_5",
+      "title": "Interns",
+      "company": "Genpact",
+      "location": "WB, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-22T01:08:46.201437+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=47fca11151cfbfb6",
+      "easyApply": false,
+      "description": "Interns\n\n**Ready to turn bold ideas into real-world impact?**  \nAt Genpact, we don’t just adapt to change, we lead it. AI and digital innovation are transforming the way businesses work, and we’re at the forefront of it. Genpact’s AI Gigafactory, our industry-first accelerator, exemplifies how we scale advanced technology solutions to help global enterprises work smarter, grow faster, and transform at scale. Whether tackling complex challenges through large-scale models or agentic AI, our breakthrough solutions tackle companies’ most complex challenges.  \n  \nIf you thrive in a fast-moving, innovation-driven environment, love building and deploying cutting-edge AI solutions, and want to push the boundaries of what’s possible, this is your moment.  \n  \nGenpact (NYSE: G) is an agentic and advanced technology solutions company. We leverage process intelligence and artificial intelligence to deliver measurable outcomes. With a strong partner ecosystem and decades of client trust, we provide innovative solutions that transform how businesses run. Powered by a team with an active learning mindset and client centricity at its core, we deliver lasting value for the world’s leading enterprises.  \nGet to know us at genpact.com and on LinkedIn, YouTube, X, and Facebook.\n\n**Job Description**\n\n• We are seeking dynamic and motivated interns to join our team. This internship offers a unique opportunity to gain hands-on experience in a fast-paced, innovative environment. As an intern at Genpact, you will work on real projects that impact our business and help shape the future of our industry. • Key Responsibilities: • Assist in the development and implementation of business strategies • Conduct market research and analyze trends • Support project management activities • Collaborate with cross-functional teams to drive initiatives • Prepare reports and presentations for senior leadership • Qualifications: • Currently pursuing a bachelor’s or master’s degree in business, finance, computer science, engineering, or a related field • Strong analytical and problem-solving skills • Excellent communication and interpersonal skills • Proficiency in Microsoft Office Suite (Word, Excel, PowerPoint) • Ability to work independently and as part of a team • What We Offer: • Hands-on experience with real-world projects • Mentorship from industry leaders • Networking opportunities with professionals across various functions • A collaborative and inclusive work environment • Potential for f",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Interns at Genpact.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Genpact's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Genpact Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Interns at Genpact — Ritik Mandal",
+        "body": "Hi Genpact Hiring Team,\n\nI saw your recent Interns opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-22T01:08:46.201437+00:00",
+      "updatedAt": "2026-12-22T01:08:46.201437+00:00"
+    },
+    {
+      "id": "job_1797901748_4",
+      "title": "RMO Associate Specialist",
+      "company": "Guidewire",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-22T01:08:46.201437+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=ebfc6b26df2a2f2d",
+      "easyApply": false,
+      "description": "**Summary**\n\nGuidewire is the platform P&C insurers trust to engage, innovate, and grow efficiently. We combine digital, core, analytics, and AI to deliver our platform as a cloud service. More than 540+ insurers in 40 countries, from new ventures to the largest and most complex in the world, run on Guidewire.\n  \n  \nAs a partner to our customers, we continually evolve to enable their success. We are proud of our unparalleled implementation track record with 1600+ successful projects, supported by the largest R&D team and partner ecosystem in the industry. Our Marketplace provides hundreds of applications that accelerate integration, localization, and innovation.\n\n**Job Description**\n\nThe Coordinator will develop and maintain process documentation, cover planned PTO of the staffing managers, and help support the continued success of the function at Guidewire. This role provides support to the existing Resource Staffing Managers and the leadership of Global Resource Management and will have no supervisory responsibilities.\n\n**Principle Responsibilities:**\n\n  \n\n* Assist Resource Staffing Managers and RMO leadership with ensuring compliance with Resource Management Processes\n* Assist with process revisions/enhancements based on business changes and/or tool changes\n* Assist with documentation of RM processes and communications\n* Ensure RM processes are kept updated and stored on RM page on SharePoint\n* Assist Resource Staffing Managers with managing resource requests\n* Attend weekly/biweekly calls with Portfolio Directors and Delivery Managers regarding the status of “in-flight” projects and opportunities\n* Ensure all resource requests are entered into FinancialForce correctly and maintain the data accuracy of the system\n* Providing coverage during Resource Staffing Managers’ scheduled PTO\n* Maintain the data accuracy and workflow in Resource Management System (FinancialForce). This includes making updates in a timely manner (i.e., start and end date changes, extensions, etc.)\n* Gatekeeper for Skills Catalog and Internal Resumes\n* Monitoring skills catalog in FinancialForce once per quarter to ensure consultants are keeping skills up- to-date. Monitoring resources’ internal resumes to ensure they are on the approved internal resume template.\nServing as the “go-to” resource for Consulting Managers regarding questions and/or guidance on writing/updating internal resumes and inputting/updating skills in the system  \n\n  \n\n**Education & Experience:**\n\n  \n\n* Bachelor",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for RMO Associate Specialist at Guidewire.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Guidewire's requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "accommodations-gw@employ-ability.org.uk",
+        "hiringManagerName": "Guidewire Hiring Team",
+        "hiringManagerTitle": "Guidewire Recruiting",
+        "emailSource": "Found in job description",
+        "subject": "RMO Associate Specialist at Guidewire — Ritik Mandal",
+        "body": "Hi Guidewire Hiring Team,\n\nI saw your recent RMO Associate Specialist opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-22T01:08:46.201437+00:00",
+      "updatedAt": "2026-12-22T01:08:46.201437+00:00"
+    },
+    {
+      "id": "job_1797901747_3",
+      "title": "SB 1524 Technical Business Analyst",
+      "company": "Softobiz",
+      "location": "Kochi, Kerala, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-22T01:08:46.201437+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4505105243",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for SB 1524 Technical Business Analyst at Softobiz.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Softobiz's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Softobiz Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "SB 1524 Technical Business Analyst at Softobiz — Ritik Mandal",
+        "body": "Hi Softobiz Hiring Team,\n\nI saw your recent SB 1524 Technical Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-22T01:08:46.201437+00:00",
+      "updatedAt": "2026-12-22T01:08:46.201437+00:00"
+    },
+    {
+      "id": "job_1797901745_2",
+      "title": "Sr Business Analyst – ServiceNow",
+      "company": "iBeris Software Solutions",
+      "location": "Chennai, Tamil Nadu, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-22T01:08:46.201437+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504095025",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Sr Business Analyst – ServiceNow at iBeris Software Solutions.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to iBeris Software Solutions's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "iBeris Software Solutions Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Sr Business Analyst – ServiceNow at iBeris Software Solutions — Ritik Mandal",
+        "body": "Hi iBeris Software Solutions Hiring Team,\n\nI saw your recent Sr Business Analyst – ServiceNow opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-22T01:08:46.201437+00:00",
+      "updatedAt": "2026-12-22T01:08:46.201437+00:00"
+    },
+    {
+      "id": "job_1797901744_1",
+      "title": "Business Analytics Analyst",
+      "company": "Citi",
+      "location": "HR, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-22T01:08:46.201437+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=cfa87e07d5ec9475",
+      "easyApply": false,
+      "description": "**Job Overview**\n----------------\n\nThe Business Analytics Analyst is a developing professional role within the **Citi Retail Services (CRS)** organization, supporting key analytical functions across **Customer Lifecycle, Marketing Analytics, and Retention strategies**. The analyst identifies problem statement, formulates recommendations, and interprets data to support strategic decision-making. The role involves researching and interpreting data, identifying, defining problem statements, and formulating recommendations. A good understanding of how the team interacts with cross-functional partners in accomplishing business objectives is essential.. The impact is direct but focused, primarily influencing the business through the quality of analytical tasks and services provided within the team.\n\n**Responsibilities**\n====================\n\n* Gather operational data from various cross-functional stakeholders to examine past business performance across **customer lifecycle, marketing, and retention** initiatives\n* Identify data patterns and trends, and provide insights to enhance business decision-making capability in areas such as business planning, process improvement, and solution assessment\n* Recommend actions for future developments and strategic business opportunities, as well as enhancements\n* May be involved in exploratory data analysis, confirmatory data analysis, and/or qualitative analysis\n* Translate data into consumer or customer behavioral insights to drive **targeting, acquisition, segmentation, and retention strategies**, and communicate findings clearly and effectively to business partners and senior leaders\n* Continuously improve processes and strategies by exploring and evaluating new data sources, tools, and capabilities to support **marketing analytics**\n* Work closely with business partners in building, implementing, tracking, and improving decision strategies across **customer lifecycle**\n* Appropriately assess risk when business decisions are made, demonstrating particular consideration for the firm's reputation and safeguarding Citigroup, its clients, and assets, by driving compliance with applicable laws, rules, and regulations, adhering to Policy, applying sound ethical judgment regarding personal behavior, conduct, and business practices, and escalating, managing, and reporting control issues with transparency\n\n**Qualifications**\n==================\n\n* **Experience:**\n  + **Post-Graduation holders:** 2+ years of relevant analytics expe",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 69,
+        "alignedSkills": [
+          "Business Analysis",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, SQL, tailored for Business Analytics Analyst at Citi.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Citi's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Citi Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analytics Analyst at Citi — Ritik Mandal",
+        "body": "Hi Citi Hiring Team,\n\nI saw your recent Business Analytics Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-22T01:08:46.201437+00:00",
+      "updatedAt": "2026-12-22T01:08:46.201437+00:00"
+    },
+    {
+      "id": "job_1797901735_0",
+      "title": "Business Analyst",
+      "company": "Optum",
+      "location": "TS, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-22T01:08:46.201437+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=4ba28f72c4442b25",
+      "easyApply": false,
+      "description": "Optum is a global organization that delivers care, aided by technology to help millions of people live healthier lives. The work you do with our team will directly improve health outcomes by connecting people with the care, pharmacy benefits, data and resources they need to feel their best. Here, you will find a culture guided by inclusion, talented peers, comprehensive benefits and career development opportunities. Come make an impact on the communities we serve as you help us advance health optimization on a global scale. Join us to start **Caring. Connecting. Growing together.**\n\n**Primary Responsibilities:**\n\n* Own recurring operational reporting, including daily, weekly and monthly KPI dashboards, performance scorecards, inventory, productivity, quality, turnaround-time and service-delivery trends\n* Create executive-ready PowerPoint decks for operational business reviews (OBRs), quarterly business reviews (QBRs), leadership updates and strategic discussions, translating complex data into crisp visual narratives\n* Build and maintain interactive Power BI dashboards and use SQL and advanced Excel to extract, reconcile, validate and analyze large operational datasets\n* Deliver analytical insights through trend, variance and root-cause analysis; highlight emerging risks, performance gaps, drivers and recommended actions rather than reporting numbers alone\n* Partner with operations leaders and cross-functional stakeholders to define KPIs, understand reporting needs and deliver accurate, timely, decision-ready reports and dashboards\n* Build Power Apps and other Power Platform solutions for structured data capture, workflow tracking and operational reporting needs\n* Automate and streamline recurring reporting, data preparation and quality checks to improve accuracy, turnaround time and scalability\n* Maintain consistent KPI definitions, reporting standards, data-validation controls and documentation to ensure trustworthy reporting\n* Analyze operational performance against targets, forecasts and prior periods; investigate exceptions and clearly communicate root causes and improvement opportunities\n* Collaborate with Operations, Finance, Workforce Management, Quality and Technology to consolidate inputs and present an integrated view of business performance\n* Manage reporting deliverables and stakeholder requests within agreed timelines while working in assigned shifts starting at 3:30 PM or 5:45 PM\n* Comply with all applicable Company policies, procedures, and ",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 66,
+        "alignedSkills": [
+          "SQL",
+          "KPI Dashboards"
+        ],
+        "missingKeywords": [
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, KPI Dashboards, tailored for Business Analyst at Optum.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Optum's requirements.",
+          "Highlighted hands-on delivery in SQL, KPI Dashboards through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Optum Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at Optum — Ritik Mandal",
+        "body": "Hi Optum Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL, KPI Dashboards), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-22T01:08:46.201437+00:00",
+      "updatedAt": "2026-12-22T01:08:46.201437+00:00"
+    },
     {
       "id": "job_1797877819_13",
       "title": "Assoc Solution Architect, D&T, SAP PP",
