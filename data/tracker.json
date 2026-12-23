@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-22T21:46:19.159861+00:00"
+      "lastRunAt": "2026-12-23T01:54:12.857595+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,126 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1797990865_2",
+      "title": "Associate Specialist - ServiceNow HRSD",
+      "company": "Electronic Arts (EA)",
+      "location": "Hyderabad, Telangana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-23T01:54:12.857595+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4494559301",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Specialist - ServiceNow HRSD at Electronic Arts (EA).",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Electronic Arts (EA)'s requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Electronic Arts (EA) Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate Specialist - ServiceNow HRSD at Electronic Arts (EA) — Ritik Mandal",
+        "body": "Hi Electronic Arts (EA) Hiring Team,\n\nI saw your recent Associate Specialist - ServiceNow HRSD opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-23T01:54:12.857595+00:00",
+      "updatedAt": "2026-12-23T01:54:12.857595+00:00"
+    },
+    {
+      "id": "job_1797990863_1",
+      "title": "Business Analyst",
+      "company": "Eskillport Management Services",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-23T01:54:12.857595+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=92dcf577e6ebf88e",
+      "easyApply": false,
+      "description": "We are looking for Business Analyst who had hands on expertise in Liquidity Management, Virtual accounts & deposits modules.  \nKnowledge of ORACLE Flexcube is mandatory. Must have worked in Core Banking Domain.  \nFlexcube 14.X is preferred.  \nSend your CV to **ashis.biswas@eskillport.co.in**  \nOR **eskillport@gmail.com**\n\nPay: ₹600,000.00 - ₹2,000,000.00 per year\n\nBenefits:\n\n* Provident Fund\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst at Eskillport Management Services.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Eskillport Management Services's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "ashis.biswas@eskillport.co.in",
+        "hiringManagerName": "Eskillport Management Services Hiring Team",
+        "hiringManagerTitle": "Eskillport Management Services Recruiting",
+        "emailSource": "Found in job description",
+        "subject": "Business Analyst at Eskillport Management Services — Ritik Mandal",
+        "body": "Hi Eskillport Management Services Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-23T01:54:12.857595+00:00",
+      "updatedAt": "2026-12-23T01:54:12.857595+00:00"
+    },
+    {
+      "id": "job_1797990863_0",
+      "title": "Healthcare Business Analyst",
+      "company": "HCLTech",
+      "location": "UP, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-23T01:54:12.857595+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=74d6919f18cbd7d6",
+      "easyApply": false,
+      "description": "**Job Summary**\n---------------\n\nThe Business Analyst in Bus. Process Healthcare plays a crucial role in analyzing business processes in the healthcare industry and identifying areas for improvement. The primary responsibility is to bridge the gap between IT and business stakeholders by understanding business needs and translating them into IT solutions.\n\n**Key Responsibilities**\n------------------------\n\n1. Analyze and document current business processes within the healthcare industry  \n2. Identify opportunities for process improvement and efficiency enhancement  \n3. Work closely with stakeholders to gather requirements and translate them into technical specifications  \n4. Develop and implement it solutions to optimize business processes  \n5. Conduct regular audits to ensure compliance with industry regulations and standards  \n6. Provide training and support to end-users on new processes and systems\n\n**Skill Requirements**\n----------------------\n\n1. Strong understanding of business processes in the healthcare industry  \n2. Proficiency in process mapping and analysis  \n3. Good communication and stakeholder management skills  \n4. Ability to translate business requirements into technical solutions  \n5. Knowledge of healthcare industry regulations and standards  \n6. Experience in it solutions implementation within healthcare settings\n\n**Must Have Skill**\n-------------------\n\nHealthcare\n\n**Good to Have Skill**\n----------------------\n\nHealthcare - Medicare/Medicaid/Commercial Insurance\n\n**Other Requirements**\n----------------------\n\n1.Healthcare Information and Management Systems (HIMSS) certification is preferred",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Healthcare Business Analyst at HCLTech.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to HCLTech's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "HCLTech Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Healthcare Business Analyst at HCLTech — Ritik Mandal",
+        "body": "Hi HCLTech Hiring Team,\n\nI saw your recent Healthcare Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-23T01:54:12.857595+00:00",
+      "updatedAt": "2026-12-23T01:54:12.857595+00:00"
+    },
     {
       "id": "job_1797975999_3",
       "title": "Senior Associate Consultant - Quality",
