@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-24T02:07:33.557657+00:00"
+      "lastRunAt": "2026-12-24T09:42:16.013259+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,377 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798105355_8",
+      "title": "Associate Specialist",
+      "company": "Northern Trust Corp.",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-24T09:42:16.013259+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=9cd6935c4c80dafe",
+      "easyApply": false,
+      "description": "**About Northern Trust**\n\nAs a global leader in innovative wealth management, asset servicing, asset management and banking services, Northern Trust (Nasdaq: NTRS) is proud to guide the world’s most successful individuals, families, corporations and institutions.\n\n  \n\nSince 1889, we have aligned our efforts with our three guiding Principles That Endure: Service, Expertise, and Integrity. Together, they reflect the three cornerstones of business conduct which we strive to instill in our employees, whom we call partners, and to provide to our clients and the communities we serve worldwide.\n\n  \n\nWith more than 135 years of financial experience and over 24,000 partners, we serve the world’s most sophisticated clients using leading technology and exceptional service.\n\n  \n  \nMajor Duties :• Solves complex problems • Takes a new perspective on existing solutions • Exercises judgment based on the analysis of multiple sources of information • Impacts a range of customer, operational, project or service activities within own team and other related teams • Works as a significant contributor to the Product Solutions team • Provide day-to-day decision making throughout the systems development lifecycle process which may involve defining scope, development requirement writing, design solutioning with the development teams, managing development backlog/prioritization decision-making, and testing and/or testing oversight and sign off. • Support one or multiple Development Teams or projects as business priorities evolve. • Communicate effectively to ensure business solutions are executed effectively and solutions are optimally built. • Work closely with developers who are responsible for organizing and delivering against technology development roadmaps; and with the Program Management Team’s Project Managers who are responsible for project execution. • Assist with client implementations as necessary in coordination with all teams involved with client implementation. • Responsible for delivering quality business solutions that are impactful clients and NT partners. Knowledge :• Requires in-depth conceptual and practical knowledge in own job discipline and basic knowledge of related job disciplines • Applies best practices and how own area integrates with others • Is aware of the competition and the factors that differentiate them in the market • Explains difficult or sensitive information; works to build consensus • Flexible and adaptable to change; capable of being a ‘chan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Specialist at Northern Trust Corp..",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Northern Trust Corp.'s requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "MyHRHelp@ntrs.com",
+        "hiringManagerName": "Northern Trust Corp. Hiring Team",
+        "hiringManagerTitle": "Northern Trust Corp. Recruiting",
+        "emailSource": "Found in job description",
+        "subject": "Associate Specialist at Northern Trust Corp. — Ritik Mandal",
+        "body": "Hi Northern Trust Corp. Hiring Team,\n\nI saw your recent Associate Specialist opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-24T09:42:16.013259+00:00",
+      "updatedAt": "2026-12-24T09:42:16.013259+00:00"
+    },
+    {
+      "id": "job_1798105355_7",
+      "title": "Regulatory Reporting Associate",
+      "company": "JPMorganChase",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-24T09:42:16.013259+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=ba8610a70a3f4192",
+      "easyApply": false,
+      "description": "**JOB DESCRIPTION**  \n  \n  \n\nMake your mark strengthening global regulatory reporting outcomes while building deep product, control, and stakeholder partnership expertise with career mobility.\n\nAs a Transaction Processing Associate within Market Operations, you lead regulatory reporting implementation and ongoing remediation while covering multiple products. You translate regulatory requirements into controlled end-to-end processes and strategic attestation across implemented jurisdictions. You partner with business, technology, Legal, Compliance, and industry groups to deliver timely reporting outcomes and sustainable process improvements.\n\n**Job Responsibilities:**\n\n* Lead regulatory reporting implementations and remediation activities across multiple jurisdictions and products\n* Interpret regulatory requirements by partnering with Legal, Compliance, industry bodies (International Swaps and Derivatives Association, equities industry groups, Depository Trust & Clearing Corporation), and internal stakeholders\n* Establish end-to-end control processes supporting the regulatory reporting agenda for credit, rates, and equity derivatives\n* Assess control gaps, prioritize remediation actions, and mitigate operational risk across the transaction lifecycle\n* Improve control design and operating procedures to strengthen accuracy, completeness, and timeliness of reporting\n* Build a strategic attestation process for jurisdictions already implemented to the business\n* Develop process and system enhancement recommendations aligned to regulatory reporting objectives\n* Present business cases and cost-benefit analyses to support prioritization with business and technology partners\n* Deliver a well-controlled regulatory reporting environment aligned to regulatory and internal control expectations\n* Execute all controls and checks within defined deadlines in a high-pressure, time-sensitive environment\n\n**Required qualifications, skills, and capabilities:**\n\n* Demonstrate understanding of credit, rates, and equity derivatives products\n* Apply knowledge of Dodd-Frank Commodity Futures Trading Commission trade reporting requirements\n* Interpret European Market Infrastructure Regulation trade reporting requirements\n* Describe the end-to-end transaction lifecycle for derivatives, including key processing and control points\n* Analyze complex regulatory reporting requirements across multiple jurisdictions\n* Resolve operational and technical issues by identifying root causes and dr",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "API"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Regulatory Reporting Associate at JPMorganChase.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to JPMorganChase's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "JPMorganChase Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Regulatory Reporting Associate at JPMorganChase — Ritik Mandal",
+        "body": "Hi JPMorganChase Hiring Team,\n\nI saw your recent Regulatory Reporting Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-24T09:42:16.013259+00:00",
+      "updatedAt": "2026-12-24T09:42:16.013259+00:00"
+    },
+    {
+      "id": "job_1798105353_6",
+      "title": "Program Associate",
+      "company": "Child In Need Institute",
+      "location": "JH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-24T09:42:16.013259+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=86544bd4ef5a5f41",
+      "easyApply": false,
+      "description": "**About the Organisation:**\n\nChild in Need Institute (CINI) is a national-level award-winning non-profit organization registered in 1974 in West Bengal with state offices in Assam, Odisha and Jharkhand. The organization has been implementing programs as well as is a key technical partner of various government departments to demonstrate models in improving the quality of lives of children, adolescents and women in need. CINI’s core model is based on the CINI method that promotes a rights-based convergence approach which has so far attracted the attention of policymakers and other different actors of the development sector, and which has proven to be an effective design to promote local-level solutions for improving care and protection of Children.\n\n**Qualification**:\n\n* Master’s degree in Public health, Social Science, Social Welfare, Rural\n* Development or Related discipline or equivalent experience.\n* Age limit 18-50 yrs.\n\n**Experience:**\n\n* · Minimum 04 years of relevant experience in public health program implementation, preferably Routine Immunisation (especially Zero dose) in coordination with government departments such as NHM, ICDS, and local governance bodies.\n* · Proficiency in epidemiological data analysis, report writing, documentation, MS Office (Word, Excel, PowerPoint) and familiarity with public health Portals (health data reporting systems).\n* · Good understanding of Routine immunisation protocols.\n* · Strong communication, planning, and problem-solving skills. Willingness to undertake extensive field visits in rural and remote areas. Excellent written and oral communication, liaison and negotiation skills.\n* · Experience in guiding multidisciplinary teams to achieve project deliverables.\n* · Experienced in training and mentoring staff, ASHAs, volunteers on fostering partnerships for local ownership, analysis, interpretation and application for decision-making and corrective action. Proven capacity to liaise with district/block-level officials, NGOs, private health providers, and community leaders for program convergence.\n* Language- Hindi and English.\n\n**Competencies**\n\n* · In-depth understanding of Public Health Reporting Portals, schemes & services and Routine immunisation especially Zero dose approaches. Ability to plan, implement, supervise and monitor public health programs.\n* · Strong skills in epidemiological data collection, MIS/IHIP/HMIS platforms, interpretation, decision-making, corrective action, and coordinating with officials",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "ATS"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in ATS, tailored for Program Associate at Child In Need Institute.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Child In Need Institute's requirements.",
+          "Highlighted hands-on delivery in ATS through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "adminjhk@cinindia.org",
+        "hiringManagerName": "Child In Need Institute Hiring Team",
+        "hiringManagerTitle": "Child In Need Institute Recruiting",
+        "emailSource": "Found in job description",
+        "subject": "Program Associate at Child In Need Institute — Ritik Mandal",
+        "body": "Hi Child In Need Institute Hiring Team,\n\nI saw your recent Program Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (ATS), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-24T09:42:16.013259+00:00",
+      "updatedAt": "2026-12-24T09:42:16.013259+00:00"
+    },
+    {
+      "id": "job_1798105353_5",
+      "title": "Senior Business Analyst",
+      "company": "Meditab India",
+      "location": "Ahmedabad, Gujarat, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-24T09:42:16.013259+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4503884661",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Senior Business Analyst at Meditab India.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Meditab India's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Meditab India Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Senior Business Analyst at Meditab India — Ritik Mandal",
+        "body": "Hi Meditab India Hiring Team,\n\nI saw your recent Senior Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-24T09:42:16.013259+00:00",
+      "updatedAt": "2026-12-24T09:42:16.013259+00:00"
+    },
+    {
+      "id": "job_1798105352_4",
+      "title": "Business Analyst (Person with Disability)",
+      "company": "TalentXO",
+      "location": "Pune Division, Maharashtra, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-24T09:42:16.013259+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4506140521",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst (Person with Disability) at TalentXO.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to TalentXO's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "TalentXO Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst (Person with Disability) at TalentXO — Ritik Mandal",
+        "body": "Hi TalentXO Hiring Team,\n\nI saw your recent Business Analyst (Person with Disability) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-24T09:42:16.013259+00:00",
+      "updatedAt": "2026-12-24T09:42:16.013259+00:00"
+    },
+    {
+      "id": "job_1798105348_3",
+      "title": "Business Analyst – Client Requirements & UAT",
+      "company": "Synoris Information Systems Pvt Ltd",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-24T09:42:16.013259+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=81673991c218c2c5",
+      "easyApply": false,
+      "description": "Develop and maintain an understanding of customer workflows and business needs to support. Provide project level analysis producing required project analysis documentation (business requirements, scope matrix, use cases, sequence diagrams, future state proposals, UAT plan). Be responsible for direct interaction with clients including, but not limited to, eliciting comprehensive business requirements and use cases and recommending appropriate solutions. Identify ways to increase adoption and customer satisfaction. Ability to analyze and synthesize business requirements to create features and user stories meeting the business needs. SPOC for application/product development clarifications from both Customer and internal organization. Collaborating with cross functional teams throughout software development life cycle. Deliver informative, well-organized presentations & wireframes. Negotiate alternate solutions with client stakeholders. Work closely with the Development & Solution team to help determine the best technical implementation methods as well as a reasonable implementation timeline. Excellent in Negotiation and Critical Thinking skills. Excellent analytical and problem-solving skills. Knowledge of Wireframing and prototyping tools. Well versed in Word, Excel, PowerPoint, Pencil tool. Strong project management skills. Relationship building skills. Reviews and edits requirements, specifications, business processes and recommendations related to proposed solution. Develops functional specifications for client engagements. Possesses understanding in the areas of application programming, database and system design. Understands capabilities of Software/Framework utilized for the project and effectively communicate them to Customers.\n\n**Experience:** 3 to 5 years\n\n**Key skills:** Business Analysis, Requirements Documentation, Use Cases, Sequence Diagrams, Wireframing, Prototyping Tools, Negotiation, Critical Thinking, Analytical Skills, Problem-Solving, Project Management, Relationship Building\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for Business Analyst – Client Requirements & UAT at Synoris Information Systems Pvt Ltd.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Synoris Information Systems Pvt Ltd's requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Synoris Information Systems Pvt Ltd Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst – Client Requirements & UAT at Synoris Information Systems Pvt Ltd — Ritik Mandal",
+        "body": "Hi Synoris Information Systems Pvt Ltd Hiring Team,\n\nI saw your recent Business Analyst – Client Requirements & UAT opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-24T09:42:16.013259+00:00",
+      "updatedAt": "2026-12-24T09:42:16.013259+00:00"
+    },
+    {
+      "id": "job_1798105347_2",
+      "title": "Deputy Manager | Business Analyst | Delhi | Operations, Industry & Domain Solutions | DigiGov",
+      "company": "Deloitte",
+      "location": "DL, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-24T09:42:16.013259+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=8a3cbef8b79494f8",
+      "easyApply": false,
+      "description": "Education:\n  \nBTech\n\n  \n\nSKILLS:\n  \nBI & Visualization: Power BI (dashboard development, data modeling), Tableau (dashboard development at Deloitte and\n  \neClerx), Excel (VLOOKUP, Pivot Tables, Power Query)\n  \nSQL & Data Platforms: MySQL, BigQuery — joins, subqueries, multi-source data extraction, transformation, and validation\n  \nData Quality & Governance: Data validation, reconciliation, quality assurance, root-cause analysis, data governance,\n  \nGIS/spatial analysis\n  \nAnalytics & Reporting Practice: Requirement gathering, recurring and ad hoc reporting, KPI definition, standardized\n  \nreporting practices, gap/statistical analysis\n  \nTools & Emerging Tech: Python (exposure), campaign tooling (Picasso, Unica), web scraping (Octoparse)\n  \nStakeholder & Delivery: Stakeholder management across business, technical, client authority, vendor, and global teams;\n  \nSOP creation; on-time delivery tracking",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "API",
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Requirement Gathering, SQL, tailored for Deputy Manager | Business Analyst | Delhi | Operations, Industry & Domain Solutions | DigiGov at Deloitte.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Deloitte's requirements.",
+          "Highlighted hands-on delivery in Requirement Gathering, SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Deloitte Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Deputy Manager | Business Analyst | Delhi | Operations, Industry & Domain Solutions | DigiGov at Deloitte — Ritik Mandal",
+        "body": "Hi Deloitte Hiring Team,\n\nI saw your recent Deputy Manager | Business Analyst | Delhi | Operations, Industry & Domain Solutions | DigiGov opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Requirement Gathering, SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-24T09:42:16.013259+00:00",
+      "updatedAt": "2026-12-24T09:42:16.013259+00:00"
+    },
+    {
+      "id": "job_1798105345_1",
+      "title": "Consultant | Business Analyst | Bengaluru | Engineering | Data Modernization & Migration",
+      "company": "Deloitte",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-24T09:42:16.013259+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=d2dd33486249c1dd",
+      "easyApply": false,
+      "description": "**Location**\n\nBangalore\n\n**Experience**\n\n4-6 Years\n\n**Role Overview**\n\nWe are seeking a highly motivated Technology Transformation Consultant to drive enterprise transformation initiatives, automation programs, portfolio management, and data-driven decision making across global organizations. The ideal candidate will possess a strong blend of business consulting, technology delivery, analytics, and stakeholder management experience, with the ability to translate strategic objectives into measurable business outcomes.\n\n**Key Responsibilities**\n\n**Enterprise Transformation & Program Delivery**\n\n* Lead and support enterprise-wide transformation initiatives across business and technology functions.\n* Drive process improvement, operating model enhancement, and digital transformation programs.\n* Manage cross-functional stakeholders and coordinate delivery across global teams.\n* Facilitate governance forums, steering committees, workshops, and executive reviews.\n\n**Data Analytics & Reporting**\n\n* Design and develop executive dashboards, KPI frameworks, and management reporting solutions.\n* Perform data analysis, trend identification, forecasting, and business performance assessments.\n* Translate complex business data into actionable insights for senior leadership.\n* Optimize reporting processes and enhance data quality and governance practices.\n\n**Automation & Process Excellence**\n\n* Identify automation opportunities across enterprise processes.\n* Design and implement workflow automation solutions using tools such as Power Automate, VBA, AI/LLM-based solutions, and related technologies.\n* Drive adoption of automation initiatives and measure business value realization.\n* Develop training materials and conduct user adoption programs.\n\n**Portfolio & Project Management**\n\n* Support portfolio planning, risk management, resource tracking, and project governance processes.\n* Monitor project health, milestones, dependencies, and benefits realization.\n* Manage UAT planning, execution, and stakeholder sign-off activities.\n* Prepare executive presentations, status reports, business cases, and strategic recommendations.\n\n**Stakeholder Engagement**\n\n* Partner with business leaders, transformation offices, IT teams, and external stakeholders.\n* Drive communication, change management, and user enablement activities.\n* Present findings and recommendations to senior leadership and executive audiences.\n\n**Required Qualifications**\n\n* Bachelor's degree in Engineering, Computer Scie",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 51,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Jira",
+          "Confluence",
+          "UAT",
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Consultant | Business Analyst | Bengaluru | Engineering | Data Modernization & Migration at Deloitte.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Deloitte's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Deloitte Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Consultant | Business Analyst | Bengaluru | Engineering | Data Modernization & Migration at Deloitte — Ritik Mandal",
+        "body": "Hi Deloitte Hiring Team,\n\nI saw your recent Consultant | Business Analyst | Bengaluru | Engineering | Data Modernization & Migration opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-24T09:42:16.013259+00:00",
+      "updatedAt": "2026-12-24T09:42:16.013259+00:00"
+    },
+    {
+      "id": "job_1798105336_0",
+      "title": "Business Analyst",
+      "company": "National Institute for Smart Government",
+      "location": "DL, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-24T09:42:16.013259+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=e8afc8583cb4c803",
+      "easyApply": false,
+      "description": "**Key Responsibilities**\n\n* **Requirement Gathering & Stakeholder Workshops**\n* + Plan, facilitate, and document functional requirement workshops with government stakeholders, domain experts, and the MSI across modules (citizen/admin portals, eKYC/authentication, and integrations).\n  + Elicit, analyze, and prioritize business, functional, and regulatory/compliance requirements, resolving ambiguities and tracking open questions to closure.\n* **Process Mapping & Solution Alignment**\n* + Develop and review **As-Is** and **To-Be** business process maps & flowcharts, user journeys, wireframes, and role/permission matrices.\n  + Identify process gaps, exceptions, and integration touchpoints across internal modules and external agencies.\n* **Documentation & Deliverable Review (BRD, FRS, SRS & RTM)**\n* + Author, review, and baseline **Business Requirement Documents (BRD)** , **Functional Requirement Specifications (FRS)** , **Software Requirement Specifications (SRS)** , and **High-Level Design (HLD)** functional sections submitted by the MSI.\n  + Maintain the **Requirements Traceability Matrix (RTM)** to ensure 100% alignment from RFP scope and corrigenda through SRS, test cases, and final delivery.\n  + **Requirements Traceability & Change Control (RTM):** Prepare, review, and govern an end-to-end **Requirements Traceability Matrix (RTM)** linking every RFP clause, corrigendum, and approved change request (CR) through **BRD/FRS/SRS Design (HLD/LLD) Development UAT Test Cases Go-Live sign-off** , flagging any coverage gaps, deviations, or unapproved scope creep prior to milestone acceptance.\n* **User Acceptance Testing (UAT) & Sign-off Support**\n* + Prepare and review UAT strategies, test scenarios, and acceptance criteria with client/PMU stakeholders.\n  + Coordinate UAT execution across project iterations, log and track functional defects to closure, and prepare UAT sign-off notes and milestone acceptance recommendations.\n* **End-User Training, Workshops & Adoption Support**\n* + Design and conduct **training sessions, hands-on workshops, and orientation programs** for end users, department officials, operators, and Train-the-Trainer (ToT) cohorts.\n  + Review and validate user manuals, Standard Operating Procedures (SOPs), quick reference guides, FAQs, and training material prepared by the MSI.\n  + Gather feedback during training and pilot rollouts to address usability concerns and support smooth change management and transition to operations.\n* **PMU Coordination ",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 51,
+        "alignedSkills": [
+          "Requirement Gathering"
+        ],
+        "missingKeywords": [
+          "Jira",
+          "Confluence",
+          "UAT",
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Requirement Gathering, tailored for Business Analyst at National Institute for Smart Government.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to National Institute for Smart Government's requirements.",
+          "Highlighted hands-on delivery in Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "National Institute for Smart Government Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at National Institute for Smart Government — Ritik Mandal",
+        "body": "Hi National Institute for Smart Government Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-24T09:42:16.013259+00:00",
+      "updatedAt": "2026-12-24T09:42:16.013259+00:00"
+    },
     {
       "id": "job_1798078086_5",
       "title": "Associate, Full-Stack Engineer",
