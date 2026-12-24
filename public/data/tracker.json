@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-23T21:45:12.038250+00:00"
+      "lastRunAt": "2026-12-24T02:07:33.557657+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,244 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798078086_5",
+      "title": "Associate, Full-Stack Engineer",
+      "company": "BNY",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-24T02:07:33.557657+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=9f7a576bc9809c46",
+      "easyApply": false,
+      "description": "\"Participates in the technical design, development and implementation of application systems. S/he designs and codes programs, creates test transactions and writes documentation that describes installation and operating procedures. S/he also utilizes standard procedures and techniques to write new programs of moderate complexity (programs involving match/merge processing, utilization of one-dimensional internal program tables).Understands and follows the Software Development Life Cycle. Programming well-designed, testable, efficient code. Analyze, design and develop tests and test-automation suites. Develop flowcharts, layouts and documentation to satisfy requirements and solutions. Maintain software functionality and currency (technical debt and gain). Actively participate in code reviews. Integrate software components into a fully functional software system. Apply security and privacy principles.Execute full lifecycle software development. Develop software verification plans and quality assurance procedures. Troubleshoot, debug and upgrade existing systems. Ensure software is updated with latest features. Participate in deployment process following all change controls. Provide ongoing maintenance, support and enhancements in existing systems and platforms. Provide recommendations for continuous improvement.Active learning engagement. Complete all required mandatory training / policy awareness curricula on time. Use learning tools such as Pluralsight to complete both recommended and aspirational targets set in personal development plans.Demonstrate team work. Leverage existing products/functionality and promote reuse. Work alongside other engineers on the team to elevate technology and consistently apply best practices. Collaborate closely with all the other members of the team to take shared responsibility for the overall efforts that the team has committed to. Collaborate cross-functionally with data engineers, business users, project managers and other engineers to achieve elegant solutions. Utilize local meetups to gain and share knowledge.Compiles documentation written by more senior developers of all procedures used in system. Acts as mentor to junior level engineers.Experience in using a specific application development toolkit and knowkedge of front end and backend development coding languages such as C#, Java, HTML, NodeJS, CSS, JSON, Angular, JavaScript. Must also have knowledge in application frameworks and containerization. Team work skillsCon",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 66,
+        "alignedSkills": [
+          "JavaScript"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in JavaScript, tailored for Associate, Full-Stack Engineer at BNY.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to BNY's requirements.",
+          "Highlighted hands-on delivery in JavaScript through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "BNY Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate, Full-Stack Engineer at BNY — Ritik Mandal",
+        "body": "Hi BNY Hiring Team,\n\nI saw your recent Associate, Full-Stack Engineer opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (JavaScript), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-24T02:07:33.557657+00:00",
+      "updatedAt": "2026-12-24T02:07:33.557657+00:00"
+    },
+    {
+      "id": "job_1798078072_4",
+      "title": "Assistant Front Office Manager",
+      "company": "Le Roma Hotels & Resorts",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-24T02:07:33.557657+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=856ee1741572c6ac",
+      "easyApply": false,
+      "description": "**Job Description**\n\n**Job Title:** Assistant Front Office Manager  \n**Location:** Bengaluru, Karnataka  \n**Job Type:** Full-time, Permanent\n\n**Job Summary**\n\nWe are looking for an experienced and dedicated Assistant Front Office Manager to support the Front Office Manager in overseeing daily front office operations. The ideal candidate should ensure smooth hotel operations, maintain high guest service standards, supervise the front office team, and contribute to overall guest satisfaction and operational efficiency.\n\n**Key Responsibilities**\n\n* Assist the Front Office Manager in managing daily front office operations, including reception, reservations, check-in, check-out, and guest services.\n* Supervise, guide, and motivate front office staff, including Front Office Associates, Guest Relations Executives, and supervisors.\n* Ensure smooth and efficient check-in and check-out procedures.\n* Monitor room occupancy, room availability, reservations, and room allocation.\n* Coordinate with Housekeeping regarding room status, VIP arrivals, and special guest requirements.\n* Handle guest complaints, feedback, and escalations professionally and ensure timely resolution.\n* Conduct regular inspections of the front desk and ensure adherence to hotel service standards.\n* Assist in preparing staff duty rosters, monitoring attendance, and managing departmental schedules.\n* Ensure accurate billing, cashiering, and financial transactions.\n* Monitor front office performance and assist in achieving departmental operational targets.\n* Ensure proper implementation of Standard Operating Procedures (SOPs) and hotel policies.\n* Train and develop front office team members to improve service quality and operational performance.\n* Maintain departmental reports, guest records, and operational documentation.\n* Coordinate with other departments to ensure seamless hotel operations and guest satisfaction.\n\n**Skills & Requirements**\n\n* Relevant experience in Front Office operations within the Hotel / Hospitality Industry.\n* Previous experience in a supervisory role or as a Front Office Team Leader is preferred.\n* Strong leadership, team management, and organisational skills.\n* Excellent verbal and written communication skills.\n* Good knowledge of hotel PMS, reservations, billing, and front office procedures.\n* Ability to handle guest complaints and operational challenges effectively.\n* Strong decision-making, problem-solving, and multitasking abilities.\n* Guest-focused approach with attent",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Assistant Front Office Manager at Le Roma Hotels & Resorts.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Le Roma Hotels & Resorts's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "hr.grandeur@leromahotelsandresorts.com",
+        "hiringManagerName": "Le Roma Hotels & Resorts Hiring Team",
+        "hiringManagerTitle": "Le Roma Hotels & Resorts Recruiting",
+        "emailSource": "Found in job description",
+        "subject": "Assistant Front Office Manager at Le Roma Hotels & Resorts — Ritik Mandal",
+        "body": "Hi Le Roma Hotels & Resorts Hiring Team,\n\nI saw your recent Assistant Front Office Manager opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-24T02:07:33.557657+00:00",
+      "updatedAt": "2026-12-24T02:07:33.557657+00:00"
+    },
+    {
+      "id": "job_1798078072_3",
+      "title": "Cash Management, Private Financing Solutions (PFS), Associate",
+      "company": "BlackRock",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-24T02:07:33.557657+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=99effc9f4fbc9d10",
+      "easyApply": false,
+      "description": "Location: Mumbai, Maharashtra Team: PFS Job Requisition #: R266882 Date posted: Dec. 23, 2026\n\n  \n\n**Job description**\n-------------------\n\n**About this role**\n\nHPS Investment Partners, a part of BlackRock, is a leading global, credit-focused alternative investment manager that seeks to provide creative capital solutions and generate attractive risk-adjusted returns for our clients. We manage various strategies across the capital structure, including privately negotiated senior debt; privately negotiated junior capital solutions in debt, preferred and equity formats; liquid credit including syndicated leveraged loans, collateralized loan obligations and high yield bonds; asset-based finance and real estate. The scale and breadth of our platform offer the flexibility to invest in companies large and small, through standard or customized solutions. At our core, we share a common thread of intellectual rigor and discipline that enables us to create value for our clients.\n\n**Department Description**\n\nThe Cash Management team is responsible for handling all cash events within the Funds. Day to day tasks include but are not limited to processing wires, cash reconciliation, maintaining bank accounts/relationships, actioning audit requests, collateral management, performing ongoing analysis to reduce cash drag, coordinating with administrators and trustees, and assisting in liquidity analysis to ensure the Funds have sufficient cash on hand to cover all upcoming funding obligations. The Cash Management team interacts closely with the Deal Execution, FX Hedging, Fund Accounting, Fund Finance, Middle Office, Tax, Valuations, Luxembourg, and Deal teams.\n\n**Position Description**\n\nPFS is seeking to recruit an Associate to join the Operations – Cash Management team based in Mumbai. The individual should be highly organized with exceptional attention to detail. They should have the ability to meet strict deadlines, as well as work independently and as part of a team. A desire for a fast-paced environment is crucial.\n\n**Responsibilities**\n\nSpecific responsibilities will include but not be limited to the following:\n\n* Treasury operational tasks for the Funds including processing wires for investment fundings, transfers between legal entities within complex fund structures, and settling foreign exchange transactions, margin calls, and swaps\n* Assist in liquidity management process to ensure Funds have sufficient cash to cover all upcoming funding needs\n* Managing the openi",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "ATS"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "API",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in ATS, tailored for Cash Management, Private Financing Solutions (PFS), Associate at BlackRock.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to BlackRock's requirements.",
+          "Highlighted hands-on delivery in ATS through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "BlackRock Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Cash Management, Private Financing Solutions (PFS), Associate at BlackRock — Ritik Mandal",
+        "body": "Hi BlackRock Hiring Team,\n\nI saw your recent Cash Management, Private Financing Solutions (PFS), Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (ATS), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-24T02:07:33.557657+00:00",
+      "updatedAt": "2026-12-24T02:07:33.557657+00:00"
+    },
+    {
+      "id": "job_1798078063_2",
+      "title": "IT Business Analyst II",
+      "company": "Arista Networks",
+      "location": "Bengaluru, Karnataka, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-24T02:07:33.557657+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4503868117",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for IT Business Analyst II at Arista Networks.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Arista Networks's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Arista Networks Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "IT Business Analyst II at Arista Networks — Ritik Mandal",
+        "body": "Hi Arista Networks Hiring Team,\n\nI saw your recent IT Business Analyst II opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-24T02:07:33.557657+00:00",
+      "updatedAt": "2026-12-24T02:07:33.557657+00:00"
+    },
+    {
+      "id": "job_1798078061_1",
+      "title": "Business Analyst",
+      "company": "Saxo Bank",
+      "location": "HR, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-24T02:07:33.557657+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=e5fd4857772fe2a6",
+      "easyApply": false,
+      "description": "**Location** – Gurugram (On-site)\n\nWe are looking for a Business Analyst / Data Analyst to act as the bridge between business and IT in our department at Saxo. You will work closely with product owners, business stakeholders and technology teams to translate business needs into clear requirements, support UI testing, and ensure we deliver solutions that create real client and business value.\n\n**Responsibilities**\n\n* Collect, analyse and document business requirements from stakeholders\n* Translate business needs into clear, structured specifications and user stories for IT\n* Participate in UI/UX reviews and testing to validate that solutions meet requirements\n* Coordinate and facilitate workshops, clarifications and feedback sessions\n* Support acceptance criteria definition and UAT planning\n* Perform light data analysis to understand business impact and support decisions\n* Track and communicate progress, risks and dependencies between business and IT\n\n**Your profile**\n\n* 3+ years’ experience as a Business Analyst, Product Analyst or similar role\n* Strong skills in requirements gathering, process mapping and documentation\n* Comfortable working with both business and technical stakeholders\n* Experience with UI testing / UAT and writing user stories or use cases\n* Ability to work with data (e.g. basic SQL/Excel, understanding of KPIs and metrics)\n* Structured, proactive and able to communicate complex topics in a simple way\n* Experience from financial services or a tech-driven environment is an advantage\n\n**We offer**\n\n* A role at the intersection of business and technology in a global investment firm\n* A flat, informal culture with high autonomy and responsibility\n* The opportunity to influence digital solutions used by clients worldwide\n* Learning and development in both business analysis and data\n* An international environment with talented colleagues across functions and locations\n\n**We get curious people invested in the world**\n\nWhen you work at Saxo, you become a Saxonian and part of a purpose-driven organisation, where good ideas are always taken seriously, and where you can make a true impact. We are invested in your development, and you can expect a robust career from day one when you join Saxo – no matter which role you take on.\n\nYou will join 2,500 other ambitious colleagues across 11 countries and become part of an international organisation. Working in Saxo, you will get to meet colleagues from many different cultures and backgrounds, and you shou",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 66,
+        "alignedSkills": [
+          "Business Analysis",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, SQL, tailored for Business Analyst at Saxo Bank.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Saxo Bank's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Saxo Bank Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at Saxo Bank — Ritik Mandal",
+        "body": "Hi Saxo Bank Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-24T02:07:33.557657+00:00",
+      "updatedAt": "2026-12-24T02:07:33.557657+00:00"
+    },
+    {
+      "id": "job_1798078060_0",
+      "title": "Analyst Data Governance & Management",
+      "company": "American Express",
+      "location": "HR, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-24T02:07:33.557657+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=68eca8a1fc0a81d2",
+      "easyApply": false,
+      "description": "**Business Overview:**  \n  \nCredit and Fraud Risk (CFR) team helps drive profitable business growth by reducing the risk of fraud and maintaining industry lowest credit loss rates. It utilizes an array of tools and ever-evolving technology to detect and combat fraud, minimize the disruption of good spending, and provide a world-class customer experience. The team leads efforts that leverage data and digital advancements to improve risk management, enable commerce and drive innovation.A single decision can have many outcomes. And when that decision affects millions of card members and merchants, it needs to be the right one. That is where our Product teams come in. Product teams are the backbone of all financial services operations at American Express—it impacts every aspect of the company. As a part of this team, you will work with the industry’s best talent to create smart and innovative strategies that advance our market share and the way we do business. If you are interested in getting to know all areas of our business and can translate our business needs into remarkable solutions, you should consider a career in Product teams.\n\n  \n\n**Minimum Qualifications:**\n\n* Strong analytical and problem-solving skills\n* 0-3 years of relevant work experience\n* Effective communication and interpersonal skills\n* Ability to solve unstructured problems\n* Ability to work effectively in a team environment.\n* Ability to learn quickly and work independently with complex, unstructured initiatives\n* Ability to challenge the status quo and drive innovation\n* Good Programming and Gen AI skills is preferred. Knowledge of Google cloud, SQL & Python are a plus\n\n  \n\nAt American Express, our culture is built on a 175-year history of innovation, shared values and Leadership Behaviors, and an unwavering commitment to back our customers, communities, and colleagues. From delivering differentiated products to providing world-class customer service, we operate with a strong risk mindset, ensuring we continue to uphold our brand promise of trust, security, and service.\n\nAs part of Team Amex, you’ll experience our powerful backing with comprehensive support for your holistic well-being and many opportunities to learn new skills, develop as a leader, and grow your career. Here, your voice and ideas matter, your work makes an impact, and together, you will help us define the future of American Express.\n\n  \n\nWe back you with benefits that support your holistic well-being so you can be and de",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 66,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Analyst Data Governance & Management at American Express.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to American Express's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "American Express Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Analyst Data Governance & Management at American Express — Ritik Mandal",
+        "body": "Hi American Express Hiring Team,\n\nI saw your recent Analyst Data Governance & Management opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-24T02:07:33.557657+00:00",
+      "updatedAt": "2026-12-24T02:07:33.557657+00:00"
+    },
     {
       "id": "job_1798062322_5",
       "title": "Associate Consultant - Tech Consulting - National - CNS - TC - AI and Data - Gurgaon",
