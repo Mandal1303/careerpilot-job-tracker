@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-24T16:57:25.338391+00:00"
+      "lastRunAt": "2026-12-24T21:50:19.473407+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,166 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798149079_3",
+      "title": "Associate- Customer Success",
+      "company": "Dozee",
+      "location": "Hyderabad, Telangana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-24T21:50:19.473407+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4506160970",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate- Customer Success at Dozee.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Dozee's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Dozee Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate- Customer Success at Dozee — Ritik Mandal",
+        "body": "Hi Dozee Hiring Team,\n\nI saw your recent Associate- Customer Success opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-24T21:50:19.473407+00:00",
+      "updatedAt": "2026-12-24T21:50:19.473407+00:00"
+    },
+    {
+      "id": "job_1798149022_2",
+      "title": "Associate Director (North) - Government Partnerships, Policy Integration & Programme Implementation",
+      "company": "The Apprentice Project",
+      "location": "DL, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-24T21:50:19.473407+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=a7961ad4bb5ea346",
+      "easyApply": false,
+      "description": "**We Want To Change The World. We Believe It Starts With Education.**\n\nIn India, 100 million children from low-income communities grow up without access to the 21st-century skills they need to thrive — from emotional intelligence and digital literacy to everyday money management. This gap leads to a lifetime of limited opportunity, intergenerational poverty, and rising mental health concerns.\n\n**What Are We Doing?**\n\nAt The Apprentice Project (TAP), we're building India's boldest bet on education equity — an AI-powered learning buddy that helps thousands of government school students unlock 21st-century skills. We don't just teach coding or financial literacy — we spark self-confidence, creativity, and lifelong curiosity in children who've been told to \"stay in their lane.\"\n\nWe're not looking for employees. We're looking for co-builders — people who want to create generational change, one student at a time.\n\n**The Opportunity**\n\nWhat if an approach to learning could move beyond individual schools and become part of how India educates an entire generation?\n\nTAP builds 21st-century skills among children through project-based learning, technology, and personalised learning. We aim to reach 10 million children by 2030 by building programmes that can scale through government systems and become sustainable over time. To make this possible, we work with state governments to integrate our approach into education systems and strengthen their ability to deliver better learning outcomes.\n\nWe're looking for a leader who can help embed TAP's approach into state education priorities, policies, and programmes — and enable its transition into a government-led initiative across North India.\n\n**About The Role**\n\nLocation: North India, with travel across assigned states\n\nCompensation: ₹22 LPA onwards, based on experience and fit\n\nReports to: Director, Government Partnerships\n\nType: Full-time\n\n**What You'll Do**\n\n**Integrate TAP into State Priorities & Policies**\n\n* Build relationships with senior state-level decision-makers — including Principal Secretaries, Directors, and key education officials — to identify opportunities to integrate TAP into state education priorities.\n* Work with government departments as a strategic thought partner to shape solutions that address state priorities and strengthen 21st-century skills among children.\n* Drive the transition from partnership discussions to formal adoption, with a clear pathway for TAP's approach to become part of state progr",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Director (North) - Government Partnerships, Policy Integration & Programme Implementation at The Apprentice Project.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to The Apprentice Project's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "hr@theapprenticeproject.org",
+        "hiringManagerName": "The Apprentice Project Hiring Team",
+        "hiringManagerTitle": "The Apprentice Project Recruiting",
+        "emailSource": "Found in job description",
+        "subject": "Associate Director (North) - Government Partnerships, Policy Integration & Programme Implementation at The Apprentice Project — Ritik Mandal",
+        "body": "Hi The Apprentice Project Hiring Team,\n\nI saw your recent Associate Director (North) - Government Partnerships, Policy Integration & Programme Implementation opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-24T21:50:19.473407+00:00",
+      "updatedAt": "2026-12-24T21:50:19.473407+00:00"
+    },
+    {
+      "id": "job_1798149022_1",
+      "title": "Manager - Administration & Operations",
+      "company": "Abj Associates",
+      "location": "KL, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-24T21:50:19.473407+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=956ae3b712da310d",
+      "easyApply": false,
+      "description": "Job Title: Manager – Administration & Operations\n\n**Location:** Kochi, Kerala  \n**Salary:** ₹45,000 – ₹50,000 per month (Based on current CTC and experience)  \n**Experience:** Minimum 10 Years  \n**Qualification:** Graduate / Postgraduate  \n**Joining:** Immediate Joiners Preferred\n\nJob Overview\n\nWe are looking for a highly competent, proactive and result-oriented **Manager – Administration & Operations** to oversee and coordinate the overall administrative and operational functions of our corporate office.\n\nThe ideal candidate should possess strong leadership abilities, excellent communication skills, a commanding personality and the confidence to manage multiple departments effectively. The candidate will be responsible for ensuring smooth day-to-day corporate office operations, maintaining departmental coordination, enforcing operational discipline and ensuring timely execution of management directives.\n\nThe position requires a decisive, smart and action-oriented professional capable of taking ownership, handling responsibilities independently and reporting directly to the CEO / General Manager.\n\nKey Responsibilities\n\n**1. Administration & Corporate Office Management**\n\n* Oversee and manage the entire day-to-day administrative functions of the corporate office.\n* Ensure smooth functioning of all departments through effective coordination and supervision.\n* Establish and maintain administrative procedures, policies and operational discipline.\n* Monitor office infrastructure, facilities, resources and general administrative requirements.\n* Ensure that all office activities are carried out efficiently and within defined timelines.\n\n**2. Departmental Coordination & Operations**\n\n* Coordinate with all departmental heads and employees to ensure smooth business operations.\n* Monitor departmental activities, work progress and pending assignments.\n* Ensure timely execution of tasks assigned by the CEO / GM.\n* Identify operational gaps, resolve coordination issues and implement corrective measures.\n* Follow up on departmental deliverables and ensure accountability at every level.\n\n**3. Leadership & Team Management**\n\n* Demonstrate strong leadership and the ability to command, guide and supervise employees.\n* Maintain professional discipline, punctuality and accountability across departments.\n* Handle internal coordination issues and employee-related administrative matters.\n* Take proactive decisions and ensure that responsibilities are executed without unnecessary ",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Manager - Administration & Operations at Abj Associates.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Abj Associates's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Abj Associates Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Manager - Administration & Operations at Abj Associates — Ritik Mandal",
+        "body": "Hi Abj Associates Hiring Team,\n\nI saw your recent Manager - Administration & Operations opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-24T21:50:19.473407+00:00",
+      "updatedAt": "2026-12-24T21:50:19.473407+00:00"
+    },
+    {
+      "id": "job_1798149020_0",
+      "title": "Business Intelligence Analyst – Brokerage Operations",
+      "company": "au money group",
+      "location": "Remote, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-24T21:50:19.473407+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=11fec96ca4cce3a1",
+      "easyApply": false,
+      "description": "AU Money Group is hiring a Business Intelligence Analyst – Brokerage Operations to work full-time from India supporting our Australian brokers and customers.\n\nWhat you will own\n\nDevelop owner dashboards showing lead sources, allocation delays, broker workload, application stages and settlement conversion. Define consistent metrics, check data quality and investigate bottlenecks with team leaders. Provide a concise weekly report with recommended actions.\n\nHow we measure success\n\nReconcile dashboards to source records and identify changes in processing times and conversion.\n\nExperience required\n\nAt least three years of hands-on experience in Australian finance brokerage data analytics. You must have performed comparable work for an Australian finance brokerage specialising in asset finance or personal loans and be ready to manage it independently. You should be able to explain your decisions in clear English and show measurable results from previous work.\n\nWorking arrangements\n\nRemote within India, with reliable internet, a private workspace and availability for Melbourne working hours. Please apply with a CV and use only anonymised examples in your answers.\n\nApplication Question(s):\n\n* 1. Which Australian finance brokerage specialising in asset finance or personal loans have you supported, for how long and in what capacity? 2. Which responsibilities did you handle independently?\n* 3. Which SQL, BI and finance CRM tools have you used? Describe a dashboard you built and the decision it supported.\n* 4. One broker appears to have twice the conversion rate of everyone else. What would you check before reporting that result?\n* 5. Give one anonymised example of a result you achieved. What changed, over what period and how did you measure it?\n* 6. What is your current employment status and, if comfortable sharing, current monthly pay? What monthly salary do you expect in INR? 7. Can you work full-time remotely from India during Melbourne hours? State your availability, notice period and earliest start date.\n\nExperience:\n\n* Australian finance brokerage data analytics: 3 years (Required)\n\nWork Location: Remote",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 66,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Business Intelligence Analyst – Brokerage Operations at au money group.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to au money group's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "info@aumoneygroup.com",
+        "hiringManagerName": "au money group Hiring Team",
+        "hiringManagerTitle": "au money group Recruiting",
+        "emailSource": "Public company site (https://aumoneygroup.com/contact)",
+        "subject": "Business Intelligence Analyst – Brokerage Operations at au money group — Ritik Mandal",
+        "body": "Hi au money group Hiring Team,\n\nI saw your recent Business Intelligence Analyst – Brokerage Operations opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-24T21:50:19.473407+00:00",
+      "updatedAt": "2026-12-24T21:50:19.473407+00:00"
+    },
     {
       "id": "job_1798131464_8",
       "title": "Executive - Demand Planning Professional",
