@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-25T09:44:39.697169+00:00"
+      "lastRunAt": "2026-12-25T16:57:55.796979+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,492 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798217917_11",
+      "title": "Market Director of Revenue Management",
+      "company": "Marriott International",
+      "location": "Goa, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-25T16:57:55.796979+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4506301271",
+      "easyApply": false,
+      "description": "Market Director of Revenue Management at Marriott International",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Market Director of Revenue Management at Marriott International.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Marriott International's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Marriott International Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Market Director of Revenue Management at Marriott International — Ritik Mandal",
+        "body": "Hi Marriott International Hiring Team,\n\nI saw your recent Market Director of Revenue Management opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-25T16:57:55.796979+00:00",
+      "updatedAt": "2026-12-25T16:57:55.796979+00:00"
+    },
+    {
+      "id": "job_1798217912_10",
+      "title": "Salesforce Life Science Cloud- Senior Associate",
+      "company": "PwC Acceleration Center India",
+      "location": "Bengaluru East, Karnataka, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-25T16:57:55.796979+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4495716281",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Salesforce Life Science Cloud- Senior Associate at PwC Acceleration Center India.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to PwC Acceleration Center India's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "PwC Acceleration Center India Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Salesforce Life Science Cloud- Senior Associate at PwC Acceleration Center India — Ritik Mandal",
+        "body": "Hi PwC Acceleration Center India Hiring Team,\n\nI saw your recent Salesforce Life Science Cloud- Senior Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-25T16:57:55.796979+00:00",
+      "updatedAt": "2026-12-25T16:57:55.796979+00:00"
+    },
+    {
+      "id": "job_1798217911_9",
+      "title": "Client Solutions Associate",
+      "company": "PrismHR",
+      "location": "Noida, Uttar Pradesh, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-25T16:57:55.796979+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4446197966",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Client Solutions Associate at PrismHR.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to PrismHR's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "PrismHR Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Client Solutions Associate at PrismHR — Ritik Mandal",
+        "body": "Hi PrismHR Hiring Team,\n\nI saw your recent Client Solutions Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-25T16:57:55.796979+00:00",
+      "updatedAt": "2026-12-25T16:57:55.796979+00:00"
+    },
+    {
+      "id": "job_1798217905_8",
+      "title": "Senior Associate - HR Implementation",
+      "company": "PwC Acceleration Center India",
+      "location": "Gurugram, Haryana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-25T16:57:55.796979+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4495700925",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Senior Associate - HR Implementation at PwC Acceleration Center India.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to PwC Acceleration Center India's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "PwC Acceleration Center India Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Senior Associate - HR Implementation at PwC Acceleration Center India — Ritik Mandal",
+        "body": "Hi PwC Acceleration Center India Hiring Team,\n\nI saw your recent Senior Associate - HR Implementation opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-25T16:57:55.796979+00:00",
+      "updatedAt": "2026-12-25T16:57:55.796979+00:00"
+    },
+    {
+      "id": "job_1798217904_7",
+      "title": "Manager HR & Operations",
+      "company": "WeWinC",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-25T16:57:55.796979+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=666d01c13ae3b3b6",
+      "easyApply": false,
+      "description": "**Associate Manager – HR Operations**\n\n**Location:** Nashik, Maharashtra  \n**Experience:** 6–10 years  \n**Industry:** IT / ITeS / US Healthcare / KPO  \n**Department:** Human Resources  \n**Employment Type:** Full-time, Permanent\n\n**Job Summary**\n\nWe are hiring an experienced Associate Manager – HR Operations for an established US healthcare technology and services organisation.\n\nThe ideal candidate should have strong hands-on experience in payroll management, statutory compliance, HRMS, employee data management, HR audits and process improvement, along with experience leading or mentoring an HR operations team.\n\n**Key Responsibilities**\n\n* Manage and ensure accurate and timely monthly payroll processing.\n* Ensure compliance with Indian labour laws, Shops and Establishments Act, PF, ESIC, POSH and other applicable statutory regulations.\n* Manage employee records and maintain data accuracy across HRMS platforms.\n* Administer employee medical insurance enrolments, renewals and claims coordination.\n* Lead and coordinate internal and external HR audits, ensuring timely closure of audit observations.\n* Develop, review and implement HR Standard Operating Procedures (SOPs).\n* Prepare HR dashboards, MIS reports and workforce analytics for management.\n* Drive HR process improvements, operational efficiency and compliance automation.\n* Supervise, mentor and guide HR operations team members.\n* Ensure consistent implementation of HR policies and procedures.\n\n**Required Qualifications and Experience**\n\n* 6–10 years of hands-on experience in HR Operations.\n* Strong expertise in end-to-end payroll management and statutory compliance.\n* In-depth knowledge of Indian labour laws and employment regulations.\n* Experience handling internal and external HR audits.\n* Proficiency in HRMS platforms, advanced Excel and HR reporting.\n* Experience in employee records management and HR documentation.\n* Strong numerical, analytical and problem-solving skills.\n* Experience leading or mentoring a small HR team.\n* Excellent communication and interpersonal skills.\n* Ability to manage multiple priorities with strong attention to detail.\n* Prior experience in the IT/ITeS industry.\n\n**Educational Qualifications**\n\n* Bachelor's degree in any discipline – mandatory.\n* MBA/PGDM in Human Resources or equivalent qualification – preferred.\n\nPay: ₹800,000.00 - ₹1,000,000.00 per year\n\nApplication Question(s):\n\n* How many years of experience do you have in HR Operations?\n* Do you have hands-on experienc",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "HRMS"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in HRMS, tailored for Manager HR & Operations at WeWinC.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to WeWinC's requirements.",
+          "Highlighted hands-on delivery in HRMS through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "WeWinC Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Manager HR & Operations at WeWinC — Ritik Mandal",
+        "body": "Hi WeWinC Hiring Team,\n\nI saw your recent Manager HR & Operations opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (HRMS), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-25T16:57:55.796979+00:00",
+      "updatedAt": "2026-12-25T16:57:55.796979+00:00"
+    },
+    {
+      "id": "job_1798217902_6",
+      "title": "Associate Service Delivery Manager - HyperCare",
+      "company": "CrucialLogics inc.",
+      "location": "Remote, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-25T16:57:55.796979+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=74f927724ef8a72c",
+      "easyApply": false,
+      "description": "**About CrucialLogics Inc.**\n\n**We secure your business using native Microsoft technologies you already own.**\n--------------------------------------------------------------------------------\n\nWe apply our **Consulting with a Conscience****TM** approach in our security philosophy.\n\n* Security should be simple, easy to manage and scalable\n* Security does not require a large investment in various point solutions\n* Security is easily achieved by properly configuring technologies you already are paying for\n* Reduce your attack footprint by reducing overall infrastructure\n\nYou will never stop bad actors from targeting you. The goal in security is to put defences in place to detect the attempt before the breach.\n\n**About the Role**\n==================\n\nCrucialLogics is seeking an Associate Service Delivery Manager to lead the operational governance, customer experience and continuous improvement of our managed IT services engagements. This role coordinates technical teams, oversees contractual service commitments, manages escalations and service reviews, and ensures that transition, maintenance, remediation and improvement programs are delivered with clear accountability. The successful candidate combines strong IT service management discipline with practical knowledge of Microsoft cloud and hybrid infrastructure.\n\nAt CrucialLogics, we practice our “Consulting with a Conscience™” philosophy: understanding our clients’ needs, being transparent in everything we do, and always doing the right thing for our clients and employees.\n\n**Key Responsibilities**\n========================\n\n**Managed Services Operations & ITSM Governance**\n-------------------------------------------------\n\n* Oversee day-to-day service delivery across Tier 1, Tier 2 and Tier 3 support teams, ensuring clear ticket ownership, prioritization and escalation.\n* Monitor service queues, SLA performance, aged or idle tickets, customer communications and resolution quality; intervene early to prevent delays.\n* Conduct regular ITSM ticket-quality audits covering resolution notes, time entries, customer contacts, contracts, categories and assignment accuracy.\n* Apply consistent incident, problem, change, service request and knowledge management practices; maintain SOPs and operational runbooks.\n\n**Customer Governance & Service Reviews**\n-----------------------------------------\n\n* Act as a primary operational stakeholder for assigned customers and coordinate timely responses to concerns and escalations.\n*",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Service Delivery Manager - HyperCare at CrucialLogics inc..",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to CrucialLogics inc.'s requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "CrucialLogics inc. Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate Service Delivery Manager - HyperCare at CrucialLogics inc. — Ritik Mandal",
+        "body": "Hi CrucialLogics inc. Hiring Team,\n\nI saw your recent Associate Service Delivery Manager - HyperCare opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-25T16:57:55.796979+00:00",
+      "updatedAt": "2026-12-25T16:57:55.796979+00:00"
+    },
+    {
+      "id": "job_1798217897_5",
+      "title": "Associate Director - Development",
+      "company": "Ivory Owl Consultants",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-25T16:57:55.796979+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=f9c3c3456b09e397",
+      "easyApply": false,
+      "description": "Fundraising is currently led by the Founder, supported by a small back-office team.\n\nThey are looking for someone to work closely with the Founder to strengthen, expand and eventually lead the Development function.\n\nThe role will also include a smaller Founder’s Office component, involving selected institutional and strategic priorities, providing the Associate Director with wider exposure to institutional leadership and development.\n\n**Key responsibilities :**\n\n**Fundraising and Development**\n\n* Develop and implement fundraising strategy and annual targets.\n* Manage and prioritize the existing donor and prospect portfolio.\n* Research prospective donors, philanthropic interests and routes to engagement.\n* Cultivate relationships, make funding asks and negotiate commitments.\n* Independently identify, develop and convert new funding relationships.\n* Develop cases for support, proposals, presentations and fundraising communications.\n* Manage donor stewardship, reporting and renewals.\n* Develop individual giving, fundraising campaigns and new fundraising channels.\n* Establish and maintain effective fundraising systems, CRM and revenue forecasting.\n* Coordinate with Finance, Communications and programe teams.\n* Build and eventually lead the Development team.\n\n**Founder’s Office**\n\n* Work with the Founder on selected institutional and strategic priorities.\n* Undertake research and prepare material to support decision-making.\n* Coordinate and track the implementation of agreed initiatives.\n* Help bring structure, prioritization and follow-through to the Founder’s work.\n\n**Career trajectory and long-term opportunity**\n\nWe are looking for someone who wants to make a long-term commitment to the Organization and grow into a senior leadership position within the institution.\n\n**Year 1**\n\nWork closely with the Founder to understand the existing donor landscape, establish effective fundraising systems, take increasing responsibility for donor relationships, and independently develop new sources of funding.\n\n**Years 2–3**\n\nProgressively assume leadership of fundraising strategy, major donor relationships, annual targets and the Development team, with the Founder focusing primarily on strategic relationships, transformational asks, institutional partnerships and opening new networks.\n\nOver this period, we would like the Associate Director to grow into the **Director of Development**, capable of leading a fundraising function of ₹10 crore annually and beyond.\n\n**Candidate ",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Director - Development at Ivory Owl Consultants.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Ivory Owl Consultants's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Ivory Owl Consultants Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate Director - Development at Ivory Owl Consultants — Ritik Mandal",
+        "body": "Hi Ivory Owl Consultants Hiring Team,\n\nI saw your recent Associate Director - Development opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-25T16:57:55.796979+00:00",
+      "updatedAt": "2026-12-25T16:57:55.796979+00:00"
+    },
+    {
+      "id": "job_1798217896_4",
+      "title": "Freelance HR Associate",
+      "company": "AlfaLabs Technologies",
+      "location": "Remote, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-25T16:57:55.796979+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=be76d1090c5e2120",
+      "easyApply": false,
+      "description": "Roles & Responsibilities\n\n* Handle end-to-end recruitment for IT and non-IT positions.\n* Source, screen and shortlist suitable candidates.\n* Coordinate interviews and follow up with candidates and clients.\n* Prepare HR documents, offer letters, appointment letters and employee policies.\n* Manage employee onboarding and exit formalities.\n* Assist with payroll processing, attendance and leave management.\n* Support HR documentation, compliance and policy implementation.\n* Assist clients with HR setup and process development.\n* Support employee engagement, performance management and other HR activities.\n* Ensure timely completion and delivery of assigned projects.\n\nEligibility & Requirements\n\n* 2–5 years of experience in HR.\n* Good knowledge of HR operations and recruitment.\n* Understanding of HR documentation and employee lifecycle management.\n* Excellent communication and coordination skills.\n* Ability to work independently and manage multiple assignments.\n* Good organisational and time-management skills.\n* Access to a laptop, internet connection and a suitable work-from-home setup.\n\nWork & Compensation Structure\n\n* 100% remote working opportunity.\n* Flexible working hours based on project requirements.\n* No fixed salary or monthly remuneration.\n* Compensation will be strictly project-based.\n* Project fees will be mutually agreed upon before the assignment begins.\n* Payment will be made as per the agreed project terms and milestones.\n* Opportunity to work on multiple client assignments based on availability and performance.\n\nWho Should Apply?\n\n* HR professionals looking for freelance assignments.\n* Experienced HR executives seeking part-time work.\n* Independent HR consultants.\n* Professionals looking for flexible, work-from-home opportunities.\n\nPay: ₹5,000.00 - ₹35,000.00 per month\n\nWork Location: Remote",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Freelance HR Associate at AlfaLabs Technologies.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to AlfaLabs Technologies's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "AlfaLabs Technologies Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Freelance HR Associate at AlfaLabs Technologies — Ritik Mandal",
+        "body": "Hi AlfaLabs Technologies Hiring Team,\n\nI saw your recent Freelance HR Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-25T16:57:55.796979+00:00",
+      "updatedAt": "2026-12-25T16:57:55.796979+00:00"
+    },
+    {
+      "id": "job_1798217892_3",
+      "title": "Business Data Analyst",
+      "company": "Fragomen",
+      "location": "KL, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-25T16:57:55.796979+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=158a0f82e0e117bb",
+      "easyApply": false,
+      "description": "**Job Description**\n\n*All offers and/or employment contracts are contingent upon the successful completion of the Firm’s pre-employment screening process. This process may include verifying the candidate’s identity, confirming legal authorization to work in the offered position’s location, and conducting a comprehensive background check, where permitted by local regulations. We use limited AI‑assisted tools for administrative screening purposes only - never for decision‑making. All hiring decisions are made by people. Applicants may have rights to information and explanations regarding the use of such tools, or request human review, as required by applicable regional laws.*",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Data Analyst at Fragomen.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Fragomen's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Fragomen Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Data Analyst at Fragomen — Ritik Mandal",
+        "body": "Hi Fragomen Hiring Team,\n\nI saw your recent Business Data Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-25T16:57:55.796979+00:00",
+      "updatedAt": "2026-12-25T16:57:55.796979+00:00"
+    },
+    {
+      "id": "job_1798217888_2",
+      "title": "Consultant | Business Analyst | Bengaluru | Engineering | Platform Development & Integration",
+      "company": "Deloitte",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-25T16:57:55.796979+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=b088ebab91d1109b",
+      "easyApply": false,
+      "description": "**Consultant | Business Analyst | Bengaluru | Engineering | Platform Development & Integration**\n  \n• **Job requisition ID** : 120289\n  \n• **Location**: Bengaluru\n  \n• **Entity**: Deloitte Touche Tohmatsu India LLP\n\n### **Technology-focused professional with 8 years of experience in enterprise process operations, requirements coordination,** **HR systems, workflow digitization and cross-functional delivery. B.Tech graduate transitioning toward ASP.NET Core /** **.NET development. Brings experience translating business needs into process requirements, supporting digital workflows,** **reporting and stakeholder collaboration. The project section below presents .NET-oriented reference solution designs** **based on supplied project briefs; implementation experience and technology proficiency require confirmation.** **TARGET TECHNICAL STACK AND SOLUTION FOCUS** **Backend: C#, ASP.NET Core, ASP.NET Core Web API, REST APIs, Entity Framework Core, LINQ, dependency injection, JWT /** **role-based authorization. Data: SQL Server, T-SQL, database modeling. Frontend: HTML5, CSS3, JavaScript, Bootstrap,** **Angular / React integration. Engineering: Git, Azure DevOps / Jira, Agile Scrum, unit testing, CI/CD, Azure App Service.** **Integration: SharePoint, document processing, AI-assisted data extraction, accessibility and analytics**\n\n* **Education**\n  -------------\n\n  + Bachelor's or Master's degree in any discipline.\n  + Educational background in Chemical Engineering, Petroleum Engineering, Computer Science, Information Technology, or related fields will be an added advantage.",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "SQL",
+          "JavaScript",
+          "ATS"
+        ],
+        "missingKeywords": [
+          "Jira",
+          "UAT",
+          "API",
+          "Agile",
+          "Scrum"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, JavaScript, ATS, tailored for Consultant | Business Analyst | Bengaluru | Engineering | Platform Development & Integration at Deloitte.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Deloitte's requirements.",
+          "Highlighted hands-on delivery in SQL, JavaScript, ATS through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Deloitte Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Consultant | Business Analyst | Bengaluru | Engineering | Platform Development & Integration at Deloitte — Ritik Mandal",
+        "body": "Hi Deloitte Hiring Team,\n\nI saw your recent Consultant | Business Analyst | Bengaluru | Engineering | Platform Development & Integration opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL, JavaScript, ATS), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-25T16:57:55.796979+00:00",
+      "updatedAt": "2026-12-25T16:57:55.796979+00:00"
+    },
+    {
+      "id": "job_1798217880_1",
+      "title": "Data Analyst Intern",
+      "company": "VOY",
+      "location": "DL, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-25T16:57:55.796979+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=f0ce8f739c70f6d1",
+      "easyApply": false,
+      "description": "Voy is a healthcare platform led by clinicians. We support people managing long-term health conditions with treatment plans backed by real evidence.  \n  \nFounded in 2018, we started as MANUAL, focusing on hair loss, weight loss and men's health. As we grew, we realised we could help more people. In 2025, we became Voy and expanded into more areas of health, including female hair loss, testosterone, menopause, dermatology and diagnostics with Do Health.  \n  \nToday, Voy has around 750,000 active customers and has treated more than 2 million people since we began. We work across the UK, Germany, Brazil and India to make a new future of healthcare a reality. We're approaching $1bn in ARR and have grown more than 100% year on year, every year since inception. At Voy, we let the evidence do the talking. In a published study of over 100,000 people, those who reached 12 months in the Voy programme and stayed engaged lost up to 24% of their body weight.  \n  \nOur vision is simple: to make 100 years of healthy living within reach for everybody. Our mission is to bring quality care to everyone, at scale.\n\n**Role Overview**  \nThe Data Analyst Intern role offers an opportunity to work with the data team of Voy India (formerly EarlyFit) and turn data into the decisions that help us scale. This role needs a high-ownership analyst with a curious mind and a builder mindset. You will be thrown at many business questions over your time here, some that need a quick query and some that take weeks of focused digging across acquisition, member experience, clinical outcomes, and operations. You take the question head on: find the right data, clean it, analyse it, tell us what the numbers say and what you would bet on, and then build the dashboards so the team can keep tracking it.  \nFor example, if member retention is where you land, you would work across Product, Operations, Clinical, and Customer Support teams to understand why members drop off, and own the metrics and dashboards that show whether the fixes are working.\n\n**What you'll be doing ?**\n\n* Pull, clean, and analyse data from multiple sources using SQL, Excel or Google Sheets, and Python\n* Build and maintain dashboards and reports for Growth, Product, Operations, and Clinical teams\n* Track key metrics across the member journey, from first click to retention and outcomes\n* Dig into questions such as why members drop off or which channels bring the best members, and share clear insights\n* Support A/B tests and experiments",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Data Analyst Intern at VOY.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to VOY's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "VOY Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Data Analyst Intern at VOY — Ritik Mandal",
+        "body": "Hi VOY Hiring Team,\n\nI saw your recent Data Analyst Intern opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-25T16:57:55.796979+00:00",
+      "updatedAt": "2026-12-25T16:57:55.796979+00:00"
+    },
+    {
+      "id": "job_1798217877_0",
+      "title": "Business Analyst",
+      "company": "Accument tech pvt ltd",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-25T16:57:55.796979+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=6e51a6ee23718685",
+      "easyApply": false,
+      "description": "\"Namma company 8 companies-kooda tie-up-la irukku. Andha companies-oda teams-kooda coordinate panni monthly sales performance analyse pannuven. Sales value, team performance and business growth monitor panni month-end report submit pannuven. Idhu dhaan ennoda role.\"\n\nPay: From ₹32,000.00 per month\n\nBenefits:\n\n* Food provided\n* Work from home\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst at Accument tech pvt ltd.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Accument tech pvt ltd's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Accument tech pvt ltd Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at Accument tech pvt ltd — Ritik Mandal",
+        "body": "Hi Accument tech pvt ltd Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-25T16:57:55.796979+00:00",
+      "updatedAt": "2026-12-25T16:57:55.796979+00:00"
+    },
     {
       "id": "job_1798191907_7",
       "title": "Associate - Accounts Payable (Fixed Term)",
