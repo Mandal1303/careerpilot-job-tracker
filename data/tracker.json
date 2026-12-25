@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-25T02:01:59.745090+00:00"
+      "lastRunAt": "2026-12-25T09:44:39.697169+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,330 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798191907_7",
+      "title": "Associate - Accounts Payable (Fixed Term)",
+      "company": "LSEG (London Stock Exchange Group)",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-25T09:44:39.697169+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=840de044efe8817c",
+      "easyApply": false,
+      "description": "**9 Months Fixed Term Contract**\n\n**Role Profile**\n\n  \n\nThe selected candidate for this role is responsible for supporting the group through the Accounts Payable activities such as processing invoices, expenses, and supplier payments daily. The role will also support reporting and follow up across group users to ensure group wide compliance with associated process, procedures, and operational controls.\n\n  \n\n**Key Responsibilities**\n\n  \n\n**The selected candidate will have ownership for:**\n\n* Review and process all invoices with appropriate documentation and Purchase Order.\n* Audit and validate Employee Expense claims.\n* Reconcile vendor statements, research, and accurate the required discrepancies.\n* Accounts payable related queries via Email and Calls.\n* Assist in month end closing and reporting.\n* Work in accordance with the payment process outlined by the Accounts Payable manager.\n* Support wider finance teams where volumes are high/resolution complex to ensure group critical metric targets and management reporting timelines are met.\n* Ad hoc reporting and requests from Group and/or local finance as the need arises.\n  \n\n  \n\n**Candidate Profile**\n\n  \n\n**The ideal candidate should possess the following:**\n\n* Finance degree or a professional qualification at the foundation level.\n* Minimum of 1 year accounting experience with a proven track record in Accounts payable and accounts receivable teams in a large organisation.\n* Understanding of accounting concepts and principles and reporting to tight deadlines.\n* Knowledge and experience of reconciliation processes and implementation of financial controls in operations\n* Excellent knowledge of Microsoft Office Packages. Specially in Excel.\n* Excellent interpersonal skills in oral & written English, ability to articulate and develop ideas to respond clearly and concisely to various audiences who are internal and external.\n* Asserts own ideas credibly and persuades others through gaining support and dedication.\n* Shows willingness to learn new methods, procedures or techniques resulting from departmental change.\n* Accuracy and outstanding attention to detail.\n* Drive SLA performance and efficiency.\n* Ability to effectively prioritize, plan and complete tasks by making timely decisions.\n* Ability to work according to UK work hours.\n* Experience in Oracle System ERP would be an advantage.\n  \n\n  \n\n**ABOUT US:**\n\nLSEG (London Stock Exchange Group) is more than a diversified global financial markets infrastructure and",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "API",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate - Accounts Payable (Fixed Term) at LSEG (London Stock Exchange Group).",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to LSEG (London Stock Exchange Group)'s requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "LSEG (London Stock Exchange Group) Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate - Accounts Payable (Fixed Term) at LSEG (London Stock Exchange Group) — Ritik Mandal",
+        "body": "Hi LSEG (London Stock Exchange Group) Hiring Team,\n\nI saw your recent Associate - Accounts Payable (Fixed Term) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-25T09:44:39.697169+00:00",
+      "updatedAt": "2026-12-25T09:44:39.697169+00:00"
+    },
+    {
+      "id": "job_1798191906_6",
+      "title": "Business Analyst",
+      "company": "Infosys",
+      "location": "Bengaluru East, Karnataka, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-25T09:44:39.697169+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4505226212",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst at Infosys.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Infosys's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Infosys Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at Infosys — Ritik Mandal",
+        "body": "Hi Infosys Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-25T09:44:39.697169+00:00",
+      "updatedAt": "2026-12-25T09:44:39.697169+00:00"
+    },
+    {
+      "id": "job_1798191898_5",
+      "title": "Business Analyst",
+      "company": "IntouchCX",
+      "location": "Hyderabad, Telangana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-25T09:44:39.697169+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504994204",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst at IntouchCX.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to IntouchCX's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "IntouchCX Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at IntouchCX — Ritik Mandal",
+        "body": "Hi IntouchCX Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-25T09:44:39.697169+00:00",
+      "updatedAt": "2026-12-25T09:44:39.697169+00:00"
+    },
+    {
+      "id": "job_1798191896_4",
+      "title": "Business Analyst",
+      "company": "IntouchCX",
+      "location": "Bengaluru, Karnataka, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-25T09:44:39.697169+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504979915",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst at IntouchCX.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to IntouchCX's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "IntouchCX Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at IntouchCX — Ritik Mandal",
+        "body": "Hi IntouchCX Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-25T09:44:39.697169+00:00",
+      "updatedAt": "2026-12-25T09:44:39.697169+00:00"
+    },
+    {
+      "id": "job_1798191894_3",
+      "title": "Consulting Manager",
+      "company": "Cognizant",
+      "location": "Chennai, Tamil Nadu, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-25T09:44:39.697169+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4505216668",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Consulting Manager at Cognizant.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Cognizant's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Cognizant Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Consulting Manager at Cognizant — Ritik Mandal",
+        "body": "Hi Cognizant Hiring Team,\n\nI saw your recent Consulting Manager opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-25T09:44:39.697169+00:00",
+      "updatedAt": "2026-12-25T09:44:39.697169+00:00"
+    },
+    {
+      "id": "job_1798191889_2",
+      "title": "Business Analyst of Education Institute",
+      "company": "AROWN PRIVATE LTD",
+      "location": "KL, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-25T09:44:39.697169+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=8043bb08820df8a6",
+      "easyApply": false,
+      "description": "Business analyst to improve visibility of arown academy brand\n\nPay: ₹25,000.00 - ₹35,000.00 per month\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst of Education Institute at AROWN PRIVATE LTD.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to AROWN PRIVATE LTD's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "AROWN PRIVATE LTD Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst of Education Institute at AROWN PRIVATE LTD — Ritik Mandal",
+        "body": "Hi AROWN PRIVATE LTD Hiring Team,\n\nI saw your recent Business Analyst of Education Institute opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-25T09:44:39.697169+00:00",
+      "updatedAt": "2026-12-25T09:44:39.697169+00:00"
+    },
+    {
+      "id": "job_1798191887_1",
+      "title": "Business Analyst",
+      "company": "Arihant Publications (I) Ltd.",
+      "location": "UP, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-25T09:44:39.697169+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=bc605ee5afe46098",
+      "easyApply": false,
+      "description": "**Key Responsibilities:**\n\n1. Prepare and maintain daily, weekly, and monthly MIS reports.  \n2. Collect, organize, validate, and analyze business data.  \n3. Develop Excel dashboards, reports, and data trackers.  \n4. Monitor business performance and identify key trends and gaps.  \n5. Generate management reports and actionable insights.  \n6. Maintain and update databases and reporting systems.  \n7. Automate repetitive reporting tasks wherever possible.  \n8. Coordinate with different departments to collect and verify data.  \n9. Support management in data-driven decision-making.  \n10. Ensure accuracy and timely submission of all MIS reports.  \n11. Analyze KPIs and prepare performance summaries.  \n12. Assist in ad-hoc data analysis and business requirements.\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst at Arihant Publications (I) Ltd..",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Arihant Publications (I) Ltd.'s requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Arihant Publications (I) Ltd. Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at Arihant Publications (I) Ltd. — Ritik Mandal",
+        "body": "Hi Arihant Publications (I) Ltd. Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-25T09:44:39.697169+00:00",
+      "updatedAt": "2026-12-25T09:44:39.697169+00:00"
+    },
+    {
+      "id": "job_1798191886_0",
+      "title": "Business Analyst",
+      "company": "Bazaarmoney",
+      "location": "HR, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-25T09:44:39.697169+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=5fd613eecae4cb41",
+      "easyApply": false,
+      "description": "**Job Title:** Finance / Business Analysis / Financial Research / Business Development Executive\n\n**Company:** BazaarMoney (A Unit of Bridge Capital Credit and Investment Pvt. Ltd.)\n\n**Location:** Gurugram, Haryana (Work From Office)\n\n**Job Type:** Full-Time\n\n**Salary:** ₹2,00,000 – ₹4,00,000 per year\n\n**About Us:** BazaarMoney is a financial advisory and fundraising firm providing comprehensive financial solutions to startups, SMEs, and mid-sized corporates. We operate through an extensive network of 600+ banks, NBFCs, financial institutions, HNIs, Angel Investors, VCs, and AIFs, and have proudly supported over 5,500+ clients.\n\n**Who We Are Looking For:** We are seeking motivated, detail-oriented, and ambitious candidates who are interested in building a career across the following areas:\n\n* Finance\n* Business Analysis\n* Financial Research\n* Business Development\n\n**Job Details:**\n\n* **Work Mode:** Full-time, Work From Office\n* **Location:** Gurugram\n* **Compensation:** ₹2 LPA – ₹4 LPA (based on interview and profile)\n\n**How to Apply:** Interested candidates must fill out our official 2026 Job Application Form using the link below:\n\nhttps://docs.google.com/forms/d/e/1FAIpQLScHGayHyVm8KSaYXh59cHA22qtbofxPEHbIo2y4jt8V9bfwWw/viewform?usp=sharing&ouid=101662657933653947441\n\nPay: ₹422,000.00 - ₹1,550,000.00 per year\n\nBenefits:\n\n* Paid sick time\n* Paid time off\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [
+          "API"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for Business Analyst at Bazaarmoney.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Bazaarmoney's requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Bazaarmoney Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at Bazaarmoney — Ritik Mandal",
+        "body": "Hi Bazaarmoney Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-25T09:44:39.697169+00:00",
+      "updatedAt": "2026-12-25T09:44:39.697169+00:00"
+    },
     {
       "id": "job_1798164131_1",
       "title": "Associate Consultant",
