@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-24T21:50:19.473407+00:00"
+      "lastRunAt": "2026-12-25T02:01:59.745090+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,85 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798164131_1",
+      "title": "Associate Consultant",
+      "company": "Infosys",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-25T02:01:59.745090+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=aa03e8e9eb4740aa",
+      "easyApply": false,
+      "description": "**Key Responsibilities:**\n-------------------------\n\n  \n\n* Job Responsibilities\n* Analyze the requirements by demonstrating strong process solution product knowledge understanding of the business IT scenario understanding of constraints in implementation and technology\n* Follow the steps for deployment as envisaged in the project plan foresee possible cutover issues and plan for them proactively\n* Resolve simple common issues with speed and accuracy understand issue and analyze root cause through direct customer interaction\n* Participate in client discussions to understand customer problems articulate to stakeholders identify solution bringing the best industry and company practiceTest Execution Utilizing automation or any other test tool to execute the test cases while identifying defects raising and clarifying it\n* Conduct requirements workshops understand the AS IS processes Current System Study and identify high level process system changes\n* Arrive at possible solution alternatives that factor in gap resolution impact on related functional areas acceptability of the solution to the user community technical feasibility and efficiency\n\n  \n\n**Technical Requirements:**\n---------------------------\n\n  \n\n* Technical Competencies\n* Advanced IT skills especially MS Excel and SQL\n* A strong understanding of the life insurance industry\n* Strong written and oral communication skills with the ability to communicate to individuals with differing levels of modelling understanding\n* Able to work effectively as part of a team and on own initiative\n* Excellent organisational and prioritisation skills\n\n  \n\n**Preferred Skills:**\n---------------------\n\nMccamish>Cluster1->Mccamish>1>Microservices, Springboot, Drools, BA Life Insurance, Angular JS, pega, progress",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Associate Consultant at Infosys.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Infosys's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Infosys Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate Consultant at Infosys — Ritik Mandal",
+        "body": "Hi Infosys Hiring Team,\n\nI saw your recent Associate Consultant opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-25T02:01:59.745090+00:00",
+      "updatedAt": "2026-12-25T02:01:59.745090+00:00"
+    },
+    {
+      "id": "job_1798164123_0",
+      "title": "Senior Business Analyst -  P&C",
+      "company": "Chubb",
+      "location": "Hyderabad, Telangana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-25T02:01:59.745090+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4503050881",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Senior Business Analyst -  P&C at Chubb.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Chubb's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "info@example.com",
+        "hiringManagerName": "Chubb Hiring Team",
+        "hiringManagerTitle": "Chubb Recruiting",
+        "emailSource": "Public company site (https://chubb.in/contact)",
+        "subject": "Senior Business Analyst -  P&C at Chubb — Ritik Mandal",
+        "body": "Hi Chubb Hiring Team,\n\nI saw your recent Senior Business Analyst -  P&C opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-25T02:01:59.745090+00:00",
+      "updatedAt": "2026-12-25T02:01:59.745090+00:00"
+    },
     {
       "id": "job_1798149079_3",
       "title": "Associate- Customer Success",
