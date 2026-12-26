@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-25T21:50:12.399448+00:00"
+      "lastRunAt": "2026-12-26T01:57:23.544153+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,165 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798250277_3",
+      "title": "SeniorAdministrator - Wireless Networking",
+      "company": "HCLTech",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-26T01:57:23.544153+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=ca85a60c9223f48f",
+      "easyApply": false,
+      "description": "**Job Summary**\n---------------\n\nThe Sr Administrator for Support & Operations plays a crucial role in delivering advanced technical support and troubleshooting for LAN/WAN, Wireless WLAN (Cisco), and SDWAN solutions. This position is essential for ensuring customer satisfaction through effective incident resolution and implementing robust security measures. The role demands a proactive approach to managing complex technical issues and contributing to continuous improvement initiatives.\n\n**Key Responsibilities**\n------------------------\n\n1. Provide Advanced Technical Support By Troubleshooting Complex Incidents Related To Sdwan And Wireless Wlan Technologies, Ensuring Timely Resolution And Adherence To Quality Standards.  \n2. Conduct Thorough Root Cause Analysis For Escalated Incidents, Implementing Effective Solutions To Mitigate Recurring Issues And Enhance System Reliability.  \n3. Engage In Knowledge Management By Updating And Maintaining The Knowledge Base, And Training New Staff To Foster A Culture Of Continuous Learning And Improvement.  \n4. Collaborate With Cross-Functional Teams To Resolve Complex Tickets Within Agreed Slas, Ensuring Seamless Operations And Maintaining A Strong Security Posture.  \n5. Enhance Customer Experience And Csat By Achieving First Call Resolution, Minimizing Rejected Resolutions And Re-Open Cases, While Actively Identifying And Addressing Potential Security Threats.\n\n**Skill Requirements**\n----------------------\n\n1. Solid Proficiency In Sdwan And Wireless Wlan (Cisco) Technologies.  \n2. In-Depth Understanding Of Network Troubleshooting And Incident Management.  \n3. Experience With Root Cause Analysis And Implementation Of Corrective Actions.  \n4. Familiarity With Knowledge Management Practices And Training Methodologies.\n\n**Must Have Skill**\n-------------------\n\nSoftware-Defined Networking Wide Area Network (SD-WAN),Cisco Unified Wireless Networking,Network LAN/WAN mgmt\n\n**Good to Have Skill**\n----------------------\n\n**Other Requirements**\n----------------------\n\n1. Optional But Valuable Certifications: Cisco Certified Network Associate (Ccna), Cisco Certified Network Professional (Ccnp) In Routing And Switching Or Wireless, And Itil Foundation Certification",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 66,
+        "alignedSkills": [
+          "ATS"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in ATS, tailored for SeniorAdministrator - Wireless Networking at HCLTech.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to HCLTech's requirements.",
+          "Highlighted hands-on delivery in ATS through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "HCLTech Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "SeniorAdministrator - Wireless Networking at HCLTech — Ritik Mandal",
+        "body": "Hi HCLTech Hiring Team,\n\nI saw your recent SeniorAdministrator - Wireless Networking opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (ATS), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-26T01:57:23.544153+00:00",
+      "updatedAt": "2026-12-26T01:57:23.544153+00:00"
+    },
+    {
+      "id": "job_1798250266_2",
+      "title": "SME - Azure & Cloud Security, Palo Alto Firewall",
+      "company": "HCLTech",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-26T01:57:23.544153+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=562ee2f04fceb5fa",
+      "easyApply": false,
+      "description": "**Job Summary**\n---------------\n\nThe Subject Matter Expert (Support & Ops) plays a critical role in ensuring the timely resolution of escalations and incidents within the Support & Operations domain. Leveraging expertise in Azure Security and Palo Alto technologies, this role emphasizes effective analysis and adherence to quality norms to enhance customer satisfaction and operational efficiency.\n\n**Key Responsibilities**\n------------------------\n\n1. Ensure On-Time Resolution And Quality Compliance Of Escalated Tickets/Incidents By Utilizing Azure Security Protocols And Palo Alto Tools, Adhering Strictly To Agreed Slas.  \n2. Conduct Mentoring Sessions For Administrators And Team Members, Develop Standard Operating Procedures (Sops), And Maintain Comprehensive Documentation To Foster Knowledge Sharing Within The Team.  \n3. Validate Change Order Implementation Plans And Ensure Compliance With Human Error Standards While Actively Participating In Capacity Planning Discussions To Optimize Resource Allocation.  \n4. Foster Positive Customer Feedback And Satisfaction By Engaging In Customer Meetings, Utilizing Azure Security Insights To Address And Resolve Any Issues Effectively.  \n5. Validate And Analyze Performance Data Through Root Cause And Trend Analysis Using Azure Security Metrics, Preparing Reports For Presentation To Key Business Stakeholders To Drive Continuous Improvement.\n\n**Skill Requirements**\n----------------------\n\n1. Proficient In Azure Security And Palo Alto Technologies.  \n2. Strong Analytical Skills For Conducting Root Cause Analysis And Trend Analysis.  \n3. Excellent Communication And Presentation Skills To Liaise With Business Stakeholders.  \n4. Familiarity With Developing Standard Operating Procedures (Sops) And Documentation Practices.\n\n**Must Have Skill**\n-------------------\n\nAzure Active Directory,CLOUD SECURITY,Azure Security,Palo Alto Firewall\n\n**Good to Have Skill**\n----------------------\n\n**Other Requirements**\n----------------------\n\n1. Optional But Valuable: Azure Security Engineer Associate Certification.  \n2. Optional But Valuable: Palo Alto Networks Certified Network Security Engineer (Pcnse)",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for SME - Azure & Cloud Security, Palo Alto Firewall at HCLTech.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to HCLTech's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "HCLTech Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "SME - Azure & Cloud Security, Palo Alto Firewall at HCLTech — Ritik Mandal",
+        "body": "Hi HCLTech Hiring Team,\n\nI saw your recent SME - Azure & Cloud Security, Palo Alto Firewall opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-26T01:57:23.544153+00:00",
+      "updatedAt": "2026-12-26T01:57:23.544153+00:00"
+    },
+    {
+      "id": "job_1798250253_1",
+      "title": "SAP Business Analyst",
+      "company": "Talentgigs",
+      "location": "Chennai, Tamil Nadu, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-26T01:57:23.544153+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504253020",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for SAP Business Analyst at Talentgigs.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Talentgigs's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "hr@talentgigs.in",
+        "hiringManagerName": "Talentgigs Hiring Team",
+        "hiringManagerTitle": "Talentgigs Recruiting",
+        "emailSource": "Public company site (https://talentgigs.in/contact)",
+        "subject": "SAP Business Analyst at Talentgigs — Ritik Mandal",
+        "body": "Hi Talentgigs Hiring Team,\n\nI saw your recent SAP Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-26T01:57:23.544153+00:00",
+      "updatedAt": "2026-12-26T01:57:23.544153+00:00"
+    },
+    {
+      "id": "job_1798250249_0",
+      "title": "Business Analyst",
+      "company": "NOV",
+      "location": "Kochi, Kerala, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-26T01:57:23.544153+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4488574970",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst at NOV.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to NOV's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "NOV Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at NOV — Ritik Mandal",
+        "body": "Hi NOV Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-26T01:57:23.544153+00:00",
+      "updatedAt": "2026-12-26T01:57:23.544153+00:00"
+    },
     {
       "id": "job_1798235443_8",
       "title": "Finance Analyst - Payroll",
