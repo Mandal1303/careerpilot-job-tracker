@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-26T15:26:45.948114+00:00"
+      "lastRunAt": "2026-12-26T19:50:45.674517+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,131 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798314651_2",
+      "title": "ASAT Associate",
+      "company": "Dr. Reddy's Laboratories",
+      "location": "TS, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-26T19:50:45.674517+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=1d2e06cfe1d84940",
+      "easyApply": false,
+      "description": "**Company Description**\n\nDr. Reddy’s Laboratories Ltd. is a leading multinational pharmaceutical company based across global locations. Each of our 24,000 plus employees comes to work every day for one collective purpose: to accelerate access to affordable and innovative medicines because **Good Health Can’t Wait**.\n\nWe started in 1984 with a modest investment, 20 employees and a bold vision. Today, we have research and development centres, manufacturing facilities or a commercial presence in 66 countries.\n\nFor nearly four decades, we have stood for access, affordability and innovation based on the bedrock of deep science, progressive people practices and robust corporate governance. As the pharmaceutical industry evolves and undergoes disruption, we see an opportunity – to strengthen our core further (the next steps) and to build the future (the new bets).\n\n‘The Next and the New’ is how we aim to continue to be the partner of choice – purpose-driven, future-ready and sustainable. Our aim is to reach over 1.5 Bn+ patients across the world by 2030 by growing our core businesses and building for the future with sustainability at the core of our purpose and strategy. Sustainability for us means operating in a manner that respects people, planet and purpose – helping us conserve precious resources, serve our patients, create value for stakeholders, give back to society, fulfil our potential and maintain our integrity and transparency\n\nDr Reddy’s maintains a work environment, free from discrimination and is an equal opportunity employer. We are committed to employ & nurture all qualified diverse workforce without regard to race, colour religion, nationality, sex, age, disability status, genetics, sexual orientation, gender expression, citizenship or any other characteristic or classification protected by applicable law(s) of the country we operate in. We treasure every talent, and recognize merit and diversity in our organization.\n\n **Job Description**\n\n**Job Description**\n\nWe are looking for an Analytical/Bioanalytical Associate with 5-8 years’ experience to perform and oversee analytical activities for Biologics/Biosimilar projects. This includes drafting validation protocols, reports and overseeing method validation, methods transfers, gap analysis, troubleshooting, investigations, annual method performance/robustness and data trending, and ensuring documentation and data compilation adhere to regulatory norms. The ideal candidate will bring expertise in ana",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for ASAT Associate at Dr. Reddy's Laboratories.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Dr. Reddy's Laboratories's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Dr. Reddy's Laboratories Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "ASAT Associate at Dr. Reddy's Laboratories — Ritik Mandal",
+        "body": "Hi Dr. Reddy's Laboratories Hiring Team,\n\nI saw your recent ASAT Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-26T19:50:45.674517+00:00",
+      "updatedAt": "2026-12-26T19:50:45.674517+00:00"
+    },
+    {
+      "id": "job_1798314649_1",
+      "title": "Dev Business Analyst, Senior(BA with US/Canada Payroll, 8-10Yrs)",
+      "company": "Infor",
+      "location": "Hyderabad, Telangana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-26T19:50:45.674517+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4488942246",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Dev Business Analyst, Senior(BA with US/Canada Payroll, 8-10Yrs) at Infor.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Infor's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "inforcommunity@infor.com",
+        "hiringManagerName": "Infor Hiring Team",
+        "hiringManagerTitle": "Infor Recruiting",
+        "emailSource": "Public company site (https://infor.com/contact)",
+        "subject": "Dev Business Analyst, Senior(BA with US/Canada Payroll, 8-10Yrs) at Infor — Ritik Mandal",
+        "body": "Hi Infor Hiring Team,\n\nI saw your recent Dev Business Analyst, Senior(BA with US/Canada Payroll, 8-10Yrs) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-26T19:50:45.674517+00:00",
+      "updatedAt": "2026-12-26T19:50:45.674517+00:00"
+    },
+    {
+      "id": "job_1798314647_0",
+      "title": "Business Analyst",
+      "company": "JayamSoft Global Service LLP",
+      "location": "GJ, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-26T19:50:45.674517+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=bf887f4c139e8918",
+      "easyApply": false,
+      "description": "* Collaborate with production, supply chain, quality, planning etc. cross functional teams to gather and document business requirements.\n* Translate business needs into functional and technical specifications for development teams.\n* IT project management with waterfall / agile methodologies.\n* Understanding of SDLC\n* Deal with software vendors and getting system developed.\n* Support the implementation and integration of enterprise systems like SAP,\n* ERP-LN, or other legacy systems.\n* Conduct gap analysis and recommend process improvements or automation opportunities.\n* Develop reports and dashboards to monitor KPIs related to production efficiency, downtime, and quality.\n* Assist in user acceptance testing (UAT), training, and change management activities.\n* Ensure data integrity and compliance with IT and cybersecurity standards.\n* Wireframing and prototyping using various tools to get clear UI/UX experience.\n\nPay: ₹30,000.00 - ₹50,000.00 per month\n\nBenefits:\n\n* Flexible schedule\n* Paid sick time\n* Paid time off\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Agile"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst at JayamSoft Global Service LLP.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to JayamSoft Global Service LLP's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "JayamSoft Global Service LLP Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at JayamSoft Global Service LLP — Ritik Mandal",
+        "body": "Hi JayamSoft Global Service LLP Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-26T19:50:45.674517+00:00",
+      "updatedAt": "2026-12-26T19:50:45.674517+00:00"
+    },
     {
       "id": "job_1798298878_12",
       "title": "Retention Marketer",
