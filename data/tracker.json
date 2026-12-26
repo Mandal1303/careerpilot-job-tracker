@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-26T01:57:23.544153+00:00"
+      "lastRunAt": "2026-12-26T08:10:05.109341+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,458 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798272639_10",
+      "title": "Junior Research Writer",
+      "company": "Softscholars Technologies",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-26T08:10:05.109341+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=097095a20ed5a4a0",
+      "easyApply": false,
+      "description": "**Walk-In Recruitment: Junior Research Associate – Computer Science Research Writer**\n\n**Company:** Softscholars Technologies  \n**Location:** Gandhipuram, Coimbatore, Tamil Nadu  \n**Openings:** 4  \n**Job Type:** Full-Time | Permanent  \n**Monthly Salary:** ₹15,000 during the initial six-month training and evaluation period  \n**Work Mode:** Strictly Work from Office\n\n**About Softscholars Technologies**\n\nSoftscholars Technologies is a research and technology-oriented organization specializing in PhD research support, academic publications, thesis development, technical implementation and advanced research projects.\n\nWe are looking for motivated engineering graduates interested in developing their careers in academic research, scientific writing and technical research development.\n\nThis position provides an opportunity to work on real-world research projects in Artificial Intelligence, Machine Learning and other Computer Science domains while developing practical research, analytical, technical and academic writing skills.\n\n**Job Role**\n\nThe Junior Research Associate will work with our research and technical teams to understand research problems, conduct literature reviews, prepare scientific manuscripts and support research implementation and documentation activities.\n\nCandidates will initially undergo structured training and evaluation before taking up independent research assignments.\n\nResearch Domains\n\n* Artificial Intelligence and Machine Learning\n* Deep Learning and Data Science\n* Computer Vision and Image Processing\n* Cybersecurity and Intrusion Detection Systems\n* Computer Networks and Distributed Computing\n* Internet of Things (IoT)\n* Natural Language Processing\n* Healthcare and Biomedical Applications\n* Other Computer Science and Engineering domains\n\n**Roles and Responsibilities**\n\n* Assist in preparing research papers and technical manuscripts.\n* Conduct literature reviews and identify relevant research articles.\n* Understand research problems, objectives and methodologies.\n* Analyze existing research models, algorithms and techniques.\n* Assist in identifying research gaps and developing novel research approaches.\n* Prepare technical documentation, reports and thesis chapters.\n* Support research implementation using Python, MATLAB or other relevant tools.\n* Analyze experimental results, graphs and performance metrics.\n* Prepare references, tables, figures and manuscript formatting.\n* Assist in journal submission and manuscript revision activities.\n*",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Junior Research Writer at Softscholars Technologies.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Softscholars Technologies's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "softscholarshrd@gmail.com",
+        "hiringManagerName": "Softscholars Technologies Hiring Team",
+        "hiringManagerTitle": "Softscholars Technologies Recruiting",
+        "emailSource": "Found in job description",
+        "subject": "Junior Research Writer at Softscholars Technologies — Ritik Mandal",
+        "body": "Hi Softscholars Technologies Hiring Team,\n\nI saw your recent Junior Research Writer opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-26T08:10:05.109341+00:00",
+      "updatedAt": "2026-12-26T08:10:05.109341+00:00"
+    },
+    {
+      "id": "job_1798272639_9",
+      "title": "BGSW_SAP_Controlling_Consultant",
+      "company": "Bosch",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-26T08:10:05.109341+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=60fa31dd52c2cb4f",
+      "easyApply": false,
+      "description": "**Company Description**\n\n**Bosch Global Software Technologies Private Limited** is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 22,700 associates, it’s the largest software development center of Bosch, outside Germany, indicating that it is the Technology Powerhouse of Bosch in India with a global footprint and presence in the US, Europe and the Asia Pacific region.\n\n **Job Description**\n\n* Any location\n* 7+ Years Proven experience as an SAP Functional Consultant with a focus on the SAP Controlling module.\n* Minimum 2 Implementation experience is Mandatory\n* To be able to work as SME for SAP Controlling Module\n* Expertise in SAP S/4 HANA , particularly in Controlling components (EC-PCA, CO-PA, CO-PC, CCA). Minimum 3 Implementation Project experience\n* Proficient in Controlling, Product Costing, Cost Object Controlling\n* Should be Open to Travel\n\nMaterial Ledger (Actual Costing), Overhead Management, Transfer\n\nPrice, Cost Center Accounting, Profitability Analysis (COPA), General\n\nLedger and Asset Accounting\n\n* Strong customization and configuration skills in SAP Controlling.\n\n* Strong integration knowledge with other SAP modules like: SAP PP, MM, SD, PM , PS\n\n* Experience working in global project environments and collaborating with international teams.\n* Ability to work independently, meet project deadlines, and adapt to a dynamic project environment.\n* SAP certification is a plus\n\n **Qualifications**\n\nmba , icwa, CMA\n\n **Additional Information**\n\n6-10 yrs",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for BGSW_SAP_Controlling_Consultant at Bosch.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Bosch's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Bosch Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "BGSW_SAP_Controlling_Consultant at Bosch — Ritik Mandal",
+        "body": "Hi Bosch Hiring Team,\n\nI saw your recent BGSW_SAP_Controlling_Consultant opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-26T08:10:05.109341+00:00",
+      "updatedAt": "2026-12-26T08:10:05.109341+00:00"
+    },
+    {
+      "id": "job_1798272628_8",
+      "title": "Projects Associate",
+      "company": "Youth of India Foundation",
+      "location": "WB, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-26T08:10:05.109341+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=3b088cbec4062ca7",
+      "easyApply": false,
+      "description": "**About Us:**\n\nThe Youth of India Foundation is a youth-led NGO, dedicated to empowering communities and driving sustainable development through impactful projects. Our mission is to create positive change by mobilizing resources, raising awareness, and implementing grassroots solutions across India. **Read about us at:** www.youthofindia.org.in\n\n**Role Overview:**\n\nWe are looking for a motivated and detail-oriented Projects Associate to join our dynamic team. The ideal candidate will support the planning, execution, and management of various projects that align with our mission. This role requires a proactive individual who is ***passionate about social impact, project management, and community engagement.***\n\n**Key Responsibilities:**\n\n* Assist in the planning, coordination, and implementation of projects, ensuring timely and efficient delivery.\n* Monitor project progress, gather data, and prepare reports for stakeholders and partners.\n* Conduct research to support project development and identify funding opportunities.\n* Liaise with project teams, partners, and beneficiaries to ensure smooth communication and execution.\n* Coordinate logistics for events, workshops, and training sessions related to ongoing projects.\n* Maintain accurate records of project activities, budgets, and outcomes.\n* Assist in preparing presentations, project proposals, and reports for internal and external stakeholders.\n* Support the documentation of success stories, impact assessments, and case studies.\n* Participate in field visits to monitor on-ground project activities as required.\n\n**Qualifications:**\n\n* Bachelor’s degree in Social Work, Development Studies, Project Management, or a related field.\n* 1-2 years of experience in project management, social work, or NGO operations.\n* Strong organizational and multitasking abilities.\n* Excellent written and verbal communication skills in English (knowledge of Hindi or regional languages is a plus).\n* Proficiency in Microsoft Office Suite (Word, Excel, PowerPoint) and Google Workspace.\n* Ability to work independently as well as part of a team.\n* Willingness to travel to project locations as needed.\n\n**Preferred Skills:**\n\n* Experience in working with community-based projects, NGOs, or social enterprises.\n* Knowledge of project management tools and methodologies.\n* Strong analytical and problem-solving skills.\n* Passion for sustainable development, community engagement, and social change.\n\n**What We Offer:**\n\n* A collaborative and i",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Projects Associate at Youth of India Foundation.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Youth of India Foundation's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Youth of India Foundation Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Projects Associate at Youth of India Foundation — Ritik Mandal",
+        "body": "Hi Youth of India Foundation Hiring Team,\n\nI saw your recent Projects Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-26T08:10:05.109341+00:00",
+      "updatedAt": "2026-12-26T08:10:05.109341+00:00"
+    },
+    {
+      "id": "job_1798272627_7",
+      "title": "Operations Associate",
+      "company": "Youth of India Foundation",
+      "location": "WB, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-26T08:10:05.109341+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=359c58fba1ce0f3a",
+      "easyApply": false,
+      "description": "We are seeking a dedicated **Operations Associate** to join our dynamic team. The ideal candidate will play a pivotal role in ensuring the smooth execution of our programs and day-to-day operations. This position requires someone with excellent organizational skills, a proactive mindset, and a passion for social impact.\n\n**Key Responsibilities**\n\n* Coordinate and oversee the planning, implementation, and execution of projects, ensuring they align with organizational goals.\n* Organize and manage events, workshops, and campaigns, handling logistics, schedules, and follow-ups.\n* Maintain accurate documentation and prepare detailed reports on project progress, operational activities, and performance metrics.\n* Serve as the primary point of contact for stakeholders, fostering communication and collaboration with team members, partners, and volunteers.\n* Analyze and improve operational processes to enhance efficiency and ensure effective resource utilization.\n* Assist in recruiting, onboarding, and managing volunteers to support various programs and initiatives.\n* Monitor adherence to organizational policies, compliance standards, and quality benchmarks during all operational activities.\n* Resolve operational challenges promptly to ensure smooth execution of projects and day-to-day tasks.\n\nJob Type: Full-time\n\nPay: ₹12,000.00 - ₹15,000.00 per month\n\nBenefits:\n\n* Paid time off\n\nAbility to commute/relocate:\n\n* Shiliguri, West Bengal: Reliably commute or planning to relocate before starting work (Required)\n\nExperience:\n\n* total work: 1 year (Required)\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Operations Associate at Youth of India Foundation.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Youth of India Foundation's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Youth of India Foundation Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Operations Associate at Youth of India Foundation — Ritik Mandal",
+        "body": "Hi Youth of India Foundation Hiring Team,\n\nI saw your recent Operations Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-26T08:10:05.109341+00:00",
+      "updatedAt": "2026-12-26T08:10:05.109341+00:00"
+    },
+    {
+      "id": "job_1798272625_6",
+      "title": "Associate Manager - Engineering",
+      "company": "Anup Engineering",
+      "location": "GJ, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-26T08:10:05.109341+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=818166ff75dfdba2",
+      "easyApply": false,
+      "description": "Job Description\n\n**Associate Manager**\n\n**Role Overview**\n\nDesignation Title: Associate Manager - Engineering\n\nDepartment: Engineering\n\nBusiness Unit: Wovens Fabric\n\nGroup Company: Arvind Limited\n\nLocation: Ahmedabad\n\nWork Mode: Onsite\n\n**About Arvind Limited**\n\nArvind is a diversified, innovation-led Indian enterprise with a rich legacy of excellence, integrity, and responsible growth. With deep roots in textiles, the company has evolved into a multi-business organization with capabilities spanning Textiles, Apparel, Retail, Advanced Materials, Environmental Solutions, Communication, Mobility, and Digital Solutions.\n\nDriven by innovation, sustainability, and a strong customer-centric approach, Arvind continues to create products and solutions that make a meaningful impact across industries and communities. Its enduring legacy, entrepreneurial spirit, and commitment to building a better future make Arvind a dynamic organization for professionals looking to grow, innovate, and make a difference.\n\n**Role Summary**\n\nYou will join Arvind Limited — Engineering, Wovens Fabric, based in Ahmedabad. In this, individual contributor role, individual contributor role, you will support engineering execution, equipment reliability, process improvement, and day-to-day coordination to ensure stable operations and timely delivery of defined engineering outcomes.\n\n**Key Responsibilities**\n\n* Support engineering execution for assigned workstreams and ensure timely closure of deliverables\n* Coordinate with production, maintenance, quality, and planning teams to resolve operational issues\n* Track equipment performance, identify recurring breakdowns, and support corrective actions\n* Assist in process improvement initiatives to improve efficiency, consistency, and output\n* Review engineering-related data, prepare updates, and maintain accurate records for follow-up\n* Support preventive maintenance planning and ensure adherence to defined standards and schedules\n* Monitor safety, housekeeping, and compliance practices within the engineering area\n* Contribute to root cause analysis and implementation of practical solutions for recurring issues\n\n**Must-Have Skills**\n\n* Engineering execution\n* Cross-functional coordination\n* Equipment performance tracking\n* Process improvement\n* Preventive maintenance support\n* Data review and reporting\n* Safety and compliance adherence\n\n**Nice-to-Have Skills**\n\n* Maintenance planning\n* Root cause analysis\n* Operational problem solving\n* Process dis",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Manager - Engineering at Anup Engineering.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Anup Engineering's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Anup Engineering Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate Manager - Engineering at Anup Engineering — Ritik Mandal",
+        "body": "Hi Anup Engineering Hiring Team,\n\nI saw your recent Associate Manager - Engineering opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-26T08:10:05.109341+00:00",
+      "updatedAt": "2026-12-26T08:10:05.109341+00:00"
+    },
+    {
+      "id": "job_1798272624_5",
+      "title": "Senior Business Analyst - SAP Commerce (Hybris)",
+      "company": "Techwave",
+      "location": "Hyderabad, Telangana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-26T08:10:05.109341+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4482860074",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Senior Business Analyst - SAP Commerce (Hybris) at Techwave.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Techwave's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "info@techwave.com",
+        "hiringManagerName": "Techwave Hiring Team",
+        "hiringManagerTitle": "Techwave Recruiting",
+        "emailSource": "Public company site (https://techwave.com/contact)",
+        "subject": "Senior Business Analyst - SAP Commerce (Hybris) at Techwave — Ritik Mandal",
+        "body": "Hi Techwave Hiring Team,\n\nI saw your recent Senior Business Analyst - SAP Commerce (Hybris) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-26T08:10:05.109341+00:00",
+      "updatedAt": "2026-12-26T08:10:05.109341+00:00"
+    },
+    {
+      "id": "job_1798272622_4",
+      "title": "Dev Business Analyst, Senior ( Manufacturing / ERP ) CPQ",
+      "company": "Infor",
+      "location": "Hyderabad, Telangana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-26T08:10:05.109341+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4488207465",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Dev Business Analyst, Senior ( Manufacturing / ERP ) CPQ at Infor.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Infor's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "inforcommunity@infor.com",
+        "hiringManagerName": "Infor Hiring Team",
+        "hiringManagerTitle": "Infor Recruiting",
+        "emailSource": "Public company site (https://infor.com/contact)",
+        "subject": "Dev Business Analyst, Senior ( Manufacturing / ERP ) CPQ at Infor — Ritik Mandal",
+        "body": "Hi Infor Hiring Team,\n\nI saw your recent Dev Business Analyst, Senior ( Manufacturing / ERP ) CPQ opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-26T08:10:05.109341+00:00",
+      "updatedAt": "2026-12-26T08:10:05.109341+00:00"
+    },
+    {
+      "id": "job_1798272619_3",
+      "title": "Business Analyst - RPA BA",
+      "company": "YASH Technologies",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-26T08:10:05.109341+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=6d0881f24a147b6a",
+      "easyApply": false,
+      "description": "Date: Dec 25, 2026\n\nJob Requisition Id: 67509\n\nLocation:\nBangalore, KA, IN Pune, MH, IN Hyderabad, IN Indore, MP, IN\n\nYASH Technologies is a leading technology integrator specializing in helping clients reimagine operating models, enhance competitiveness, optimize costs, foster exceptional stakeholder experiences, and drive business transformation.\n\n  \n\nAt YASH, we’re a cluster of the brightest stars working with cutting-edge technologies. Our purpose is anchored in a single truth – bringing real positive changes in an increasingly virtual world and it drives us beyond generational gaps and disruptions of the future.\n\n  \n\n**We are looking forward to hire RPA BA Professionals in the following areas :**\n\n  \n\n**Position:** Functional Consultant – Insurance\n\n**Experience:**\n\n* 6-9 years of experience with minimum 3-4 years of Business Analysis/functional consultant experience in Insurance\n* A thorough understanding of various insurance products (life, health, property & casualty, etc.), their features, benefits, and limitations.\n* Familiarity with relevant insurance laws, regulations, and compliance requirements.\n* In-depth knowledge of core insurance processes such as underwriting, claims processing, policy administration, and customer service.\n* Experience with industry-specific software applications (e.g., Guidewire, Duck Creek).\n* Staying abreast of the latest industry trends, technologies, and regulatory changes.\n* Adapting to new technologies and their impact on the insurance industry (e.g., AI, blockchain, IoT).\n* Experience preparing standard contents and ad-hoc presentation deck specific to Insurance on required topics/functions. Good to have experience working for RFPs and presales activities\n* Expertise in various business analysis methodologies and techniques, including data analysis, use case development, story writing, user acceptance testing (UAT), and product documentation\n* Ability to effectively elicit, analyze, and document complex business requirements from stakeholders.\n* Process Mapping & Improvement: Identifying inefficiencies in existing processes and proposing solutions for optimization.\n* Analyzing insurance data to identify trends, assess risks, and support decision-making.\n* Understanding of RPA and related tools like AA, UiPath, Blue prism will be an added advantage\n  \n\n**Qualification:**\n\n* Bachelor in Engineering/ B.E /B. Tech, MBA or required equivalent. Master’s degree is preferred but not mandatory\n* Certification in Insurance",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "API",
+          "Agile",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for Business Analyst - RPA BA at YASH Technologies.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to YASH Technologies's requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "YASH Technologies Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst - RPA BA at YASH Technologies — Ritik Mandal",
+        "body": "Hi YASH Technologies Hiring Team,\n\nI saw your recent Business Analyst - RPA BA opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-26T08:10:05.109341+00:00",
+      "updatedAt": "2026-12-26T08:10:05.109341+00:00"
+    },
+    {
+      "id": "job_1798272608_2",
+      "title": "Sales Manager (Business Analyst)",
+      "company": "Yutika Naturals Pvt. Ltd.",
+      "location": "MP, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-26T08:10:05.109341+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=eef01ac6d15fb07e",
+      "easyApply": false,
+      "description": "Role: -Business Analyst (Sales Manager)\n\nIndustry Type:-FMCG\n\nDepartment:- Sales & Business Development\n\nAge criteria- 28-35\n\nLocation:- Indore\n\nJob description\n\nRole & responsibilities\n\n1. To promote & sell the entire range of Company's Products through Super Stuckist/Distributors to primary and secondary markets.\n\n2. Responsible for developing and generating sales for the General Trade (GT) market.\n\n3. Focus on growing, developing & maintaining the existing Outlets as well as activate new outlets in the designated areas.\n\n4. Manage various aspects of sales like, tracking sales orders, arranging & managing stock availability, product placements, and other activities.\n\n5. Monitor and Report competitor strategy & similar Industry activity/trends.\n\n6. Working in corporate office for Planning for Schemes (Primary/Secondary/Tertiary), Incentives, Manpower of the assigned Region. And do the Analysis of sales data accordingly.\n\n7. Tracking Primary/Secondary/Tertiary Sales, Target Vs Achievement of the assigned region.\n\n8. To submit routine Sales/Market reports to the Reporting Authority and/or Management with 100% accuracy as per the prescribed timelines.\n\n9. Making recommendations to the Reporting Authority towards business development ideas and simultaneously suggesting novel ways to further increase overall Sales.\n\n10. Ensure proper assistance & addressable to the after-sales queries & complaints, leading to Customer/Channel satisfaction.\n\n11. Should be ready to **travel for approx. 15 days** in a month in the assigned region.\n\n12. Should be comfortable to work in a team-based atmosphere.\n\n13. Good Communication & Coordination skills.\n\n14. The incumbent should be well-versed with the MS Office package (esp. MS Excel) for routine reports preparation and analysis.\n\nJob Type: Full-time\n\nPay: ₹45,000.00 - ₹75,000.00 per month\n\nBenefits:\n\n* Health insurance\n\nAbility to commute/relocate:\n\n* Rao (Indore), Madhya Pradesh 453331: Reliably commute or planning to relocate before starting work (Required)\n\nEducation:\n\n* Bachelor's (Preferred)\n\nExperience:\n\n* Field sales: 5 years (Required)\n* Team lead: 5 years (Preferred)\n\nWillingness to travel:\n\n* 75% (Preferred)\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Sales Manager (Business Analyst) at Yutika Naturals Pvt. Ltd..",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Yutika Naturals Pvt. Ltd.'s requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Yutika Naturals Pvt. Ltd. Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Sales Manager (Business Analyst) at Yutika Naturals Pvt. Ltd. — Ritik Mandal",
+        "body": "Hi Yutika Naturals Pvt. Ltd. Hiring Team,\n\nI saw your recent Sales Manager (Business Analyst) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-26T08:10:05.109341+00:00",
+      "updatedAt": "2026-12-26T08:10:05.109341+00:00"
+    },
+    {
+      "id": "job_1798272607_1",
+      "title": "Business Analyst",
+      "company": "RBH TECHNOLOGIES",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-26T08:10:05.109341+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=33bbae694c752be7",
+      "easyApply": false,
+      "description": "0-2years of expereince required\n\nPay: ₹100,000.00 - ₹450,000.00 per year\n\nBenefits:\n\n* Work from home\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst at RBH TECHNOLOGIES.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to RBH TECHNOLOGIES's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "RBH TECHNOLOGIES Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at RBH TECHNOLOGIES — Ritik Mandal",
+        "body": "Hi RBH TECHNOLOGIES Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-26T08:10:05.109341+00:00",
+      "updatedAt": "2026-12-26T08:10:05.109341+00:00"
+    },
+    {
+      "id": "job_1798272606_0",
+      "title": "DATA UTILITY GOVERNANCE BUSINESS ANALYST / DATA STEWARD – SME TRAINER & SUPPORT",
+      "company": "Map IT Solutions",
+      "location": "Remote, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-26T08:10:05.109341+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=61adfc4b0a8dae62",
+      "easyApply": false,
+      "description": "**Preferred:** Utility / Energy / Gas industry or regulated-industry reporting experience.\n\n**Freelance / SME Mentoring Opportunity**  \n**100% Remote / Freelance**  \n**Experience:** 5+ Years  \nFlexible Schedule\n\nPay: ₹300.00 - ₹400.00 per hour\n\nWork Location: Remote",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for DATA UTILITY GOVERNANCE BUSINESS ANALYST / DATA STEWARD – SME TRAINER & SUPPORT at Map IT Solutions.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Map IT Solutions's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Map IT Solutions Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "DATA UTILITY GOVERNANCE BUSINESS ANALYST / DATA STEWARD – SME TRAINER & SUPPORT at Map IT Solutions — Ritik Mandal",
+        "body": "Hi Map IT Solutions Hiring Team,\n\nI saw your recent DATA UTILITY GOVERNANCE BUSINESS ANALYST / DATA STEWARD – SME TRAINER & SUPPORT opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-26T08:10:05.109341+00:00",
+      "updatedAt": "2026-12-26T08:10:05.109341+00:00"
+    },
     {
       "id": "job_1798250277_3",
       "title": "SeniorAdministrator - Wireless Networking",
