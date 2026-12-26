@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-26T19:50:45.674517+00:00"
+      "lastRunAt": "2026-12-26T23:16:01.958196+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,46 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798326962_0",
+      "title": "Associate, Operations",
+      "company": "S&P Global",
+      "location": "UP, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-26T23:16:01.958196+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=465aa27aa411d9fd",
+      "easyApply": false,
+      "description": "**About the Role:**\n===================\n\n**Grade Level (for internal use):**\n\n07\n\n**About the Role**\n\nAs an Associate in Portfolio Valuations at S&P Global Market Intelligence, you will support the delivery of independent valuations for client portfolios across vanilla and exotic OTC derivatives and cash instruments, while building deep expertise in derivatives pricing and client advisory. Working closely with senior team members and local sales teams across the Asia-Pacific region, you will contribute to daily valuation workflows, assist in the implementation of prototype pricing models, and respond to complex client queries. This role is an excellent entry point for a quantitatively minded professional looking to build a career in independent derivatives valuation at one of the market's most trusted providers.\n\n**The Team**\n\nPortfolio Valuations is one of S&P Global Market Intelligence's fastest-growing product lines, delivering independent valuations across cash and OTC derivatives to buy-side institutions globally. With access to a unique and extensive dataset from the highly regarded Totem Service and consensus cash pricing services, the team is positioned as a leading third-party cross-asset valuations provider — accurately calibrating its models to the market and delivering independent valuations for exotic cash and derivative products.\n\n**Responsibilities and Impact**\n\n* Deliver accurate daily and periodic valuations for client portfolios and resolve price challenges with the precision and independence that institutional clients depend on.\n* Support the development and implementation of the regional Asia-Pacific valuations business plan in collaboration with local sales and global product teams.\n* Implement prototype pricing models and test production valuation models for non-standard instruments originating in the region, contributing to the team's coverage expansion.\n* Respond to quantitative client queries across S&P Global's data and valuation products, applying derivatives expertise to support sophisticated client use cases.\n\n**What We're Looking For**\n\n**Basic Required Qualifications**\n\n* An S&P Global employee at this level would typically have 1 to 2 years of relevant experience in the structured derivatives markets — for example in trading, quantitative analysis, sales structuring, risk analysis, model validation, product control, collateral management, or valuations.\n* Demonstrated understanding of financial derivatives instrument types a",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Associate, Operations at S&P Global.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to S&P Global's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "reportfraud@spglobal.com",
+        "hiringManagerName": "S&P Global Hiring Team",
+        "hiringManagerTitle": "S&P Global Recruiting",
+        "emailSource": "Found in job description",
+        "subject": "Associate, Operations at S&P Global — Ritik Mandal",
+        "body": "Hi S&P Global Hiring Team,\n\nI saw your recent Associate, Operations opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-26T23:16:01.958196+00:00",
+      "updatedAt": "2026-12-26T23:16:01.958196+00:00"
+    },
     {
       "id": "job_1798314651_2",
       "title": "ASAT Associate",
