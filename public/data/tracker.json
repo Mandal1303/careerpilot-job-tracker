@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-27T03:42:30.902540+00:00"
+      "lastRunAt": "2026-12-27T10:52:33.837845+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,376 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798368880_8",
+      "title": "Kinaxis Lead Analyst",
+      "company": "Visteon Corporation",
+      "location": "Panaji, Goa, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-27T10:52:33.837845+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4429026306",
+      "easyApply": false,
+      "description": "Kinaxis Lead Analyst at Visteon Corporation",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Kinaxis Lead Analyst at Visteon Corporation.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Visteon Corporation's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Visteon Corporation Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Kinaxis Lead Analyst at Visteon Corporation — Ritik Mandal",
+        "body": "Hi Visteon Corporation Hiring Team,\n\nI saw your recent Kinaxis Lead Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-27T10:52:33.837845+00:00",
+      "updatedAt": "2026-12-27T10:52:33.837845+00:00"
+    },
+    {
+      "id": "job_1798368879_7",
+      "title": "Oracle SCM Costing - Senior Associate - Operate",
+      "company": "PwC Acceleration Center India",
+      "location": "Andhra Pradesh, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-27T10:52:33.837845+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4443622898",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Oracle SCM Costing - Senior Associate - Operate at PwC Acceleration Center India.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to PwC Acceleration Center India's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "PwC Acceleration Center India Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Oracle SCM Costing - Senior Associate - Operate at PwC Acceleration Center India — Ritik Mandal",
+        "body": "Hi PwC Acceleration Center India Hiring Team,\n\nI saw your recent Oracle SCM Costing - Senior Associate - Operate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-27T10:52:33.837845+00:00",
+      "updatedAt": "2026-12-27T10:52:33.837845+00:00"
+    },
+    {
+      "id": "job_1798368878_6",
+      "title": "Client Solutions Associate",
+      "company": "PrismHR",
+      "location": "Noida, Uttar Pradesh, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-27T10:52:33.837845+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4446309631",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Client Solutions Associate at PrismHR.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to PrismHR's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "PrismHR Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Client Solutions Associate at PrismHR — Ritik Mandal",
+        "body": "Hi PrismHR Hiring Team,\n\nI saw your recent Client Solutions Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-27T10:52:33.837845+00:00",
+      "updatedAt": "2026-12-27T10:52:33.837845+00:00"
+    },
+    {
+      "id": "job_1798368872_5",
+      "title": "Area Sales Manager",
+      "company": "Freudenberg Group",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-27T10:52:33.837845+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=c5ad0a782b04ab66",
+      "easyApply": false,
+      "description": "Working at Freudenberg: \"We will wow your world!\" This is our promise. As a global technology group, we not only make the world cleaner, healthier and more comfortable, but also offer our 52,000 employees a networked and diverse environment where everyone can thrive individually. Be surprised and experience your own wow moments.\n  \n  \nFreudenberg Home and Cleaning Solutions is a Business Group of Freudenberg and a leading global supplier of branded cleaning systems as well as household and laundry care products. The portfolio includes brands such as Vileda®, Oates® and Gala®. The company employs more than 3,800 people and hosts a global distribution network.\n\n### **Some of your Benefits**\n\n#### **Diversity & Inclusion**\n\n**Diversity & Inclusion:** We focus on providing an inclusive environment and recognize our diversity contributes to our success.\n\n#### **Family Insurance Plan**\n\n**Family Insurance Plan:** All-important health protection for self, spouse and eligible children.\n\n#### **Safe Environment**\n\n**Safe Environment:** We strive to ensure safety remains a top priority, and provide a stable environment for our employees.\n\n#### **Education Reimbursement**\n\n**Education Reimbursement:** Receive financial aid to help propel your career to the next level.\n\n#### **Personal Development**\n\n**Personal Development:** We offer a variety of trainings to ensure you can develop in your career.\n\nMumbai\n\nJammu & Kashmir\n\nOn-Site\n\nFreudenberg Gala Household Product Pvt. Ltd.\n\nThe ASM grows consumer business aggressively and profitably, in General Trade for the designated area in the relevant aspect of distribution sales and category management.\n\n**Area Sales Manager**\n======================\n\n### **Responsibilities**\n\n* Achieve the monthly / annual targets of sales Distribution Merchandising, Sales Budget, Receivables and New Product targets. Implement corrective measures.\n* Responsible for channel partner management and Stock Analysis & market Service Responsible for Top ARC-Management and Sales\n* Growth Sales Target allotment & execution within team members by breaking down yearly target into quarterly monthly, weekly, daily\n* SFA tracking on daily basis and track performance as per company goals of Team\n* Management of price levels and trade margins. Drive and lead price list implementation in his/her Territory\n\n### **Qualifications**\n\n* Graduate & Above\n\nThe Freudenberg Group is an equal opportunity employer that is committed to diversity and inclusion. Employmen",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Area Sales Manager at Freudenberg Group.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Freudenberg Group's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Freudenberg Group Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Area Sales Manager at Freudenberg Group — Ritik Mandal",
+        "body": "Hi Freudenberg Group Hiring Team,\n\nI saw your recent Area Sales Manager opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-27T10:52:33.837845+00:00",
+      "updatedAt": "2026-12-27T10:52:33.837845+00:00"
+    },
+    {
+      "id": "job_1798368774_4",
+      "title": "Associate - Compliance and Ops Risk Test Sr Specialist",
+      "company": "JPMorganChase",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-27T10:52:33.837845+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=ffa4b84e0bea4b9b",
+      "easyApply": false,
+      "description": "**JOB DESCRIPTION**  \n  \n  \n\nIf you are a detail-oriented professional with a passion for risk management and compliance, join our dynamic team to help navigate complex risk landscapes. In this role, you will make a pivotal impact by supporting a robust risk strategy through disciplined testing and control evaluation. You will collaborate with stakeholders, assess control environments, and help drive timely remediation. You will contribute to a cohesive and efficient testing framework that supports quality outcomes.\n\n**Job summary:**\n\nAs an Associate, Compliance and Operations Risk Test Senior Specialist within the Testing Center of Excellence, you will assess the control environment to support effective compliance and operational risk management. You will execute control testing with precision and accountability and produce clear documentation that supports conclusions. You will partner with process and control owners to complete walkthroughs, gather evidence, and identify potential issues. You will help drive issue validation, action plan quality, and closure discipline. You will contribute to continuous improvement of testing methods and control evaluation practices.\n\n**Job responsibilities:**\n\n* Understand and evaluate the assigned function's control environment while assessing the adequacy, effectiveness, and design of controls to align with SOX and other regulatory frameworks and support risk priorities and regulatory requirements.\n* Execute testing processes with precision and accountability to assess controls, identify gaps, and prepare robust documentation (including process documents, process flows, and overview documents) that support testing conclusions.\n* Collaborate with process/control owners and cross-functional teams on testing schedules, walkthroughs, process change documentation, evidence gathering, issue analysis, and timely reporting.\n* Support issue validation, action plan quality, and closure discipline by partnering with control owners to ensure remediation aligns with risk acceptance and compliance expectations.\n* Lead walkthroughs and other meetings with business owners, fostering collaboration across engagements with minimal oversight.\n* Read and interpret policies, standards, and procedures to support accurate implementation of compliance requirements while strengthening control evaluation methodologies, control ratings, and metrics.\n* Propose and implement improvements to current testing methods to improve efficiency and effect",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate - Compliance and Ops Risk Test Sr Specialist at JPMorganChase.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to JPMorganChase's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "JPMorganChase Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate - Compliance and Ops Risk Test Sr Specialist at JPMorganChase — Ritik Mandal",
+        "body": "Hi JPMorganChase Hiring Team,\n\nI saw your recent Associate - Compliance and Ops Risk Test Sr Specialist opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-27T10:52:33.837845+00:00",
+      "updatedAt": "2026-12-27T10:52:33.837845+00:00"
+    },
+    {
+      "id": "job_1798368771_3",
+      "title": "Sales Operations Executive (MIS / Sales Data Analyst / CRM Audit)",
+      "company": "House Of Edtech",
+      "location": "WB, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-27T10:52:33.837845+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=bc7fd6cee7b070ff",
+      "easyApply": false,
+      "description": "**Job Title:** Sales Operations Executive (MIS / Sales Data Analyst / CRM Audit)  \n**Company:** House of EdTech (Goenka Kachave LLP)  \n**Location:** Kolkata, West Bengal (Work from Office)  \n**Job Type:** Full-time, Permanent  \n**Experience:** 1–3 years  \n**Salary:** Up to ₹4,00,000 per year\n\n**About Us**  \nHouse of EdTech (Goenka Kachave LLP) is a fast-growing EdTech group founded by IIT Kharagpur alumni. We offer professional courses in AI, Finance, Data, Product Management and Business Skills.\n\n* 5 million+ learners in India and abroad\n* Annual recurring revenue above ₹350 crore\n* 1,000+ employees across sales, marketing, tech, product and operations\n* Offices in Kolkata and Pune\n\n**About the Role**  \nWe are hiring a Sales Operations Executive to keep our sales data, CRM records and revenue reports accurate. You will work with Sales Managers, Business Development teams and Finance to make sure every lead, conversion and payment is tracked, reconciled and documented correctly.\n\n**Key Responsibilities**  \n*Revenue Integrity & Data Governance*\n\n* Analyse sales data to find mismatches, revenue leakages and discrepancies\n* Reconcile reported revenue with actual collections\n* Monitor sales funnel metrics and flag unusual numbers early\n\n*Audit & CRM Reconciliation*\n\n* Audit lead allocation, conversion and collection data\n* Reconcile CRM data (LeadSquared) with internal reports\n* Keep clear documentation ready for audits\n\n*MIS Reporting & Dashboards*\n\n* Build and maintain daily and weekly MIS dashboards in Excel\n* Track KPIs such as conversion rate, collections and revenue\n* Share clear insights with leadership\n\n*Cross-Functional Coordination*\n\n* Work with Sales, Finance and Operations teams\n* Follow up and close reporting mismatches\n* Keep communication professional while protecting data accuracy\n\n**Requirements**\n\n* 1–3 years of experience in Sales Operations, MIS, Data Analytics or Audit\n* Advanced MS Excel: XLOOKUP, Pivot Tables, data cleaning, dashboards\n* Working knowledge of a CRM (LeadSquared preferred)\n* Exposure to revenue reconciliation and reporting governance\n* Comfortable handling large datasets\n* Strong analytical skills and attention to detail\n* Good written and spoken English\n\n**Good to Have**\n\n* Experience in EdTech, sales-driven or high-volume B2C businesses\n* Root cause analysis experience on sales or revenue data\n\n**What We Offer**\n\n* Exposure to large-scale revenue operations\n* Direct work with leadership\n* Career growth in a scaling organ",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Sales Operations Executive (MIS / Sales Data Analyst / CRM Audit) at House Of Edtech.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to House Of Edtech's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "careers@houseofedtech.in",
+        "hiringManagerName": "House Of Edtech Hiring Team",
+        "hiringManagerTitle": "House Of Edtech Recruiting",
+        "emailSource": "Public company site (https://houseofedtech.in)",
+        "subject": "Sales Operations Executive (MIS / Sales Data Analyst / CRM Audit) at House Of Edtech — Ritik Mandal",
+        "body": "Hi House Of Edtech Hiring Team,\n\nI saw your recent Sales Operations Executive (MIS / Sales Data Analyst / CRM Audit) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-27T10:52:33.837845+00:00",
+      "updatedAt": "2026-12-27T10:52:33.837845+00:00"
+    },
+    {
+      "id": "job_1798368759_2",
+      "title": "Product & Business Analyst",
+      "company": "VLABS & SOLUTIONS",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-27T10:52:33.837845+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=c9ee15179a717bf9",
+      "easyApply": false,
+      "description": "Job Description\n\nWe are looking for a motivated and analytical Product & Business Analyst to join our team. The candidate will work closely with development teams, project managers, and business stakeholders to understand business requirements and translate them into functional specifications.\n\nThis role is suitable for freshers and beginners who are interested in software products, business analysis, and project coordination.\n\nKey Responsibilities\n\n* Understand and gather business requirements from clients and stakeholders.\n* Analyze business processes and identify areas for improvement.\n* Prepare Business Requirement Documents (BRD) and Functional Requirement Documents (FRD).\n* Create and maintain Software Requirement Specifications (SRS).\n* Coordinate with UI/UX designers and development teams.\n* Prepare workflow diagrams, process flows, and use cases.\n* Document product features, modules, and functionalities.\n* Participate in product discussions, testing, and demonstrations.\n* Coordinate with development and QA teams to ensure requirements are implemented correctly.\n* Track project progress and communicate updates to stakeholders.\n\nRequired Skills\n\n* Good analytical and problem-solving skills.\n* Excellent verbal and written communication.\n* Basic understanding of software development and project management.\n* Knowledge of MS Excel, Word, and PowerPoint.\n* Basic knowledge of flowcharts and documentation.\n* Interest in software products and business processes.\n* Willingness to learn new technologies and business domains.\n\nQualification\n\n* Bachelor's Degree in any discipline.\n* B.E / B.Tech / BCA / MCA / MBA candidates preferred.\n\nExperience\n\n* 0–2 Years\n* Freshers are welcome.\n\nJob Type\n\nFull-time\n\nSalary\n\nAs per company standards / Based on skills and experience.\n\nPay: From ₹15,000.00 per month\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for Product & Business Analyst at VLABS & SOLUTIONS.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to VLABS & SOLUTIONS's requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "VLABS & SOLUTIONS Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Product & Business Analyst at VLABS & SOLUTIONS — Ritik Mandal",
+        "body": "Hi VLABS & SOLUTIONS Hiring Team,\n\nI saw your recent Product & Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-27T10:52:33.837845+00:00",
+      "updatedAt": "2026-12-27T10:52:33.837845+00:00"
+    },
+    {
+      "id": "job_1798368758_1",
+      "title": "Business Performance & Intelligence Analyst",
+      "company": "ecofynd",
+      "location": "RJ, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-27T10:52:33.837845+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=958bc44f2fa9c45f",
+      "easyApply": false,
+      "description": "About Ecofynd\n\nEcofynd is a growing Indian home, garden, and décor brand offering products across planters, plant stands, gardening accessories, home décor, lighting, and lifestyle categories.\n\nOur business operates across multiple sales channels, including Amazon, other online marketplaces, our Shopify D2C website, and B2B channels.\n\nAs we continue to expand our business, we are looking to strengthen our business intelligence and performance improvement function.\n\nWe believe that every business activity generates data, and that data should translate into better decisions, improved efficiency, higher profitability, and sustainable growth.\n\nRole Overview\n\nWe are looking for a highly analytical, commercially minded, and proactive **Business Performance & Intelligence Analyst** who will take ownership of analyzing Ecofynd's overall business performance.\n\nThe individual will study data across all business functions, identify performance gaps, uncover opportunities, investigate operational inefficiencies, and develop actionable recommendations to improve business outcomes.\n\nThis is not a traditional reporting or MIS role.\n\nThe primary responsibility is to understand what is happening across the business, identify why it is happening, determine what can be improved, and drive the respective teams towards implementing those improvements.\n\nThe individual will work closely with marketing, e-commerce, account management, finance, procurement, warehouse, operations, product development, and quality teams.\n\n**The ultimate objective is to continuously improve Ecofynd's revenue, profitability, operational efficiency, product performance, and overall business health through data-driven decision-making.**\n\nKey Responsibilities  \n1. Overall Business Performance Analysis\n\n* Analyze the overall performance of Ecofynd across all business channels and departments.\n* Consolidate and study business data from Amazon, Flipkart, other marketplaces, Shopify, B2B sales, and internal business systems.\n* Monitor revenue, order volumes, growth rates, margins, expenses, and contribution profitability.\n* Identify business trends, deviations, bottlenecks, and underperforming areas.\n* Conduct SKU-wise, category-wise, marketplace-wise, and channel-wise performance analysis.\n* Identify growth opportunities and areas where business performance can be improved.\n* Develop business performance dashboards and management reports.\n* Provide actionable insights to management rather than simply presen",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "API",
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, SQL, tailored for Business Performance & Intelligence Analyst at ecofynd.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to ecofynd's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "ecofynd Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Performance & Intelligence Analyst at ecofynd — Ritik Mandal",
+        "body": "Hi ecofynd Hiring Team,\n\nI saw your recent Business Performance & Intelligence Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-27T10:52:33.837845+00:00",
+      "updatedAt": "2026-12-27T10:52:33.837845+00:00"
+    },
+    {
+      "id": "job_1798368755_0",
+      "title": "Business & Marketing Analyst",
+      "company": "Lagom Retail Private Limited",
+      "location": "DL, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-27T10:52:33.837845+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=01538f2bf0ded562",
+      "easyApply": false,
+      "description": "Business & Marketing Analyst\n\n**Salary:** ₹3,00,000 – ₹4,20,000 per year  \n**Job Type:** Full-time  \n**Location:** Azadpur, Delhi  \n**Work Mode:** On-site\n\nJob Summary\n\nWe are looking for a **Business & Marketing Analyst** who is strong with numbers, data, and analysis. The candidate will help us understand business performance, marketing results, customer trends, and market opportunities through accurate reporting and insights.\n\nThis role is suitable for someone with a strong foundation in mathematics, statistics, and Excel, and an interest in business and marketing analytics.\n\nResponsibilities\n\n* Analyze business, sales, customer, and marketing data.\n* Prepare reports and summaries for management.\n* Use Excel for data cleaning, calculations, analysis, and reporting.\n* Track marketing campaign performance and highlight improvement areas.\n* Identify trends, patterns, and insights from data.\n* Support business teams with data-backed recommendations.\n* Maintain accuracy in reports and databases.\n* Present findings in a clear and simple manner.\n\nRequired Skills\n\n* Strong knowledge of **mathematics and statistics.**\n* Excellent Microsoft Excel skills.\n* Good analytical and logical thinking.\n* Attention to detail.\n* Ability to work with data and interpret results.\n* Good communication skills.\n\nGood to Have\n\n* SQL\n* Power BI\n* Python\n\nQualification\n\nWe are open to hiring candidates from the following backgrounds:\n\n* Mathematics Honours\n* Statistics or related degree\n* B.Com with strong mathematics and statistics skills\n* Any graduate with strong quantitative and analytical ability\n\nFreshers may also apply if they have the required skills.\n\nCompensation\n\nThe salary range for this position is **₹3 LPA to ₹4.2 LPA**, depending on skills and interview performance.\n\n**Apply**\n\nInterested candidates can apply with their updated resume.\n\nPay: ₹300,000.00 - ₹420,000.00 per year\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Business & Marketing Analyst at Lagom Retail Private Limited.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Lagom Retail Private Limited's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Lagom Retail Private Limited Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business & Marketing Analyst at Lagom Retail Private Limited — Ritik Mandal",
+        "body": "Hi Lagom Retail Private Limited Hiring Team,\n\nI saw your recent Business & Marketing Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-27T10:52:33.837845+00:00",
+      "updatedAt": "2026-12-27T10:52:33.837845+00:00"
+    },
     {
       "id": "job_1798326962_0",
       "title": "Associate, Operations",
