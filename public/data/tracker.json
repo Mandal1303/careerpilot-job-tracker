@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-27T17:14:04.295994+00:00"
+      "lastRunAt": "2026-12-27T21:45:17.311743+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,86 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798407926_1",
+      "title": "TECHNO FUNCTIONAL CONSULTANT L1",
+      "company": "Wipro",
+      "location": "Pune Division, Maharashtra, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-27T21:45:17.311743+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4506612819",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for TECHNO FUNCTIONAL CONSULTANT L1 at Wipro.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Wipro's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Wipro Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "TECHNO FUNCTIONAL CONSULTANT L1 at Wipro — Ritik Mandal",
+        "body": "Hi Wipro Hiring Team,\n\nI saw your recent TECHNO FUNCTIONAL CONSULTANT L1 opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-27T21:45:17.311743+00:00",
+      "updatedAt": "2026-12-27T21:45:17.311743+00:00"
+    },
+    {
+      "id": "job_1798407919_0",
+      "title": "Data Analyst",
+      "company": "Techmcloud Innovation",
+      "location": "TS, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-27T21:45:17.311743+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=beeed668ce346ab5",
+      "easyApply": false,
+      "description": "We're Hiring: Data Analyst\n\n**Job Location:** Hyderabad, Telangana  \n**Experience:** Freshers & Experienced  \n**Employment Type:** Full-Time\n\nAre you passionate about working with data, analyzing trends, and transforming raw data into meaningful business insights? We are looking for enthusiastic and talented **Data Analysts** to join our growing team in Hyderabad!\n\nJob Responsibilities\n\n* Collect, clean, validate, and analyze data from multiple sources.\n* Create interactive dashboards and reports.\n* Work with stakeholders to understand business requirements.\n* Identify trends, patterns, and insights to support business decisions.\n* Prepare regular reports and maintain data accuracy.\n* Present analytical findings in a clear and effective manner.\n\nRequired Skills\n\n* Good knowledge of MS Excel.\n* Basic to advanced knowledge of SQL.\n* Understanding of Power BI or Tableau.\n* Knowledge of data visualization and data analysis.\n* Basic knowledge of Python is an added advantage.\n* Strong analytical and problem-solving skills.\n* Good communication skills.\n\nEligibility Criteria\n\n* Freshers and experienced candidates can apply.\n* Bachelor's degree in any relevant discipline.\n* Candidates with knowledge of Excel, SQL, Power BI, or Tableau are preferred.\n* Willingness to learn and grow in a professional environment.\n\nWhat We Offer\n\n* Competitive salary based on skills and experience.\n* Learning and career growth opportunities.\n* Friendly and professional work environment.\n* Opportunity to work on real-time projects.\n\n**Work Location:** Hyderabad, Telangana  \n**Experience:** 0–5 Years (Freshers & Experienced Both Welcome)\n\nHow to Apply?\n\nInterested candidates can share their updated resume at:\n\nPay: ₹509,000.00 - ₹1,320,000.00 per year\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Data Analyst at Techmcloud Innovation.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Techmcloud Innovation's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Techmcloud Innovation Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Data Analyst at Techmcloud Innovation — Ritik Mandal",
+        "body": "Hi Techmcloud Innovation Hiring Team,\n\nI saw your recent Data Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-27T21:45:17.311743+00:00",
+      "updatedAt": "2026-12-27T21:45:17.311743+00:00"
+    },
     {
       "id": "job_1798391714_7",
       "title": "Transfer Agency Business Analysis, Senior Associate",
