@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-27T10:52:33.837845+00:00"
+      "lastRunAt": "2026-12-27T17:14:04.295994+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,330 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798391714_7",
+      "title": "Transfer Agency Business Analysis, Senior Associate",
+      "company": "State Street",
+      "location": "Mumbai Metropolitan Region",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-27T17:14:04.295994+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4506638585",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Transfer Agency Business Analysis, Senior Associate at State Street.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to State Street's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "State Street Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Transfer Agency Business Analysis, Senior Associate at State Street — Ritik Mandal",
+        "body": "Hi State Street Hiring Team,\n\nI saw your recent Transfer Agency Business Analysis, Senior Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-27T17:14:04.295994+00:00",
+      "updatedAt": "2026-12-27T17:14:04.295994+00:00"
+    },
+    {
+      "id": "job_1798391700_6",
+      "title": "Transfer Agency Senior Business Analyst, Officer",
+      "company": "State Street",
+      "location": "Mumbai Metropolitan Region",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-27T17:14:04.295994+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4506647440",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Transfer Agency Senior Business Analyst, Officer at State Street.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to State Street's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "State Street Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Transfer Agency Senior Business Analyst, Officer at State Street — Ritik Mandal",
+        "body": "Hi State Street Hiring Team,\n\nI saw your recent Transfer Agency Senior Business Analyst, Officer opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-27T17:14:04.295994+00:00",
+      "updatedAt": "2026-12-27T17:14:04.295994+00:00"
+    },
+    {
+      "id": "job_1798391685_5",
+      "title": "Consultant II",
+      "company": "EXL",
+      "location": "Gurugram, Haryana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-27T17:14:04.295994+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4446583361",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Consultant II at EXL.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to EXL's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "EXL Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Consultant II at EXL — Ritik Mandal",
+        "body": "Hi EXL Hiring Team,\n\nI saw your recent Consultant II opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-27T17:14:04.295994+00:00",
+      "updatedAt": "2026-12-27T17:14:04.295994+00:00"
+    },
+    {
+      "id": "job_1798391662_4",
+      "title": "Business Analyst – Veeva Vault",
+      "company": "Talentgigs",
+      "location": "Hyderabad, Telangana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-27T17:14:04.295994+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4505510530",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst – Veeva Vault at Talentgigs.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Talentgigs's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Talentgigs Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst – Veeva Vault at Talentgigs — Ritik Mandal",
+        "body": "Hi Talentgigs Hiring Team,\n\nI saw your recent Business Analyst – Veeva Vault opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-27T17:14:04.295994+00:00",
+      "updatedAt": "2026-12-27T17:14:04.295994+00:00"
+    },
+    {
+      "id": "job_1798391649_3",
+      "title": "Banking - Business Analytics Sr Analyst - Assistant Vice President",
+      "company": "Citi",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-27T17:14:04.295994+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=9f3acc52638ebe92",
+      "easyApply": false,
+      "description": "**Job Overview**\n----------------\n\n**Banking IGS: Business Execution Team, Mumbai**\n\n**Business Execution team is primarily involved in assisting Business Managers with –**\n\n* **Perform analysis to help the Business Manager and Senior Management Team to plan and strategize effectively.**\n* **Responsible for running and analyzing internal business metrics data (client revenue, returns, backlog management, client calling, exposure, risk capital, etc.) and wallet analysis.**\n* **Supporting various franchise initiatives and internal strategy presentations**\n* **Client Coverage / Attribute changes with CIS and Toolbox team**\n\n**Role Outline/Job Summary**\n\n* **Support the Business Manager in the day-to-day running of respective franchise units with a focus on conducting analysis and research which will inform strategic decisions.**\n* **Participate in planning, execution and follow ups of Management disciplines including franchise reviews, client planning, and project specific items.**\n* **Communication with bankers, Business Managers and product partners on business metrics, including client prioritization, coverage, revenue, returns, pipeline.**\n* **Preparing reports and presentations on franchise performance for presentation to senior management, focusing on revenue and backlog analysis, as well as calling intensity Analysis around budgeting by client and by product, and reviews of the target market**\n* **Conducting revenue analysis – including investigations in case of missing or incorrect booking of revenues and work with partnering teams and product partners to ensure that revenues are properly recorded.**\n* **Analysis around wallet data and tracking Wallet Ranking and Market Share, including querying wallet data where discrepancies with Citi’s internal system are found.**\n* **Various reporting and analyses related to various metrics, such as Revenues, Wallet, Outstanding and Unused Commitment (OSUC); GAAP Assets; Risk Weighted Assets (RWA); ROTCE; which helps senior management to run the franchise**\n* **Add value to routine deliverables through self-analysis and by providing additional commentary.**\n* **Support and mentor junior team members while creating a constructive learning environment by sharing knowledge and experiences.**\n* **Step-up and support seniors with planning and execution of complex projects and team initiatives**\n\n-\n\n**Job Family Group:**\n---------------------\n\nDecision Management\n\n-\n\n**Job Family:**\n---------------\n\nBusiness Analysis\n\n-",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [
+          "API"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for Banking - Business Analytics Sr Analyst - Assistant Vice President at Citi.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Citi's requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Citi Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Banking - Business Analytics Sr Analyst - Assistant Vice President at Citi — Ritik Mandal",
+        "body": "Hi Citi Hiring Team,\n\nI saw your recent Banking - Business Analytics Sr Analyst - Assistant Vice President opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-27T17:14:04.295994+00:00",
+      "updatedAt": "2026-12-27T17:14:04.295994+00:00"
+    },
+    {
+      "id": "job_1798391646_2",
+      "title": "Business Analyst Intern",
+      "company": "Biztech Consulting & Solutions",
+      "location": "GJ, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-27T17:14:04.295994+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=b65dd065bf804b6a",
+      "easyApply": false,
+      "description": "**Position:** Business Analyst Intern  \n**Duration:** 6 Months Internship + Full-Time Job Opportunity\n\n**Required Excellent Communication Skills**\n\n**Job Description:**\n\n* Gather and analyse business requirements.\n* Prepare BRDs, FRDs, and process documentation.\n* Coordinate with technical and business teams.\n* Perform data analysis and prepare reports.\n* Assist in identifying business challenges and suggesting solutions.\n* Support project documentation and workflow improvements.\n\n**Required Skills:**\n\n* Strong analytical and problem-solving skills.\n* Good communication and documentation skills.\n* Basic knowledge of MS Excel, SQL, and PowerPoint.\n* Understanding of business processes.\n* Freshers with a relevant educational background can apply.\n\nPay: ₹9,000.00 - ₹10,000.00 per month\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "BRDs",
+          "FRDs",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Business Analyst Intern at Biztech Consulting & Solutions.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Biztech Consulting & Solutions's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Biztech Consulting & Solutions Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst Intern at Biztech Consulting & Solutions — Ritik Mandal",
+        "body": "Hi Biztech Consulting & Solutions Hiring Team,\n\nI saw your recent Business Analyst Intern opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-27T17:14:04.295994+00:00",
+      "updatedAt": "2026-12-27T17:14:04.295994+00:00"
+    },
+    {
+      "id": "job_1798391646_1",
+      "title": "Compliance Disclosure of Interest Data Analyst",
+      "company": "JPMorganChase",
+      "location": "TS, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-27T17:14:04.295994+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=6a500cb242da9fc6",
+      "easyApply": false,
+      "description": "**JOB DESCRIPTION**  \n  \n  \n\nJoin a central Compliance function focused on meeting regulatory and transparency requirements across jurisdictions. You will help aggregate and monitor global positions and thresholds, prepare filings and reconciliations, and respond to issuer, regulator, and exchange inquiries. In parallel, you will support the design, development, implementation, and validation of analytics, automation modules, and risk models that strengthen disclosure-of-interest compliance controls. This role involves extensive work with large trade, position, and risk datasets, along with dashboard and scorecard reporting. You will partner with stakeholders across lines of business, Compliance, and technology teams to drive accurate reporting, strong data governance, and continuous process improvement.\n\n**Job summary:**\n\nAs a **Disclosure of Interest Data Analyst** within **Compliance**, you will help the firm meet regulatory and transparency requirements by\n\naggregating and monitoring global positions and thresholds, preparing filings and reconciliations, and responding to issuer, regulator, and exchange inquiries across jurisdictions. You will also support the design, development, implementation, and validation of analytics, automation modules, and risk models that strengthen disclosure-of-interest compliance controls. You will work extensively with large trade, position, and risk datasets to perform rule-based and advanced analytics and produce reporting such as dashboards and scorecards. You will partner with stakeholders across lines of business, Compliance, and technology teams to support accurate reporting, strong data governance, and continuous process improvement.\n\n**Job responsibilities:**\n\n* **Monitor** and **analyze** shareholder disclosure obligations, foreign ownership limits, beneficial ownership transparency disclosures, and related threshold-based reporting requirements across jurisdictions.\n* **Aggregate** global positions across lines of business, **perform** impact analysis on shareholdings, and **support** defined internal thresholds and applicable laws and regulations.\n* **Prepare** and **submit** regulatory filings and supporting transaction and position reconciliations, where applicable.\n* **Conduct** rule-based data collation, validation checks, and analytics to support timely and accurate responses to issuer, regulator, and exchange inquiries.\n* **Review**, **implement**, and **enhance** control procedures to reflect evolving pr",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Compliance Disclosure of Interest Data Analyst at JPMorganChase.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to JPMorganChase's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "JPMorganChase Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Compliance Disclosure of Interest Data Analyst at JPMorganChase — Ritik Mandal",
+        "body": "Hi JPMorganChase Hiring Team,\n\nI saw your recent Compliance Disclosure of Interest Data Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-27T17:14:04.295994+00:00",
+      "updatedAt": "2026-12-27T17:14:04.295994+00:00"
+    },
+    {
+      "id": "job_1798391645_0",
+      "title": "Business Analyst",
+      "company": "Vplak India Pvt ltd.",
+      "location": "HR, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-27T17:14:04.295994+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=1bc4ad88a963a672",
+      "easyApply": false,
+      "description": "**About VPLAK**\n\nVPLAK is a fast-growing company driven by strong execution, innovation, and customer-centric operations. We are looking for a sharp, people-first **Business Analyst** who doesn’t just crunch numbers—someone who can own outcomes, manage key clients, solve real-world business problems, and lead teams effectively.\n\n**About the Role**\n\nThis is a high-ownership, hybrid role at the intersection of **business strategy, client handling, and operations**. You will bridge the gap between data, leadership, clients, and internal teams—turning insights into action and ensuring seamless execution across the board.\n\n**What You Will Do**\n\n* **Strategic Problem Solving:** Analyze sales, e-commerce, and operational workflows to spot gaps, eliminate bottlenecks, and unlock growth opportunities.\n* **Client & Stakeholder Management:** Act as a primary point of contact for key clients and internal department heads—leading requirement gathering, business reviews, and escalations with clarity and composure.\n* **People Management & Leadership:** Guide and mentor junior team members/coordinators, delegate effectively, and drive accountability across cross-functional teams (sales, ops, tech, and support).\n* **Data-Backed Decision Making:** Track KPIs, build actionable dashboards, and present clear recommendations to leadership.\n* **Process & SOP Improvement:** Design scalable Standard Operating Procedures (SOPs) and oversee the smooth rollout of new initiatives and client onboardings.\n\n**What We’re Looking For**\n\n* Bachelor’s degree in Business, Commerce, Engineering, Economics, or a related field (MBA is a plus).\n* **[3–6 years]** of experience as a Business Analyst, Operations Manager, Consultant, or Account/Project Manager—preferably in e-commerce, retail, or fast-paced tech environments.\n* **Strong Client Handling:** Confident communicator who can manage expectations, navigate tough conversations, and build lasting trust.\n* **Proven Leadership:** Ability to manage people, align diverse teams, and resolve conflicts without friction.\n* **Analytical Comfort:** Strong proficiency in Excel/Google Sheets and BI tools (Power BI, Tableau, or Looker Studio). Basic SQL is a bonus.\n* **Ownership Mindset:** Proactive, structured, and focused on real business impact—not just reports.\n\nJob Type: Full-time\n\nPay: ₹300,000.00 - ₹500,000.00 per month\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 66,
+        "alignedSkills": [
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Requirement Gathering, SQL, tailored for Business Analyst at Vplak India Pvt ltd..",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Vplak India Pvt ltd.'s requirements.",
+          "Highlighted hands-on delivery in Requirement Gathering, SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Vplak India Pvt ltd. Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at Vplak India Pvt ltd. — Ritik Mandal",
+        "body": "Hi Vplak India Pvt ltd. Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Requirement Gathering, SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-27T17:14:04.295994+00:00",
+      "updatedAt": "2026-12-27T17:14:04.295994+00:00"
+    },
     {
       "id": "job_1798368880_8",
       "title": "Kinaxis Lead Analyst",
