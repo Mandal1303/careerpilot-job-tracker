@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-28T01:52:08.648403+00:00"
+      "lastRunAt": "2026-12-28T09:07:44.061527+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,423 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798448899_9",
+      "title": "Design Implementation - Technology Transfer",
+      "company": "Molbio Diagnostics",
+      "location": "Goa, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-28T09:07:44.061527+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504779177",
+      "easyApply": false,
+      "description": "Design Implementation - Technology Transfer at Molbio Diagnostics",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Design Implementation - Technology Transfer at Molbio Diagnostics.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Molbio Diagnostics's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Molbio Diagnostics Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Design Implementation - Technology Transfer at Molbio Diagnostics — Ritik Mandal",
+        "body": "Hi Molbio Diagnostics Hiring Team,\n\nI saw your recent Design Implementation - Technology Transfer opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-28T09:07:44.061527+00:00",
+      "updatedAt": "2026-12-28T09:07:44.061527+00:00"
+    },
+    {
+      "id": "job_1798448889_8",
+      "title": "SAP BTP Generative AI",
+      "company": "Spectrum Talent Management",
+      "location": "Remote, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-28T09:07:44.061527+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=c9f744e41b85cf89",
+      "easyApply": false,
+      "description": "**Project Role :** Custom Software Engineer  \n**Project Role Description :** Develop custom software solutions to design, code, and enhance components across systems or applications. Use modern frameworks and agile practices to deliver scalable, high-performing solutions tailored to specific business needs.  \n**Must have skills :** SAP Gen AI Hub  \nMinimum **7.5** year(s) of experience is required\n\nSummary:\n\nWe are Seeking a forward-thinking professional with an AI-first mindset to to design, build, and operationalize enterprise-grade SAP GenAI solutions & experience with with the SAP Business Technology Platform (BTP) & other AI cloud platforms  \nThe ideal candidate will combine deep expertise in AI Core, Generative AI Hub, Large Language Models (LLMs), and Knowledge Graphs with hands-on experience orchestrating intelligent pipelines using LangChain / LangGraph frameworks, Vector Engines, and Retrieval-Augmented Generation (RAG) architectures.  \nYou will work with multi-disciplinary teams to embed Generative AI into SAP-centric business applications and processes, ensuring scalability, compliance, and measurable business impact.\n\n**Prerequisite for RDE:**  \nTranslate business processes into AI-driven workflows, integrating Agentic AI patterns and SAP s AI services to deliver scalable, intelligent, and automation-ready applications.  \nOwn end-to-end implementation, from data and model integration through solution architecture, development, testing, and deployment within SAP landscapes and customer environments.  \nCollaborate cross-functionally with product, engineering, data, and customer teams to drive AI adoption, optimize models in production, and continuously enhance solution quality and impact.  \nExperience with Transforming SAP Business processes with AI & infusing Agentic AI innovations in SAP space.  \nStrategic thinking, client-focused articulation & effective demo/communication experience.\n\n**Industry & Function Roles:**  \nSAP Process AI & Innovations Expert in Supply Chain or FI or Industry Space, Nice to have - Experience with BPM & tools like Signavio  \nGood understanding of SAP standard AI features & setup  \nFor functional & industrial roles, a fair understanding of AI technologies and how it influences business processes  \nSAP Certifications preferred - SAP Certified Associate - Positioning SAP Business AI Solutions as part of SAP Business Suite\n\n**Roles & Responsibilities:**   \n- Lead AI-driven solution design and delivery using Generative a",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "ATS",
+          "LMS"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "API",
+          "Agile"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in ATS, LMS, tailored for SAP BTP Generative AI at Spectrum Talent Management.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Spectrum Talent Management's requirements.",
+          "Highlighted hands-on delivery in ATS, LMS through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Spectrum Talent Management Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "SAP BTP Generative AI at Spectrum Talent Management — Ritik Mandal",
+        "body": "Hi Spectrum Talent Management Hiring Team,\n\nI saw your recent SAP BTP Generative AI opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (ATS, LMS), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-28T09:07:44.061527+00:00",
+      "updatedAt": "2026-12-28T09:07:44.061527+00:00"
+    },
+    {
+      "id": "job_1798448888_7",
+      "title": "Associate Program Director – RPS",
+      "company": "Society for Nutrition Education & Health Action",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-28T09:07:44.061527+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=02180e0f38db7610",
+      "easyApply": false,
+      "description": "Associate Program Director – RPS\n\n**Location:** Mumbai, Maharashtra  \n**Department:** Prevention of Violence against Women and Children (PVWC)  \n**Reports to:** Program Director  \n**Experience:** 10–12+ years  \n**Qualification:** Master's degree in Public Health, Social Work, Psychology, Development Studies, Sociology, Social Sciences or a related discipline.\n\nAbout SNEHA\n\nSNEHA (Society for Nutrition, Education and Health Action) is a Mumbai-based non-profit organisation working to improve the health, nutrition and safety of women and children living in vulnerable urban informal settlements.\n\nAbout the Role\n\nThe Associate Program Director will provide strategic leadership for the development, implementation and scaling of SNEHA's Prevention of Violence against Women and Children initiatives, with a focus on Community Stewardship, Health Systems Strengthening and strategic institutional partnerships.\n\nKey Responsibilities\n\n* Lead the development and institutionalisation of the Community Stewardship Model.\n* Strengthen partnerships with government departments, municipal corporations, academic institutions and civil society organisations.\n* Drive health systems strengthening and improve linkages between communities and public services.\n* Lead programme model development, evidence generation, documentation and scaling initiatives.\n* Identify opportunities for institutional partnerships and government-led adoption of programme models.\n* Provide programme oversight, team mentoring and strategic coordination.\n* Oversee programme budgets, donor compliance, monitoring and evaluation, and reporting.\n\nCandidate Profile\n\n* 10–12+ years of relevant experience, including programme leadership.\n* Strong experience in community development, public health, gender-based violence or related development sectors.\n* Demonstrated expertise in government engagement and institutional partnerships.\n* Experience in programme design, systems strengthening, evidence generation and scaling.\n* Strong leadership, stakeholder management and team management skills.\n\n**How to Apply:** Interested candidates can share their updated CV at recruitment@snehamumbai.org with the subject line **Associate Program Director – RPS**.\n\nPay: From ₹90,000.00 per month\n\nBenefits:\n\n* Provident Fund\n\nApplication Question(s):\n\n* 3. Do you have experience managing large-scale community development programmes?\n* 5. Do you have experience in institutional partnerships and programme scaling?\n\nEducation:\n\n* Master",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Program Director – RPS at Society for Nutrition Education & Health Action.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Society for Nutrition Education & Health Action's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "recruitment@snehamumbai.org",
+        "hiringManagerName": "Society for Nutrition Education & Health Action Hiring Team",
+        "hiringManagerTitle": "Society for Nutrition Education & Health Action Recruiting",
+        "emailSource": "Found in job description",
+        "subject": "Associate Program Director – RPS at Society for Nutrition Education & Health Action — Ritik Mandal",
+        "body": "Hi Society for Nutrition Education & Health Action Hiring Team,\n\nI saw your recent Associate Program Director – RPS opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-28T09:07:44.061527+00:00",
+      "updatedAt": "2026-12-28T09:07:44.061527+00:00"
+    },
+    {
+      "id": "job_1798448888_6",
+      "title": "Electrical & Automation Engineer (12 months Contract)",
+      "company": "The Coca-Cola Company",
+      "location": "GJ, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-28T09:07:44.061527+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=4f3a5ff607b6991d",
+      "easyApply": false,
+      "description": "**Job Description Summary:**\n\n**This is a 12 Months Contract**  \n  \n**Key Job Responsibilities**\n\nAs an Automation Engineer, you’re expected to work closely with CAPEX projects, Engineering maintenance team, Facility team, Vendors and service providers in supporting CAPEX setup and plant operation by improving and maintaining automation & digitization system in manufacturing shop floor and building management systems.\n\nYou’re expected to possess technical knowledge of Allen-Bradley, Siemens, and Mitsubishi PLCs, as well as expertise in Ethernet, FT View, SIEMENS TIA, and Ignition portal. Skilled in troubleshooting, preventive maintenance, and system modifications to enhance safety and efficiency. Proficient in SAP master data, batch control, MES, and IoT platforms. Demonstrates analytical acumen for decision-making based on accurate data and excels as a collaborative team member, fostering synergy and trust.\n\n  \n\n* Contribute for review & updating of Site Master Plan\n* Support Planning & execution of Capital projects.\n* Coordinate with vendors & procurement department for techno-commercial details.\n* Coordinate with contractor / vendor for compliance with the KORE & other legal requirements.\n* Participate in periodic review & monitoring of projects through site meetings, visit to the Supplier for inspection & Coordinate during installation & commissioning activities, to ensure on time & within budget completion.\n* Participate in validation of the equipment / process & Impart training to stakeholders.\n\n* Complete the capitalization & asset tagging process.\n* Execute Automation & Digitization Projects\n* Draft user requirement specifications for automation & digitization projects\n* Develop software codes for minor process improvement projects.\n* Liaise with equipment vendors to ensure compliance to specifications (e.g. attend kick-off meetings, Factory Acceptance tests, etc.)\n* Direct and monitor vendor activities during site installation and commissioning to ensure system is delivered as per design documents.\n* Ensures that the operations and activities carried out are in accordance with the duties and responsibilities for EHS as specified by Company Policy and relevant statutory provisions.\n* Maintain Shop floor control system.\n* Work closely with vendor helpdesk for software related issues and propose solution if necessary.\n* Prepare troubleshooting report, conduct training to engineering and operations personnel to prevent future occurrence.\n* Propose and",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "API",
+          "Agile",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Electrical & Automation Engineer (12 months Contract) at The Coca-Cola Company.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to The Coca-Cola Company's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "The Coca-Cola Company Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Electrical & Automation Engineer (12 months Contract) at The Coca-Cola Company — Ritik Mandal",
+        "body": "Hi The Coca-Cola Company Hiring Team,\n\nI saw your recent Electrical & Automation Engineer (12 months Contract) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-28T09:07:44.061527+00:00",
+      "updatedAt": "2026-12-28T09:07:44.061527+00:00"
+    },
+    {
+      "id": "job_1798448887_5",
+      "title": "Associate Program Director - PSI",
+      "company": "Society for Nutrition Education & Health Action",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-28T09:07:44.061527+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=adc11372fed05b6c",
+      "easyApply": false,
+      "description": "Associate Program Director – PSI\n\n**Location:** Mumbai (Kurla and program locations)  \n**Department:** Prevention of Violence against Women and Children (PVWC)  \n**Experience:** 10–12+ Years  \n**Qualification:** Master's degree in Social Work, Public Health, Gender Studies, Development Studies or a related discipline.\n\nAbout SNEHA\n\nSNEHA (Society for Nutrition, Education and Health Action) is a Mumbai-based non-profit organisation working to improve the health, nutrition and safety of women and children living in vulnerable urban informal settlements.\n\nRole Overview\n\nWe are looking for an experienced professional to provide strategic and operational leadership for SNEHA's Prevention of Violence against Women and Children (PVWC) programme. The role involves leading multi-location interventions, strengthening institutional partnerships, ensuring programme quality and driving the integration and scaling of community-based approaches to prevent and respond to gender-based violence (GBV).\n\nKey Responsibilities\n\n* Provide strategic leadership and oversee the implementation of multi-site GBV prevention and response initiatives.\n* Lead programme planning, budgeting, grant management, donor reporting and strategic execution.\n* Oversee Community Stewardship interventions, including community outreach, volunteer engagement, de-addiction, couple-focused interventions, counselling and mental health services.\n* Strengthen partnerships with legal institutions, police, government departments and public health systems.\n* Drive integration of PVWC interventions with SNEHA's other health programmes across different locations.\n* Guide and mentor programme teams and ensure effective resource and performance management.\n* Oversee monitoring, evaluation, data quality and programme reporting.\n* Ensure financial, operational, donor and organisational compliance.\n\nDesired Candidate Profile\n\n* 10–12+ years of relevant experience in the development sector, with strong expertise in gender-based violence, women's empowerment or child protection.\n* Demonstrated experience in strategic programme leadership and managing multi-location projects.\n* Strong understanding of GBV prevention, survivor support and community-based intervention models.\n* Proven experience in government engagement and legal, police and institutional partnerships.\n* Experience in programme design, scaling, budgeting, donor management and monitoring and evaluation.\n* Strong team leadership, stakeholder management and ",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Program Director - PSI at Society for Nutrition Education & Health Action.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Society for Nutrition Education & Health Action's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "recruitment@snehamumbai.org",
+        "hiringManagerName": "Society for Nutrition Education & Health Action Hiring Team",
+        "hiringManagerTitle": "Society for Nutrition Education & Health Action Recruiting",
+        "emailSource": "Found in job description",
+        "subject": "Associate Program Director - PSI at Society for Nutrition Education & Health Action — Ritik Mandal",
+        "body": "Hi Society for Nutrition Education & Health Action Hiring Team,\n\nI saw your recent Associate Program Director - PSI opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-28T09:07:44.061527+00:00",
+      "updatedAt": "2026-12-28T09:07:44.061527+00:00"
+    },
+    {
+      "id": "job_1798448886_4",
+      "title": "Business Analyst – Veeva Vault",
+      "company": "Talentgigs",
+      "location": "Hyderabad, Telangana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-28T09:07:44.061527+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4505559173",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst – Veeva Vault at Talentgigs.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Talentgigs's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "hr@talentgigs.in",
+        "hiringManagerName": "Talentgigs Hiring Team",
+        "hiringManagerTitle": "Talentgigs Recruiting",
+        "emailSource": "Public company site (https://talentgigs.in/contact)",
+        "subject": "Business Analyst – Veeva Vault at Talentgigs — Ritik Mandal",
+        "body": "Hi Talentgigs Hiring Team,\n\nI saw your recent Business Analyst – Veeva Vault opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-28T09:07:44.061527+00:00",
+      "updatedAt": "2026-12-28T09:07:44.061527+00:00"
+    },
+    {
+      "id": "job_1798448885_3",
+      "title": "Business Analyst / Scrum Master",
+      "company": "DataBEAT",
+      "location": "TS, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-28T09:07:44.061527+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=461d5ff9cba3c9d5",
+      "easyApply": false,
+      "description": "**Role Overview**\n\nWe are seeking a proactive and detail-oriented BA / Scrum Master to manage business requirements, project delivery and Agile processes. The ideal candidate will work closely with clients and internal teams to ensure smooth execution, effective communication, and high-quality project outcomes.\n\n**Key Responsibilities**\n\n**Business Analysis & Client Engagement**\n\n* Gather, analyze, and document business and functional requirements.\n* Conduct stakeholder meetings to understand business needs and objectives.\n* Translate requirements into user stories, workflows, acceptance criteria, and actionable tasks.\n* Create and maintain BRDs, FRDs, process flows, and related documentation.\n* Collaborate with technical teams to ensure accurate implementation.\n\n**Project Management & Agile Delivery**\n\n* Manage multiple projects, timelines, milestones, and resource allocation.\n* Facilitate Agile ceremonies including sprint planning, stand-ups, retrospectives, and backlog grooming.\n* Track project progress, risks, dependencies, and KPIs.\n* Coordinate cross-functional teams to ensure timely and quality delivery.\n\n**Process Improvement & Documentation**\n\n* Maintain project, QA, and process documentation including SoWs and SOPs.\n* Identify process improvements and support best practices for Agile delivery and QA.\n* Serve as the primary point of contact for clients and internal teams.\n* Communicate project updates, risks, blockers, and testing progress proactively.\n\n**Required Skills & Qualifications**\n\n* 2–5 years of experience in Business Analysis, Project Management, Scrum Master, or hybrid roles.\n* Strong understanding of SDLC, STLC, Agile, Scrum, and Waterfall methodologies.\n* Scrum certification (CSM, PSM, or equivalent) preferred.\n* Experience with JIRA, Confluence, Sharepoint or similar tools.\n* Strong analytical, problem-solving, organizational, and stakeholder management skills.\n* Excellent verbal and written communication abilities.\n* Basic understanding of SQL, APIs, data analytics, or BI tools is a plus.\n\n**Skills & Attributes**\n\n* Strong leadership and coordination capabilities.\n* Detail-oriented with a quality-focused mindset.\n* Ability to manage multiple priorities in fast-paced environments.\n* Collaborative, proactive, and process-driven approach.\n* Strong communication, negotiation, and facilitation skills.\n\n### **Information Security & ISO 27001 Compliance**\n\n### **Security is at the heart of everything we do. In this role, you will be stric",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 50,
+        "alignedSkills": [
+          "Business Analysis",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Jira",
+          "Confluence",
+          "BRDs",
+          "FRDs",
+          "API"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, SQL, tailored for Business Analyst / Scrum Master at DataBEAT.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to DataBEAT's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "DataBEAT Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst / Scrum Master at DataBEAT — Ritik Mandal",
+        "body": "Hi DataBEAT Hiring Team,\n\nI saw your recent Business Analyst / Scrum Master opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-28T09:07:44.061527+00:00",
+      "updatedAt": "2026-12-28T09:07:44.061527+00:00"
+    },
+    {
+      "id": "job_1798448880_2",
+      "title": "Business Analyst - US Healthcare (EHR Domain)",
+      "company": "Fx31Labs Private Limited",
+      "location": "UP, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-28T09:07:44.061527+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=cce94d39b333a374",
+      "easyApply": false,
+      "description": "**Job Description:** Business Analyst - US Healthcare (EHR Domain)\n\n**Experience:** 3+ Years  \n**Work Location:** Noida , Sector 3\n\n**Work Mode** - Hybrid (3 days from office and 2 days WFH)**Shift timings** - From 2pm\n\n**About the Role**\n\nWe are looking for Business Analyst with experience in the US Healthcare domain, particularly in Electronic Health Records (EHR) systems.\n\nThe ideal candidate should have a strong understanding of US healthcare workflows, clinical and administrative processes, and EHR functionalities. The candidate will work closely with healthcare stakeholders, product teams, developers, and QA teams to understand business requirements and translate them into functional specifications for healthcare technology solutions.\n\n**Key Responsibilities**\n\n* Gather, analyze, and document business requirements from healthcare clients and stakeholders.\n* Understand and analyze US healthcare workflows, including patient registration, appointment scheduling, patient encounters, clinical documentation, medical records, and billing.\n* Work on EHR/EMR systems and understand their functional modules and workflows.\n* Prepare Business Requirement Documents (BRDs), Functional Requirement Documents (FRDs), user stories, use cases, and process flow diagrams.\n* Coordinate with product owners, developers, QA teams, and healthcare domain experts to ensure requirements are clearly understood and implemented.\n* Analyze existing healthcare workflows and identify gaps, process improvements, and system enhancement opportunities.\n* Support EHR integrations with external healthcare systems, laboratories, pharmacies, and other healthcare applications.\n* Understand healthcare interoperability standards such as HL7 and FHIR.\n* Participate in requirement walkthroughs, sprint planning, backlog grooming, UAT, and stakeholder review meetings.\n* Prepare UAT scenarios, test cases, and validate whether developed functionalities meet business requirements.\n* Ensure solutions align with applicable US healthcare regulations, including HIPAA requirements.\n* Maintain functional documentation and support implementation, release, and post-deployment activities.\n\n**Required Skills & Qualifications**\n\n* Experience as a Business Analyst in the US Healthcare domain.\n* Hands-on experience working with EHR/EMR systems and healthcare applications.\n* Strong understanding of US healthcare workflows, particularly:\n* Patient Registration and Patient Demographics\n* Appointment Scheduling and Pati",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 51,
+        "alignedSkills": [
+          "Requirement Gathering"
+        ],
+        "missingKeywords": [
+          "BRDs",
+          "FRDs",
+          "UAT",
+          "Agile",
+          "Scrum"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Requirement Gathering, tailored for Business Analyst - US Healthcare (EHR Domain) at Fx31Labs Private Limited.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Fx31Labs Private Limited's requirements.",
+          "Highlighted hands-on delivery in Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Fx31Labs Private Limited Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst - US Healthcare (EHR Domain) at Fx31Labs Private Limited — Ritik Mandal",
+        "body": "Hi Fx31Labs Private Limited Hiring Team,\n\nI saw your recent Business Analyst - US Healthcare (EHR Domain) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-28T09:07:44.061527+00:00",
+      "updatedAt": "2026-12-28T09:07:44.061527+00:00"
+    },
+    {
+      "id": "job_1798448879_1",
+      "title": "Business Analyst (Jaipur)",
+      "company": "Upsurge",
+      "location": "RJ, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-28T09:07:44.061527+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=88881a8f78a417bd",
+      "easyApply": false,
+      "description": "responsibilities\n\n Lead client meetings and workshops. Ask focused questions, understand business processes and pain points, and capture\n\nrequirements, decisions, assumptions, and open items accurately.\n\n Read government RFPs, tenders, statements of work, annexures, clarifications, and amendments. Extract functional, technical,\n\nsecurity, service-level, eligibility, and documentation requirements.\n\n Prepare requirement and compliance matrices that distinguish explicit requirements from interpretations. Identify gaps, dependencies,\n\ndeviations, risks, and questions for the client or bid team.\n\n Understand Sarv product capabilities and service boundaries. Work with product, engineering, security, operations, and commercial\n\nteams to assess solution fit and avoid unsupported commitments.\n\n Translate client needs into business requirement documents, software requirement specifications, user stories, use cases, process\n\nflows, data flows, interface requirements, acceptance criteria, and change requests as appropriate.\n\n Explain technical concepts clearly to clients and business needs clearly to engineers. Participate in solution discussions involving\n\nAPIs, integrations, data, authentication, deployment, security, and non-functional requirements.\n\n Maintain requirement traceability through design, development, testing, UAT, and sign-off. Resolve ambiguity early and keep\n\napproved scope separate from later enhancements.\n\n Support proposal and bid responses with accurate technical input, demonstrations, presentation material, and clarifications;\n\ncoordinate specialist review before final commitments are made.\n\n Review test scenarios and UAT results against agreed requirements. Help triage whether an observation is a defect, a clarification, or\n\na change in scope.\n\n Produce professional, concise client-facing documents and meeting records with version control, clear ownership, and timely follow-\n\nup.\n\n Use approved AI tools to accelerate document review, requirement extraction, drafting, comparison, and analysis. Verify every\n\nmaterial output against primary sources and protect confidential client and Sarv information.\n\nRequired qualifications and skills\n\n At least 5 years of relevant experience, with proven ownership of requirement gathering, analysis, and documentation for software\n\nproducts or enterprise projects.\n\n Hands-on experience reading government RFPs or tenders and preparing compliance responses or requirement matrices.\n\n Strong client co",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Requirement Gathering"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "API",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Requirement Gathering, tailored for Business Analyst (Jaipur) at Upsurge.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Upsurge's requirements.",
+          "Highlighted hands-on delivery in Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Upsurge Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst (Jaipur) at Upsurge — Ritik Mandal",
+        "body": "Hi Upsurge Hiring Team,\n\nI saw your recent Business Analyst (Jaipur) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-28T09:07:44.061527+00:00",
+      "updatedAt": "2026-12-28T09:07:44.061527+00:00"
+    },
+    {
+      "id": "job_1798448865_0",
+      "title": "Business Analyst (Jaipur)",
+      "company": "Innvocon Learning Solutions",
+      "location": "RJ, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-28T09:07:44.061527+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=86dd7aa773bf28dc",
+      "easyApply": false,
+      "description": "responsibilities\n\n Lead client meetings and workshops. Ask focused questions, understand business processes and pain points, and capture\n\nrequirements, decisions, assumptions, and open items accurately.\n\n Read government RFPs, tenders, statements of work, annexures, clarifications, and amendments. Extract functional, technical,\n\nsecurity, service-level, eligibility, and documentation requirements.\n\n Prepare requirement and compliance matrices that distinguish explicit requirements from interpretations. Identify gaps, dependencies,\n\ndeviations, risks, and questions for the client or bid team.\n\n Understand Sarv product capabilities and service boundaries. Work with product, engineering, security, operations, and commercial\n\nteams to assess solution fit and avoid unsupported commitments.\n\n Translate client needs into business requirement documents, software requirement specifications, user stories, use cases, process\n\nflows, data flows, interface requirements, acceptance criteria, and change requests as appropriate.\n\n Explain technical concepts clearly to clients and business needs clearly to engineers. Participate in solution discussions involving\n\nAPIs, integrations, data, authentication, deployment, security, and non-functional requirements.\n\n Maintain requirement traceability through design, development, testing, UAT, and sign-off. Resolve ambiguity early and keep\n\napproved scope separate from later enhancements.\n\n Support proposal and bid responses with accurate technical input, demonstrations, presentation material, and clarifications;\n\ncoordinate specialist review before final commitments are made.\n\n Review test scenarios and UAT results against agreed requirements. Help triage whether an observation is a defect, a clarification, or\n\na change in scope.\n\n Produce professional, concise client-facing documents and meeting records with version control, clear ownership, and timely follow-\n\nup.\n\n Use approved AI tools to accelerate document review, requirement extraction, drafting, comparison, and analysis. Verify every\n\nmaterial output against primary sources and protect confidential client and Sarv information.\n\nRequired qualifications and skills\n\n At least 5 years of relevant experience, with proven ownership of requirement gathering, analysis, and documentation for software\n\nproducts or enterprise projects.\n\n Hands-on experience reading government RFPs or tenders and preparing compliance responses or requirement matrices.\n\n Strong client co",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Requirement Gathering"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "API",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Requirement Gathering, tailored for Business Analyst (Jaipur) at Innvocon Learning Solutions.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Innvocon Learning Solutions's requirements.",
+          "Highlighted hands-on delivery in Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Innvocon Learning Solutions Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst (Jaipur) at Innvocon Learning Solutions — Ritik Mandal",
+        "body": "Hi Innvocon Learning Solutions Hiring Team,\n\nI saw your recent Business Analyst (Jaipur) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-28T09:07:44.061527+00:00",
+      "updatedAt": "2026-12-28T09:07:44.061527+00:00"
+    },
     {
       "id": "job_1798422746_2",
       "title": "TECHNO FUNCTIONAL CONSULTANT L1",
