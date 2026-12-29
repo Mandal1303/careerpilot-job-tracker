@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-29T11:53:57.791180+00:00"
+      "lastRunAt": "2026-12-29T19:28:23.664339+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,491 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798572533_11",
+      "title": "Senior Associate - HighRadius",
+      "company": "Riveron India",
+      "location": "Pune District, Maharashtra, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-29T19:28:23.664339+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4474765179",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Senior Associate - HighRadius at Riveron India.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Riveron India's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Riveron India Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Senior Associate - HighRadius at Riveron India — Ritik Mandal",
+        "body": "Hi Riveron India Hiring Team,\n\nI saw your recent Senior Associate - HighRadius opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-29T19:28:23.664339+00:00",
+      "updatedAt": "2026-12-29T19:28:23.664339+00:00"
+    },
+    {
+      "id": "job_1798572533_10",
+      "title": "Implementation Consultant",
+      "company": "Zenoti",
+      "location": "Hyderabad, Telangana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-29T19:28:23.664339+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4507016087",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Implementation Consultant at Zenoti.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Zenoti's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Zenoti Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Implementation Consultant at Zenoti — Ritik Mandal",
+        "body": "Hi Zenoti Hiring Team,\n\nI saw your recent Implementation Consultant opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-29T19:28:23.664339+00:00",
+      "updatedAt": "2026-12-29T19:28:23.664339+00:00"
+    },
+    {
+      "id": "job_1798572530_9",
+      "title": "Salesforce OmniStudio, Senior Associate-AES Operate",
+      "company": "PwC Acceleration Center India",
+      "location": "Bengaluru East, Karnataka, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-29T19:28:23.664339+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4464251304",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Salesforce OmniStudio, Senior Associate-AES Operate at PwC Acceleration Center India.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to PwC Acceleration Center India's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "PwC Acceleration Center India Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Salesforce OmniStudio, Senior Associate-AES Operate at PwC Acceleration Center India — Ritik Mandal",
+        "body": "Hi PwC Acceleration Center India Hiring Team,\n\nI saw your recent Salesforce OmniStudio, Senior Associate-AES Operate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-29T19:28:23.664339+00:00",
+      "updatedAt": "2026-12-29T19:28:23.664339+00:00"
+    },
+    {
+      "id": "job_1798572529_8",
+      "title": "Associate Security Platform Engineer",
+      "company": "NTT DATA",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-29T19:28:23.664339+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=a929f4f7d81c83f5",
+      "easyApply": false,
+      "description": "**Make an impact with NTT DATA**  \nJoin a company that is pushing the boundaries of what is possible. We are renowned for our technical excellence and leading innovations, and for making a difference to our clients and society. Our workplace embraces diversity and inclusion – it’s a place where you can grow, belong and thrive.\n\n**Your day at NTT DATA**  \nThe Associate Security Platform Engineer is an entry level subject matter expert, responsible for learning how to facilitate problem resolution and mentoring for the overall team.  \n  \nThis role performs operational security tasks such as performance and availability monitoring, log monitoring, security incident detection and response, security event reporting, and content maintenance (tuning).  \n  \nThe Associate Security Platform Engineer is responsible for detecting and monitoring escalated threats and suspicious activity affecting the organization's technology domain (servers, networks, appliances and all infrastructure supporting production applications for the enterprise, as well as development environments).\n\n**Key responsibilities:**\n\n* Works as part of a 24/7 team working on rotational shifts.\n* Works as part of Platform and Content Engineering handling tunings, stake holder requests, escalations, reporting, trainings.\n* Administers the organization's security tools to gather security logs from environment.\n* Lifecycle management of the supported security tools/technologies, Break-fix, Patching, Live update.\n* Adheres to SOPs and notify stake holders on log flow/log format issues.\n* Documents best practices.\n* Identifies opportunities to make automations which will help the incident response team.\n* Performs security incident handling and response from several vectors including End Point Protection and Enterprise Detection and response tools, attack analysis, malware analysis, network forensics, computer forensics, and a broad range of skills in LAN technologies, Windows and Linux O/S’s, and general security infrastructure.\n\n**To thrive in this role, you need to have:**\n\n* Entry level knowledge on implementation and monitoring of any SIEM or security tools/technologies.\n* Entry level knowledge on security architecture, worked across different security technologies.\n* Customer service orientated and pro-active thinking.\n* Ability to problem solve and is highly driven and self-organized.\n* Great attention to detail.\n* Good analytical and logical thinking.\n* Excellent spoken and written communication ",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "ATS"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in ATS, tailored for Associate Security Platform Engineer at NTT DATA.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to NTT DATA's requirements.",
+          "Highlighted hands-on delivery in ATS through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "info@example.com",
+        "hiringManagerName": "NTT DATA Hiring Team",
+        "hiringManagerTitle": "NTT DATA Recruiting",
+        "emailSource": "Public company site (https://nttdata.in/contact)",
+        "subject": "Associate Security Platform Engineer at NTT DATA — Ritik Mandal",
+        "body": "Hi NTT DATA Hiring Team,\n\nI saw your recent Associate Security Platform Engineer opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (ATS), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-29T19:28:23.664339+00:00",
+      "updatedAt": "2026-12-29T19:28:23.664339+00:00"
+    },
+    {
+      "id": "job_1798572525_7",
+      "title": "Associate - RTR",
+      "company": "INDORAMA VENTURES",
+      "location": "WB, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-29T19:28:23.664339+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=fddd2da50e4fee0e",
+      "easyApply": false,
+      "description": "Date: Dec 29, 2026\n\nLocation:\nIVGSSPL Kolkata, IN\n\nReq ID: 1822\n\nCompany: Indorama Ventures GSSPL\n\nDescription:\n\n**Position:** Associate - Record to Report (RTR)\n\n**Company:** Indorama Ventures GSSPL\n\n**Division:** Finance\n\n**Location:** IVGSSPL Kolkata\n\n**Segment:** Corporate\n\n**Department Objective:** Finance and Accounts\n\n  \n\nAs an Associate in the Record to Report (RTR) function at Indorama Ventures GSSPL, you will play a critical role in ensuring the accuracy and completeness of the company’s financial records. This position is key to supporting our finance team's goal of delivering reliable financial data and insights to drive informed business decisions.\n\nYour responsibilities will include managing and executing various accounting processes related to the closing and reporting of financial statements. You will handle daily transactions, reconcile accounts, and support month-end and year-end closing activities while ensuring compliance with relevant accounting standards and internal policies.\n\nWorking within a dynamic and collaborative corporate environment located in Kolkata, you will interact with cross-functional teams and contribute to continuous process improvements to enhance operational efficiency. The role requires close attention to detail, strong analytical skills, and the ability to work with financial systems and tools effectively.\n\n  \n\n**Key Responsibilities:**\n\n* Complete end-to-end accounting processes within the Record to Report cycle, including journal entries, account reconciliations, and ledger maintenance.\n* Assist in the preparation and consolidation of financial statements in adherence to statutory and corporate guidelines.\n* Support month-end and year-end closing activities while ensuring timelines are met.\n* Ensure accuracy and completeness of data by verifying supporting documentation and investigating discrepancies.\n* Collaborate with the internal audit team and assist in audit preparations as required.\n* Contribute to the identification and implementation of process improvements to optimize accounting workflows.\n* Maintain up-to-date knowledge of applicable accounting standards and company policies.\n* Effectively use finance systems and software for data entry, analysis, and reporting.\n  \n\n**Qualifications and Skills:**\n\n* Bachelor’s degree in Finance, Accounting, Commerce, or a related field. CA/CMA Inter will be preferred.\n* Prior experience in finance or accounting roles, ideally within the Record to Report or general ac",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate - RTR at INDORAMA VENTURES.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to INDORAMA VENTURES's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "INDORAMA VENTURES Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate - RTR at INDORAMA VENTURES — Ritik Mandal",
+        "body": "Hi INDORAMA VENTURES Hiring Team,\n\nI saw your recent Associate - RTR opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-29T19:28:23.664339+00:00",
+      "updatedAt": "2026-12-29T19:28:23.664339+00:00"
+    },
+    {
+      "id": "job_1798572517_6",
+      "title": "Associate I, Patient Safety & Experience (non-MD)",
+      "company": "Alcon",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-29T19:28:23.664339+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=fe800cde666ec9d7",
+      "easyApply": false,
+      "description": "**Job Purpose**\n\nThe role provides day-to-day case monitoring, assessment and reporting of quality and adverse event complaint records involving Alcon manufactured products and responds to complaint activities required to comply with local and international regulations, guidelines, and applicable directives.\n\n**Key Responsibilities**\n\n* Process complaint records according to Standard Operating Procedures (SOP) and regulatory requirements with minimal supervision\n* Work with affiliate offices to ensure required dataset has been received/requested.\n* Re-assess the data, ensure accurate product selection and assign required event code(s) in the system.\n* Complete initial and follow-up reporting assessments as information is received (initial report, follow-up questionnaires, phone calls, investigation findings).\n* Create required quality investigation records\n* Schedule expedited and periodic regulatory reports based on local and international reporting regulations.\n* Share work updates, challenges and roadblocks to SMEs, senior associates, squad leads as needed.\n* Respond to Manufacturing & Technical Operations (MTO), Health Authority inquiries, and collaborate with relevant stakeholders to ensure regulatory-compliant complaint handling.\n* Ensure compliance with training requirements, including internal and external process-related training programs, knowledge-sharing sessions, and system trainings (e.g., Veeva).\n* Request local translations as required to support accurate complaint processing.\n* Adheres to updates on processes and regulations and incorporates them into assigned complaint handling tasks\n* Receive and act on quality & safety feedback to continually improve case management and coding practices.\n\n• Adherence to all corporate compliance guidelines & corporate programs • Maintains a working knowledge of the following: o Alcon Products for assigned therapeutic areas and corresponding documentation\n\n(Product Information, Directions for Use, Manuals, Promotional materials) o Eye anatomy o Common diseases\n\no Ophthalmic evaluation procedures o Eye terminology and abbreviations o Safety database(s) and reporting tools\n\no Process and review Surgical – Intra Ocular Lens (IOL) complaint records in accordance with Alcon Standard Operating Procedures (SOPs)\n\n* Immediately escalate potential safety or quality issues to senior associates\n* Support and adapt to approved AI, automation, and digital initiatives and evolving ways of working\n\n**Key Performance Ind",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate I, Patient Safety & Experience (non-MD) at Alcon.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Alcon's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Alcon Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate I, Patient Safety & Experience (non-MD) at Alcon — Ritik Mandal",
+        "body": "Hi Alcon Hiring Team,\n\nI saw your recent Associate I, Patient Safety & Experience (non-MD) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-29T19:28:23.664339+00:00",
+      "updatedAt": "2026-12-29T19:28:23.664339+00:00"
+    },
+    {
+      "id": "job_1798572515_5",
+      "title": "HR Associate - Operations & Recruitment",
+      "company": "FyerX",
+      "location": "Remote, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-29T19:28:23.664339+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=05bd98d253af5557",
+      "easyApply": false,
+      "description": "**Job Information**\n-------------------\n\n* Date Opened 12/29/2026\n* Job Type Full time\n* Industry Technology\n* Work Experience 5+ years\n* Remote Job\n\n**Job Description**\n-------------------\n\nThis is a remote position.\n\n**About FyerX**\n\nFyerX Global Private Limited is a technology, talent solutions and digital services company headquartered in Bengaluru. We work with businesses across India and international markets, providing permanent recruitment, contract staffing, technology talent and project-based delivery solutions.\n\n**Role Overview**\n\nWe are looking for a proactive and organized HR Associate to manage internal HR operations and work closely with our recruitment teams on India and US hiring requirements. The ideal candidate should be interested in both human resource management and talent acquisition, with the ability to independently manage responsibilities, communicate effectively and work in a fast-paced environment.\n\n**Key Responsibilities**\n\n**HR Operations & Employee Management**\n\n* Manage employee onboarding, induction, documentation and exit formalities.\n* Maintain employee records, attendance, leave balances and HR databases.\n* Assist with payroll coordination, performance reviews and HR policy implementation.\n* Coordinate employee engagement, internal communication and training activities.\n* Support management in addressing employee concerns and day-to-day HR matters.\n\n**India & US Recruitment**\n\n* Support end-to-end recruitment for internal and external client requirements across India and the US.\n* Understand job requirements and source suitable candidates through LinkedIn, job portals, internal databases and professional networks.\n* Screen candidates based on technical skills, experience, compensation, availability, location and work authorization wherever applicable.\n* Coordinate candidate assessments, interviews, client submissions, offer discussions and joining follow-ups.\n* Build and maintain a strong candidate network across technology and non-technology domains.\n\n**Recruitment & Staffing Operations**\n\n* Maintain accurate candidate records, job openings and recruitment activities in Zoho Recruit.\n* Coordinate with recruiters, account managers, staffing partners and other stakeholders.\n* Support candidate documentation, background verification, consent collection and onboarding processes.\n* Prepare recruitment reports, monitor hiring progress and ensure timely follow-ups.\n* Identify opportunities to improve HR processes, recruitment ",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for HR Associate - Operations & Recruitment at FyerX.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to FyerX's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "FyerX Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "HR Associate - Operations & Recruitment at FyerX — Ritik Mandal",
+        "body": "Hi FyerX Hiring Team,\n\nI saw your recent HR Associate - Operations & Recruitment opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-29T19:28:23.664339+00:00",
+      "updatedAt": "2026-12-29T19:28:23.664339+00:00"
+    },
+    {
+      "id": "job_1798572511_4",
+      "title": "ServiceNow Business Analysit,",
+      "company": "Buxton Consulting",
+      "location": "Hyderabad, Telangana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-29T19:28:23.664339+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4505053945",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for ServiceNow Business Analysit, at Buxton Consulting.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Buxton Consulting's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "info@buxtonconsulting.com",
+        "hiringManagerName": "Buxton Consulting Hiring Team",
+        "hiringManagerTitle": "Buxton Consulting Recruiting",
+        "emailSource": "Public company site (https://buxtonconsulting.com/contact)",
+        "subject": "ServiceNow Business Analysit, at Buxton Consulting — Ritik Mandal",
+        "body": "Hi Buxton Consulting Hiring Team,\n\nI saw your recent ServiceNow Business Analysit, opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-29T19:28:23.664339+00:00",
+      "updatedAt": "2026-12-29T19:28:23.664339+00:00"
+    },
+    {
+      "id": "job_1798572510_3",
+      "title": "Sr. Business Analyst",
+      "company": "Shipco IT",
+      "location": "Pune Division, Maharashtra, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-29T19:28:23.664339+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4506898807",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Sr. Business Analyst at Shipco IT.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Shipco IT's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Shipco IT Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Sr. Business Analyst at Shipco IT — Ritik Mandal",
+        "body": "Hi Shipco IT Hiring Team,\n\nI saw your recent Sr. Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-29T19:28:23.664339+00:00",
+      "updatedAt": "2026-12-29T19:28:23.664339+00:00"
+    },
+    {
+      "id": "job_1798572510_2",
+      "title": "Opening for Business Analyst / Pre-Sales Executive",
+      "company": "Cloudnausor Technologies Pvt Ltd",
+      "location": "Remote, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-29T19:28:23.664339+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=4c15ceb66761e124",
+      "easyApply": false,
+      "description": "Description – Business Analyst / Pre-Sales Executive\n\n**Company:** Cloudnausor Technologies Pvt. Ltd.  \n**Department:** Business Development / Pre-Sales  \n**Experience:** 1–4 Years  \n**Employment Type:** Full-Time  \n**Work Mode:** Remote / Work From Home  \n**Salary:** Based on experience and skills)\n\nJob Summary\n\nWe are looking for a proactive and detail-oriented Business Analyst / Pre-Sales Executive who can understand client requirements, analyze business needs, prepare proposals, and support the sales team in converting business opportunities into successful projects.\n\nThe candidate should have good English communication skills, basic technical knowledge, analytical thinking, and the ability to interact with clients to understand their requirements and propose suitable IT solutions.\n\nKey Responsibilities\n\n**1. Client Requirement Analysis**\n\n* Interact with potential clients to understand their business requirements and challenges.\n* Gather, analyze, and document client requirements.\n* Identify business problems and suggest suitable IT solutions.\n* Conduct requirement discussions and coordinate with technical teams.\n\n**2. Pre-Sales Activities**\n\n* Support the sales team during the complete pre-sales process.\n* Prepare business proposals, quotations, presentations, and solution documents.\n* Understand company products, software services, and technology offerings.\n* Conduct online product presentations and demonstrations for potential clients.\n* Explain product features, benefits, pricing, and technical capabilities.\n* Prepare customized proposals based on client requirements.\n\n**3. Business Analysis & Documentation**\n\n* Prepare Business Requirement Documents (BRD).\n* Prepare Functional Requirement Documents (FRD) and use cases.\n* Create workflow diagrams and process documentation.\n* Analyze client requirements and identify project scope.\n* Coordinate with developers and project managers for technical feasibility.\n\n**4. Sales Coordination & Follow-up**\n\n* Work closely with the Business Development and Sales teams.\n* Follow up with prospects after presentations and product demonstrations.\n* Respond to client queries and provide necessary clarifications.\n* Maintain lead information, proposal status, and client communication records.\n* Support the sales team in closing business opportunities.\n\nRequired Skills\n\n* Excellent English communication and presentation skills.\n* Strong analytical and problem-solving abilities.\n* Good understanding of business processe",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [
+          "Agile",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for Opening for Business Analyst / Pre-Sales Executive at Cloudnausor Technologies Pvt Ltd.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Cloudnausor Technologies Pvt Ltd's requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Cloudnausor Technologies Pvt Ltd Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Opening for Business Analyst / Pre-Sales Executive at Cloudnausor Technologies Pvt Ltd — Ritik Mandal",
+        "body": "Hi Cloudnausor Technologies Pvt Ltd Hiring Team,\n\nI saw your recent Opening for Business Analyst / Pre-Sales Executive opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-29T19:28:23.664339+00:00",
+      "updatedAt": "2026-12-29T19:28:23.664339+00:00"
+    },
+    {
+      "id": "job_1798572509_1",
+      "title": "Business Analyst",
+      "company": "IFCC Private Limited",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-29T19:28:23.664339+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=c24120434cb2b8bc",
+      "easyApply": false,
+      "description": "Business analyst\n\nDigital platform\n\nPay: ₹23,000.00 - ₹1,550,000.00 per month\n\nBenefits:\n\n* Flexible schedule\n* Food provided\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst at IFCC Private Limited.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to IFCC Private Limited's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "IFCC Private Limited Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at IFCC Private Limited — Ritik Mandal",
+        "body": "Hi IFCC Private Limited Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-29T19:28:23.664339+00:00",
+      "updatedAt": "2026-12-29T19:28:23.664339+00:00"
+    },
+    {
+      "id": "job_1798572508_0",
+      "title": "Business Analyst",
+      "company": "DIRGHASUTRAM SOLUTIONS PRIVATE LIMITED",
+      "location": "WB, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-29T19:28:23.664339+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=e26e8137b79a1084",
+      "easyApply": false,
+      "description": "Business Analyst We are a consulting and digital solutions team established in 2018. We work with clients to understand their business challenges, improve existing processes, and develop solutions that make everyday work easier and more efficient. We are looking for a Business Analyst who can communicate with clients, understand their requirements, and work closely with our development team to turn ideas into practical solutions. Key Responsibilities: - Interact with clients to understand their business needs and requirements. - Study existing processes and identify areas where improvements can be made. - Prepare clear documentation, process flows, and user stories for the development team. - Coordinate with developers to ensure requirements are properly understood and implemented. - Test new features and updates before they are launched. - Follow up with clients to collect feedback and ensure the solutions are working effectively. Requirements: - 1–3 years of experience as a Business Analyst or in a similar role. - Good communication and client-handling skills. - Ability to understand business processes and prepare clear documentation. - Basic knowledge of MS Excel and SQL. - Good problem-solving and analytical skills. - Ability to work with clients and development teams. Experience: 1–3 Years\n\nPay: ₹25,000.00 - ₹60,000.00 per month\n\nBenefits:\n\n* Cell phone reimbursement\n* Commuter assistance\n* Flexible schedule\n* Food provided\n* Health insurance\n* Life insurance\n* Paid sick time\n* Provident Fund\n* Work from home\n\nWork Location: Hybrid remote in Kolkata, West Bengal",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Business Analyst at DIRGHASUTRAM SOLUTIONS PRIVATE LIMITED.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to DIRGHASUTRAM SOLUTIONS PRIVATE LIMITED's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "DIRGHASUTRAM SOLUTIONS PRIVATE LIMITED Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at DIRGHASUTRAM SOLUTIONS PRIVATE LIMITED — Ritik Mandal",
+        "body": "Hi DIRGHASUTRAM SOLUTIONS PRIVATE LIMITED Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-29T19:28:23.664339+00:00",
+      "updatedAt": "2026-12-29T19:28:23.664339+00:00"
+    },
     {
       "id": "job_1798545360_11",
       "title": "Sales Operations Manager",
