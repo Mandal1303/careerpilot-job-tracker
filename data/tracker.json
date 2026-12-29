@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-28T20:30:28.465623+00:00"
+      "lastRunAt": "2026-12-29T03:22:21.992039+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,179 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798514671_3",
+      "title": "Associate",
+      "company": "KPMG",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-29T03:22:21.992039+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=12f72efb7864e258",
+      "easyApply": false,
+      "description": "**Network Security Operations - Associate**\n===========================================\n\nThe Network Security Operations – Associate is responsible for supporting the design, implementation, and maintenance of network security solutions that protect organizational infrastructure from cyber threats. This entry-level role focuses on assisting senior engineers in deploying and managing security technologies, monitoring network activity, and ensuring compliance with security standards.\n\n**Experience (Preferred):**\n---------------------------\n\n* 1-2 year of relevant experience in network security or IT infrastructure is desired\n\n**Certifications (Preferred):**\n-------------------------------\n\n* CompTIA Security+, Network+, Cisco CCNA, or similar entry-level certifications\n\n  \n\n* Assist in configuring and maintaining firewalls, proxies, VPNs, intrusion detection/prevention systems, and other security appliances.\n* Support network monitoring and analysis to detect anomalies and potential threats.\n* Help investigate and resolve security incidents under guidance from senior engineers.\n* Perform basic troubleshooting of network connectivity and security issues.\n* Maintain accurate documentation of network security configurations, policies, and procedures.\n* Assist in audits and ensure adherence to organizational security standards.\n* Collaborate with IT teams to identify opportunities for automation and process optimization.\n* Stay updated on emerging security technologies and best practices\n\n**Needed Skills**\n-----------------\n\n* Bachelor’s degree in Computer Science, Information Technology, or related field (or equivalent experience)\n* Understanding of TCP/IP, DNS, DHCP, and OSI model.\n* Strong foundation in network basics for tracing and analyzing traffic flows (e.g., packet capture, routing paths.\n* Familiarity with network security tools (firewalls, proxies, VPN).\n* Solid knowledge of firewall policies and Access Control Lists (ACLs) for securing network traffic.\n* Ability to script or automate tasks using Python, Shell, or similar languages is a plus.\n\n  \n\nGraduate",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "ATS"
+        ],
+        "missingKeywords": [
+          "UAT"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in ATS, tailored for Associate at KPMG.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to KPMG's requirements.",
+          "Highlighted hands-on delivery in ATS through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "KPMG Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate at KPMG — Ritik Mandal",
+        "body": "Hi KPMG Hiring Team,\n\nI saw your recent Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (ATS), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-29T03:22:21.992039+00:00",
+      "updatedAt": "2026-12-29T03:22:21.992039+00:00"
+    },
+    {
+      "id": "job_1798514603_2",
+      "title": "Associate Consultant - AI & Process Automation (Client Research, Solutions & Demos)",
+      "company": "VS Online Services Private Limited",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-29T03:22:21.992039+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=8305345cb36af04b",
+      "easyApply": false,
+      "description": "About us\n\nWe help businesses find where AI and better workflows can save time and money, and then build the solution for them. Our ExecutionZ framework is the base. Every client gets a custom implementation around their own business, and the framework grows with each one. We are a small, growing team, and people here take on responsibility quickly.\n\nAbout the role\n\nYou are the face of our AI service to the client. You research their business, run the discovery calls and demos, design the AI or workflow solution that fits, and stay with them through delivery. Our sales team books the meetings, and from there the client relationship is yours.\n\nThis is not a software documentation role. You will not write FRDs, BRDs or user stories for a development team. You talk to business owners, understand how their business runs, and design and demo the solution. It is also not a coding job or a cold-calling job.\n\nWhat you will do\n\n- Research each prospect's business before the first meeting: what they make or sell, how they work, where time and money are lost, and who decides.\n\nRun discovery and solution calls with business owners and leaders, mostly on video, to understand how work moves today: orders, approvals, invoices, reports, support.\n\nFind where AI or workflow automation would help, whether or not ExecutionZ is the right tool, and rank the opportunities by value and effort.\n\nRun demos and walkthroughs built around the client's own business, in plain language, and move interested clients to the next step.\n\nWrite short, clear scopes and proposals for clients. The founder reviews before anything goes out.\n\nWork with our tech team and delivery partners so that what we promise is what gets built.\n\nBe the client's main contact during delivery: progress updates, testing together, handover, and checking that the solution improves their business.\n\nRecord what each client needed and what worked, and turn it into reusable pieces for the ExecutionZ framework. Suggest how to improve the product.\n\nShare ideas on which industries and workflows to go after next, and work with the sales team on who to approach.\n\nKeep the CRM and implementation trackers current, and use AI tools every day for research, drafting and reporting.\n\nKeep learning about AI\n\n- Stay current on AI. When new tools launch, learn them quickly and understand what each can do for a business.\n\nWork out where each tool could help a client's operations, sales, finance or support.\n\nBring ideas on how ExecutionZ ca",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 51,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "BRDs",
+          "FRDs",
+          "API"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Consultant - AI & Process Automation (Client Research, Solutions & Demos) at VS Online Services Private Limited.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to VS Online Services Private Limited's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "VS Online Services Private Limited Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate Consultant - AI & Process Automation (Client Research, Solutions & Demos) at VS Online Services Private Limited — Ritik Mandal",
+        "body": "Hi VS Online Services Private Limited Hiring Team,\n\nI saw your recent Associate Consultant - AI & Process Automation (Client Research, Solutions & Demos) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-29T03:22:21.992039+00:00",
+      "updatedAt": "2026-12-29T03:22:21.992039+00:00"
+    },
+    {
+      "id": "job_1798514601_1",
+      "title": "Business Management Analyst",
+      "company": "Barclays",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-29T03:22:21.992039+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=29e9a7bf3f753729",
+      "easyApply": false,
+      "description": "Date live: 12/28/2026\n\nBusiness Area: Compliance\n\nArea of Expertise: Business Management\n\nContract: Permanent\n\nReference Code: JR-0000138795\n\n  \n\nJoin us as a Business Management Analyst at Barclays, where you'll provide operating and administrative support to leadership, simultaneously shaping and executing long-term strategic change, whilst helping to navigate complex challenges in the performance of your role. This is a varied role covering supplier payments, vertical governance activities for the Compliance function, new joiner welcome packs and other ad hoc support by the Compliance Business Management team.\n  \n  \nYou may be assessed on the key critical skills relevant for success in role, such as experience with managing changing priorities, an understanding of functional and entity hierarchy, the ability to navigate complicated processes as well as job-specific skillsets.\n\n  \n  \n\nTo be successful as a Business Management Analyst you should have experience with:\n\n  \n  \n\n**Basic/ Essential Qualifications:**\n\n  \n  \n\n* Experienced using Outlook, MS Teams, Excel, Word and Powerpoint\n\n* Great communication skills across a wide range of stakeholders\n\n* Ability to execute at pace and prioritise deliverables\n\n**Desirable skillsets/ good to have:**\n\n  \n  \n\n* Familiarity with Coupa, Process Unity and procurement actvities\n\n* Experience operating controls, for example Conflicts of Interests\n\n* An understanding of risk management and controls\n\n* Ability to create, update and maintain Powerpoint packs and guides\n\nThis role will be based out of Pune.\n\n**Purpose of the role**\n\nTo provide operating and administrative support to senior leaders, simultaneously shaping and executing long-term strategic change, whilst helping to navigate complex challenges in the performance of their roles\n\n**Accountabilities**\n\n* Implementation of Target Operating Model, business development, and financial and non-financial resource allocation, providing strategic insight and thought leadership.\n* Strategic support to and oversight of demand pipeline and the book of work, including assistance in the development and execution of strategic initiatives, projects, research, and analysis to support decision-making.\n* Support to and guidance for operational efficiency and colleague/customer/client experience within the organisation, including the identification of areas for improvement, streamlining of processes, and implementation of best practices to enhance productivity, effectiveness and",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 51,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "API",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Management Analyst at Barclays.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Barclays's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Barclays Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Management Analyst at Barclays — Ritik Mandal",
+        "body": "Hi Barclays Hiring Team,\n\nI saw your recent Business Management Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-29T03:22:21.992039+00:00",
+      "updatedAt": "2026-12-29T03:22:21.992039+00:00"
+    },
+    {
+      "id": "job_1798514543_0",
+      "title": "Business Analyst",
+      "company": "Eastencher software pvt ltd",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-29T03:22:21.992039+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=2e88125de1c32382",
+      "easyApply": false,
+      "description": "**\\*Business Analyst\\***\n\nCompany: Eastencher Software Pvt Ltd\n\nLocation: Bangalore (Work From Office)\n\nExperience: 3 – 7 Years\n\n**About the Role**\n\nEastencher Software Pvt Ltd is looking for a skilled and motivated Business Analyst to join our team. The ideal candidate should have experience in gathering, analyzing, and documenting business requirements for software development projects. The candidate will work closely with stakeholders, clients, developers, and QA teams to ensure successful project delivery.\n\n**Key Responsibilities**\n\n\\* Gather and analyze business requirements from stakeholders, clients, and end-users.\n\n\\* Prepare Business Requirement Documents (BRDs), Functional Requirement Documents (FRDs), Use Cases, and User Stories.\n\n\\* Collaborate with Project Managers, Developers, and QA teams to ensure accurate implementation of requirements.\n\n\\* Conduct gap analysis and identify process improvement opportunities.\n\n\\* Create process flow diagrams, wireframes, and solution mockups.\n\n\\* Manage requirement traceability, scope changes, and project documentation.\n\n\\* Support User Acceptance Testing (UAT) and validate delivered solutions.\n\n\\* Coordinate with cross-functional teams throughout the Software Development Life Cycle (SDLC).\n\n**Required Skills**\n\n\\* 3 –7 years of experience as a Business Analyst in an IT/Software Development environment.\n\n\\* Strong experience in preparing BRDs, FRDs, Use Cases, and User Stories.\n\n\\* Excellent analytical and problem-solving skills.\n\n\\* Hands-on experience with JIRA, Confluence, MS Excel, Word, PowerPoint, Lucidchart, or Draw.io.\n\n\\* Good understanding of SDLC, Agile methodologies (Scrum/Kanban), and API documentation.\n\n\\* Strong communication, presentation, and stakeholder management skills.\n\n\\* Gst\n\n\\* Invoicing knowledge\n\n\\* UAT\n\n**Preferred Candidate Profile**\n\n\\* Experience working with Agile teams.\n\n\\* Ability to translate business requirements into functional specifications.\n\n\\* Strong documentation and communication skills.\n\n\\* Experience interacting with clients and managing multiple stakeholders.\n\nPay: ₹500,000.00 - ₹1,500,000.00 per year\n\nBenefits:\n\n* Provident Fund\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 50,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Jira",
+          "Confluence",
+          "BRDs",
+          "FRDs",
+          "UAT"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst at Eastencher software pvt ltd.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Eastencher software pvt ltd's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Eastencher software pvt ltd Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at Eastencher software pvt ltd — Ritik Mandal",
+        "body": "Hi Eastencher software pvt ltd Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-29T03:22:21.992039+00:00",
+      "updatedAt": "2026-12-29T03:22:21.992039+00:00"
+    },
     {
       "id": "job_1798489896_16",
       "title": "Engineer I, Quality",
