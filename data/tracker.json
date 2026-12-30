@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-30T01:03:43.640402+00:00"
+      "lastRunAt": "2026-12-30T08:52:12.033780+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,375 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798620745_8",
+      "title": "Assistant Executive Stores",
+      "company": "ACG Worldwide",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-30T08:52:12.033780+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=6e71620641614b6d",
+      "easyApply": false,
+      "description": "**Date:** Dec 29, 2026\n\n**Location:** shirwal, India\n\n**Company:** ACG\n\n* **Job Objective**\n\nResponsible for entire receipt function and incoming stores.\n\n* **Primary responsibilities**\n\n* **Strategic and Planning Responsibilities**\n\n* Ensure 100% accuracy and OTDIF (On Time, In Full) for all incoming material receipts.\n* Plan and monitor daily material unloading, counting, inspection coordination and GRN activities.\n* Allocate and manage manpower based on daily inward material requirements.\n* Monitor daily labour job material transactions and ensure timely reconciliation.\n* Ensure timely receipt and processing of materials as per the purchase and production requirements.\n  \n\n**2. Functional Responsibilities – Core Activities**\n\n* Manage end-to-end incoming stores activities, including material receipt, unloading, physical verification, GRN preparation and material movement.\n* Ensure quantity, part number and other details are verified against PO, delivery challan and invoice.\n* Coordinate with QAC/QC for timely material inspection and clearance.\n* Ensure proper material identification, labelling, storage and location management.\n* Manage subcontracting material transactions, including challan preparation, RGP and NRGP activities.\n* Monitor daily inward activities and ensure compliance with defined internal and organizational targets.\n* Coordinate with Purchase, QC, Production, Controls, Finance and Main Stores for smooth operations.\n* Identify, record and resolve material discrepancies, shortages, excess receipts and documentation issues.\n* Ensure adherence to SAP processes, SOPs and internal audit requirements.\n* Support and participate in ISO,6S and statutory audits\n  \n\n**3.Internal Process and MIS Responsibilities**\n\n  \n\n* Prepare and maintain daily MIS for material receipts, pending GRNs and inward material status.\n* Maintain daily MIS for labour job, subcontracting, RGP and NRGP transactions.\n* Ensure timely submission of GRNs, invoices and supporting documents to Finance for booking.\n* Monitor pending material inspection, GRN and documentation activities.\n* Ensure proper documentation and traceability of all inward material transactions.\n* Attend daily urgent requirements from Purchase and Production to ensure uninterrupted operations.\n* Monitor SAP versus physical stock accuracy and ensure timely resolution of discrepancies.\n  \n\n**4. People Development and Team Management**\n\n* Provide on-the-job training to Stores team members on material handling,",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Assistant Executive Stores at ACG Worldwide.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to ACG Worldwide's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "ACG Worldwide Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Assistant Executive Stores at ACG Worldwide — Ritik Mandal",
+        "body": "Hi ACG Worldwide Hiring Team,\n\nI saw your recent Assistant Executive Stores opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-30T08:52:12.033780+00:00",
+      "updatedAt": "2026-12-30T08:52:12.033780+00:00"
+    },
+    {
+      "id": "job_1798620743_7",
+      "title": "Associate Software Engineer",
+      "company": "Akhilaa Steels Pvt Ltd",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-30T08:52:12.033780+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=22aaeb49722ba30d",
+      "easyApply": false,
+      "description": "**About the role**\n\n**Job Summary**\n\nWe are seeking a motivated and enthusiastic Associate Software Engineer to join our dynamic Information Technology team in Bengaluru, Karnataka. As an Associate Software Engineer, you will contribute to the design, development, and maintenance of innovative software solutions, working closely with experienced engineers. You'll gain hands-on experience with modern technologies and best practices, playing a vital role in delivering high-quality, scalable, and robust applications.\n\n**Key Responsibilities**\n\n* Design, develop, and implement software solutions using Java and the Spring Boot framework.\n* Build and maintain RESTful APIs adhering to OpenAPI specifications.\n* Develop microservices architecture components for scalable and resilient applications.\n* Write efficient and well-structured SQL queries for MySQL databases.\n* Implement and apply common design patterns and data structures and algorithms (DSA) in software development.\n* Collaborate with senior engineers to understand project requirements and technical designs.\n* Write comprehensive unit tests using JUnit and Mockito to ensure code quality and functionality.\n* Participate in code reviews and contribute to a culture of continuous improvement.\n* Utilize Git/GitHub for version control and collaborative development workflows.\n* Troubleshoot and debug software defects, ensuring timely resolution.\n* Adhere to Object-Oriented Design principles throughout the development lifecycle.\n* Contribute to the documentation of software designs and implementations.\n\n**Requirements**\n\n* Bachelor's degree in Computer Science, Engineering, or a related field.\n* 0-3 years of experience in software development.\n* Strong understanding of core programming concepts.\n* Proficiency in at least one object-oriented programming language (Java preferred).\n* Foundational knowledge of the Spring Boot framework.\n* Familiarity with microservices concepts.\n* Understanding of REST API principles and design.\n* Basic knowledge of database concepts, specifically MySQL.\n* Familiarity with version control systems like Git/GitHub.\n* Understanding of fundamental data structures and algorithms (DSA).\n* Knowledge of basic design patterns.\n* Awareness of unit testing principles.\n\n**Benefits**\n\n* Opportunity to work on cutting-edge technology projects.\n* Mentorship and guidance from experienced software engineers.\n* Comprehensive training and professional development programs.\n* Collaborative and innovativ",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "API"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Associate Software Engineer at Akhilaa Steels Pvt Ltd.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Akhilaa Steels Pvt Ltd's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Akhilaa Steels Pvt Ltd Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate Software Engineer at Akhilaa Steels Pvt Ltd — Ritik Mandal",
+        "body": "Hi Akhilaa Steels Pvt Ltd Hiring Team,\n\nI saw your recent Associate Software Engineer opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-30T08:52:12.033780+00:00",
+      "updatedAt": "2026-12-30T08:52:12.033780+00:00"
+    },
+    {
+      "id": "job_1798620739_6",
+      "title": "Business Analyst – Veeva Vault",
+      "company": "Talentgigs",
+      "location": "Hyderabad, Telangana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-30T08:52:12.033780+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4506279877",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst – Veeva Vault at Talentgigs.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Talentgigs's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "hr@talentgigs.in",
+        "hiringManagerName": "Talentgigs Hiring Team",
+        "hiringManagerTitle": "Talentgigs Recruiting",
+        "emailSource": "Public company site (https://talentgigs.in/contact)",
+        "subject": "Business Analyst – Veeva Vault at Talentgigs — Ritik Mandal",
+        "body": "Hi Talentgigs Hiring Team,\n\nI saw your recent Business Analyst – Veeva Vault opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-30T08:52:12.033780+00:00",
+      "updatedAt": "2026-12-30T08:52:12.033780+00:00"
+    },
+    {
+      "id": "job_1798620737_5",
+      "title": "Business Analyst",
+      "company": "TalentRabbit",
+      "location": "Bengaluru, Karnataka, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-30T08:52:12.033780+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4505348471",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst at TalentRabbit.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to TalentRabbit's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "TalentRabbit Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at TalentRabbit — Ritik Mandal",
+        "body": "Hi TalentRabbit Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-30T08:52:12.033780+00:00",
+      "updatedAt": "2026-12-30T08:52:12.033780+00:00"
+    },
+    {
+      "id": "job_1798620736_4",
+      "title": "Business Analyst ( Healthcare Domain )",
+      "company": "Thrymr Software",
+      "location": "Hyderabad, Telangana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-30T08:52:12.033780+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4506504280",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst ( Healthcare Domain ) at Thrymr Software.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Thrymr Software's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Thrymr Software Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst ( Healthcare Domain ) at Thrymr Software — Ritik Mandal",
+        "body": "Hi Thrymr Software Hiring Team,\n\nI saw your recent Business Analyst ( Healthcare Domain ) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-30T08:52:12.033780+00:00",
+      "updatedAt": "2026-12-30T08:52:12.033780+00:00"
+    },
+    {
+      "id": "job_1798620735_3",
+      "title": "Technical Business Analyst",
+      "company": "CHOICE FORCE INFOTECH PVT LTD",
+      "location": "WB, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-30T08:52:12.033780+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=c1b7e7adcc4544bd",
+      "easyApply": false,
+      "description": "* **WE'RE HIRING | TECHNICAL BUSINESS ANALYST**\n\nTeleminds Infotech Pvt. Ltd. is looking for a skilled and analytical Technical Business Analyst to join our growing team in Kolkata!\n\n**Location:** Salt Lake, Kolkata  \n**Work Mode:** Work from Office Only  \n**Experience:** **2+ Years only**  \n**Qualification:** **B.Tech** Preferred  \n**Preferred Candidates:** **Kolkata-based candidates only**  \n**Joining:** **Immediate Joiners Preferred**\n\n**About the Role**  \nWe are seeking a detail-oriented Technical Business Analyst who can bridge the gap between business requirements and technical solutions.\n\n**Key Responsibilities**\n\n· Gather, analyse, and document business requirements.  \n· Translate business needs into technical specifications.  \n· Prepare User Stories, Functional Specifications, and Process Flows.  \n· Analyse systems, workflows, and business data.  \n· Support API discussions, system integrations, and UAT.  \n· Create reports, dashboards, and presentations.  \n· Work closely with developers, QA teams, and Product Owners.\n\n**Skills & Technical Knowledge**\n\n· Jira, Confluence, Azure DevOps.  \n· Miro, Lucidchart, MS Visio.  \n· Knowledge of AI tools and Canva is required.  \n· SQL and Advanced Excel.  \n· Postman (API Testing).  \n· Basic understanding of JSON/XML.  \n· Power BI / Tableau (Good to Have).  \n· Agile / Scrum and Waterfall methodologies.\n\n**Shift & Compensation**  \nShift Timing: 5:30 AM – 2:30 PM  \nSaturday: Half Day  \nSalary: Up to ₹40,000 per month\n\n**Apply Now!**  \nInterested candidates can share their updated CV at:\n\n**hr.recruiter6@telemindsinfotech.com**  \nor Contact HR Priyadarshini @9123761574\n\nPay: ₹360,000.00 - ₹480,000.00 per year\n\nBenefits:\n\n* Paid sick time\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 50,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Jira",
+          "Confluence",
+          "UAT",
+          "API",
+          "Agile"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Technical Business Analyst at CHOICE FORCE INFOTECH PVT LTD.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to CHOICE FORCE INFOTECH PVT LTD's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "hr.recruiter6@telemindsinfotech.com",
+        "hiringManagerName": "CHOICE FORCE INFOTECH PVT LTD Hiring Team",
+        "hiringManagerTitle": "CHOICE FORCE INFOTECH PVT LTD Recruiting",
+        "emailSource": "Found in job description",
+        "subject": "Technical Business Analyst at CHOICE FORCE INFOTECH PVT LTD — Ritik Mandal",
+        "body": "Hi CHOICE FORCE INFOTECH PVT LTD Hiring Team,\n\nI saw your recent Technical Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-30T08:52:12.033780+00:00",
+      "updatedAt": "2026-12-30T08:52:12.033780+00:00"
+    },
+    {
+      "id": "job_1798620735_2",
+      "title": "Business Analyst – Pharmacovigilance",
+      "company": "Princeton IT America",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-30T08:52:12.033780+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=4b94d7f7f7d73d48",
+      "easyApply": false,
+      "description": "**Location:** Bengaluru (Hybrid)  \n**Experience:** 6–10 Years  \n**Employment Type:** Full-time\n\nseeking experienced **Business Analysts with strong domain expertise in Pharmacovigilance (PV) and Drug Safety** to join our growing team in Bengaluru.\n\nKey Responsibilities\n\n* Lead requirement discovery sessions with pharmacovigilance stakeholders and document existing business processes.\n* Develop and maintain Business Requirement Documents, URS, FRS, user stories, acceptance criteria and Requirements Traceability Matrices (RTM).\n* Demonstrate a strong understanding of adverse event intake, case processing and regulatory safety reporting workflows.\n* Collaborate with development and QA teams throughout the Agile development lifecycle.\n* Design UAT scenarios, coordinate user acceptance testing and support system validation activities.\n* Maintain comprehensive requirement documentation and ensure compliance with audit and regulatory expectations.\n\nMandatory Skills & Qualifications\n\n* 6+ years of experience as a Business Analyst.\n* At least 3 years of experience in Pharma, Life Sciences or Healthcare.\n* Strong knowledge of Pharmacovigilance and Drug Safety processes.\n* Hands-on experience in preparing URS, FRS, user stories and RTMs.\n* Understanding of GxP, Computer System Validation (CSV), UAT and Agile methodologies.\n* Practical experience with Jira and Confluence.\n\nGood to Have\n\n* Experience with Oracle Argus Safety or ArisGlobal.\n* Knowledge of ICH E2B(R3), MedDRA and EudraVigilance.\n* Familiarity with CIOMS forms and MHRA regulatory reporting.\n* Educational background in Pharmacy or Life Sciences.\n\nPay: ₹422,000.00 - ₹1,550,000.00 per year\n\nApplication Question(s):\n\n* Are you currently serving the notice period ?\n\nLocation:\n\n* Bengaluru, Karnataka (Required)\n\nWork Location: Hybrid remote in Bengaluru, Karnataka",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 50,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Jira",
+          "Confluence",
+          "UAT",
+          "Agile"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst – Pharmacovigilance at Princeton IT America.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Princeton IT America's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Princeton IT America Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst – Pharmacovigilance at Princeton IT America — Ritik Mandal",
+        "body": "Hi Princeton IT America Hiring Team,\n\nI saw your recent Business Analyst – Pharmacovigilance opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-30T08:52:12.033780+00:00",
+      "updatedAt": "2026-12-30T08:52:12.033780+00:00"
+    },
+    {
+      "id": "job_1798620734_1",
+      "title": "Business Analyst",
+      "company": "Albetech Software Solutions LLP",
+      "location": "KL, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-30T08:52:12.033780+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=bf6d747996569dd1",
+      "easyApply": false,
+      "description": "**Experience Level:**\n\n* **5+ / 8+ years of Experience**\n\n**Role Overview:**\n\n**The Business Analyst** will be responsible for eliciting, analyzing, and documenting business and functional requirements. The role involves close interaction with stakeholders and project teams to ensure clear translation of business needs into system requirements, while supporting delivery across SDLC and Agile-based projects\n\nEducational Qualification\n\n* Bachelor’s Degree in Computer Science or Computer Application, Information Technology or allied discipline, or MCA, or M.Sc. Computer Science.\n\nCertification:\n\n* CBAP, CCBA or equivalent.\n\nGeneral Experience\n\n* Minimum 5**+ years of experience** in business analysis roles.\n* Proven experience in **stakeholder management and coordination.**\n* Strong experience in **functional and business documentation**, including requirement specifications.\n\nCore Technical Skills:\n\n* Strong exposure to **Software Development Life Cycle (SDLC)**.\n* Experience working in **Agile methodologies**.\n* Experience in **process modeling**, workflow analysis, and requirement mapping.\n* Ability to translate business requirements into clear functional specifications.\n\nKey Responsibilities\n\n* Elicit, analyze, and document business and functional requirements.\n* Engage with stakeholders to understand business processes and objectives.\n* Prepare requirement documents, use cases, user stories, and process flows.\n* Support development and testing teams with requirement clarifications.\n* Participate in Agile ceremonies and SDLC activities as required.\n* Assist in scope management, change analysis, and impact assessment.\n* Support user acceptance testing and validation activities.\n\nCertifications\n\n* Optional\n\nAdditional Experience & Skills:\n\n* Experience working on **large-scale or enterprise IT projects.**\n* Exposure to **government or public sector IT initiatives**.\n* Familiarity with requirement management and documentation tools.\n* Experience in data-driven or analytics-focused projects.\n* Exposure to process improvement or optimization initiatives.\n\nBehavioral & Leadership Skills:\n\n* Strong communication and stakeholder engagement skills.\n* Analytical and problem-solving mindset.\n* Attention to detail and documentation quality.\n* Ability to work effectively in cross-functional teams.\n\nJob Type: Full-time\n\nPay: ₹65,000.00 - ₹135,000.00 per month\n\nBenefits:\n\n* Health insurance\n* Provident Fund\n\nAbility to commute/relocate:\n\n* Pattom, Thiruvananthapuram, Ke",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [
+          "Agile"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for Business Analyst at Albetech Software Solutions LLP.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Albetech Software Solutions LLP's requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Albetech Software Solutions LLP Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at Albetech Software Solutions LLP — Ritik Mandal",
+        "body": "Hi Albetech Software Solutions LLP Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-30T08:52:12.033780+00:00",
+      "updatedAt": "2026-12-30T08:52:12.033780+00:00"
+    },
+    {
+      "id": "job_1798620733_0",
+      "title": "Data Analyst",
+      "company": "Saritha Enterprise",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-30T08:52:12.033780+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=d6965a21cad79f45",
+      "easyApply": false,
+      "description": "**Job Summary**\n\nWe are looking for a skilled and detail-oriented Data Analyst to collect, process, analyse, and interpret data to generate meaningful business insights and support data-driven decision-making.\n\n**Roles & Responsibilities**\n\n* Collect, clean, and analyse data from multiple sources to ensure accuracy and consistency.\n* Develop interactive dashboards and reports using Power BI or Tableau.\n* Write SQL queries to extract, manipulate, and manage large datasets.\n* Identify data trends, patterns, and insights to support business decisions.\n* Prepare analytical reports and present findings to relevant stakeholders.\n\n**Required Skills**\n\n* Strong knowledge of SQL, including joins, subqueries, and aggregations.\n* Proficiency in Microsoft Excel, including Pivot Tables, VLOOKUP, and advanced formulas.\n* Knowledge of Power BI or Tableau for dashboard creation and data visualisation.\n* Basic to intermediate knowledge of Python libraries such as Pandas, NumPy, and Matplotlib.\n* Strong analytical, problem-solving, statistical, and communication skills.\n\n**Eligibility Criteria**\n\n* Fresher - 3 years of experience in Data Analytics or related fields.\n* Bachelor's degree in Computer Science, IT, Mathematics, Statistics, Data Science, or a relevant discipline.\n* Freshers with relevant academic projects or practical training are eligible to apply.\n\nPay: ₹310,000.00 - ₹820,000.00 per year\n\nBenefits:\n\n* Provident Fund\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Data Analyst at Saritha Enterprise.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Saritha Enterprise's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Saritha Enterprise Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Data Analyst at Saritha Enterprise — Ritik Mandal",
+        "body": "Hi Saritha Enterprise Hiring Team,\n\nI saw your recent Data Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-30T08:52:12.033780+00:00",
+      "updatedAt": "2026-12-30T08:52:12.033780+00:00"
+    },
     {
       "id": "job_1798592726_2",
       "title": "Trade Transaction Reporting_Assoicate_Ops Risk & Regulatory Control",
