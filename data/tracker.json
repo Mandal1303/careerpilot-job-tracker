@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-30T16:43:54.760323+00:00"
+      "lastRunAt": "2026-12-30T22:36:56.523253+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,247 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798670265_5",
+      "title": "Senior Associate - EPM (OneStream)",
+      "company": "Riveron India",
+      "location": "Bengaluru, Karnataka, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-30T22:36:56.523253+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4482954007",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Senior Associate - EPM (OneStream) at Riveron India.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Riveron India's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Riveron India Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Senior Associate - EPM (OneStream) at Riveron India — Ritik Mandal",
+        "body": "Hi Riveron India Hiring Team,\n\nI saw your recent Senior Associate - EPM (OneStream) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-30T22:36:56.523253+00:00",
+      "updatedAt": "2026-12-30T22:36:56.523253+00:00"
+    },
+    {
+      "id": "job_1798670265_4",
+      "title": "Associate Specialist, LIMS and Lab Automation",
+      "company": "MSD",
+      "location": "Pune City, Maharashtra, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-30T22:36:56.523253+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4507504218",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Specialist, LIMS and Lab Automation at MSD.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to MSD's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "MSD Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate Specialist, LIMS and Lab Automation at MSD — Ritik Mandal",
+        "body": "Hi MSD Hiring Team,\n\nI saw your recent Associate Specialist, LIMS and Lab Automation opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-30T22:36:56.523253+00:00",
+      "updatedAt": "2026-12-30T22:36:56.523253+00:00"
+    },
+    {
+      "id": "job_1798670231_3",
+      "title": "Associate Consultant - Functional (Gurugram)",
+      "company": "Makse Group",
+      "location": "Gurugram, Haryana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-30T22:36:56.523253+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4506544320",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Consultant - Functional (Gurugram) at Makse Group.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Makse Group's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "info@maksegroup.com",
+        "hiringManagerName": "Makse Group Hiring Team",
+        "hiringManagerTitle": "Makse Group Recruiting",
+        "emailSource": "Public company site (https://maksegroup.com/contact)",
+        "subject": "Associate Consultant - Functional (Gurugram) at Makse Group — Ritik Mandal",
+        "body": "Hi Makse Group Hiring Team,\n\nI saw your recent Associate Consultant - Functional (Gurugram) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-30T22:36:56.523253+00:00",
+      "updatedAt": "2026-12-30T22:36:56.523253+00:00"
+    },
+    {
+      "id": "job_1798670231_2",
+      "title": "Associate-Product Implementation",
+      "company": "greytHR",
+      "location": "Bengaluru, Karnataka, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-30T22:36:56.523253+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4506525327",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate-Product Implementation at greytHR.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to greytHR's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "greytHR Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate-Product Implementation at greytHR — Ritik Mandal",
+        "body": "Hi greytHR Hiring Team,\n\nI saw your recent Associate-Product Implementation opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-30T22:36:56.523253+00:00",
+      "updatedAt": "2026-12-30T22:36:56.523253+00:00"
+    },
+    {
+      "id": "job_1798670227_1",
+      "title": "Portfolio Analyst",
+      "company": "RUSSELL INVESTMENTS",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-30T22:36:56.523253+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=9ccd774f780ac639",
+      "easyApply": false,
+      "description": "**Reporting To:**\n=================\n\nSenior Manager, Portfolio Management\n\n**Shift:**\n==========\n\nEMEA (1:30 pm - 10:30 pm IST) (India)\n\n**About Russell Investments, Mumbai:**\n======================================\n\nRussell Investments is a leading outsourced financial partner and global investment solutions firm providing a wide range of investment capabilities to institutional investors, financial intermediaries, and individual investors around the world. Building on an 90-year legacy of continuous innovation to deliver exceptional value to clients, Russell Investments works every day to improve the financial security of its clients. The firm is “Top 12 Ranked Consultant (2009-2024)” in P&I survey 2024 with $1,013 billion in assets under advisement (as of June 30, 2026) and $417.5 billion in assets under management (as of June 30, 2026) for clients in 30 countries. Headquartered in Seattle, Washington in the United States, Russell Investments has offices around the world, including London, New York, Toronto, Sydney, Tokyo, Shanghai, and Mumbai.\n\nJoining our Mumbai office means becoming part of a globally connected team where associates collaborate across functions, geographies, and time zones to support the work of a globally recognized asset management firm. Based in Goregaon (East), you will have the opportunity to work alongside colleagues around the world, contribute to meaningful initiatives, and build your career in a collaborative and inclusive environment. The Mumbai office operates with varying shifts to support collaboration across global time zones.\n\nFor more information, please visit https://www.russellinvestments.com.\n\n**Job Description:**\n====================\n\nWe are looking for bright, driven candidates to join our global Investment Division team and build a career in investments.\n\nWorking closely with Portfolio Managers, the broader investment team, and the Fixed Income team, this role will support investment management, portfolio implementation, portfolio analysis, investment processes, and reporting activities.\n\nThis is a strong development opportunity for someone early in their investment career, with exposure to global portfolios, on-the-job coaching, cross-training opportunities, and CFA sponsorship.\n\n**Years of Experience**\n\n1–3 years of related investment experience, or experience in the investment management industry.\n\n**Key Responsibilities**\n\n* Support Portfolio Managers with portfolio management activities, including investment",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Portfolio Analyst at RUSSELL INVESTMENTS.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to RUSSELL INVESTMENTS's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "RUSSELL INVESTMENTS Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Portfolio Analyst at RUSSELL INVESTMENTS — Ritik Mandal",
+        "body": "Hi RUSSELL INVESTMENTS Hiring Team,\n\nI saw your recent Portfolio Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-30T22:36:56.523253+00:00",
+      "updatedAt": "2026-12-30T22:36:56.523253+00:00"
+    },
+    {
+      "id": "job_1798670224_0",
+      "title": "Associate - Manufacturing Compliance",
+      "company": "Pfizer",
+      "location": "AP, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-30T22:36:56.523253+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=a60d6020a4185e26",
+      "easyApply": false,
+      "description": "**Job description:**\n\nPreparation of response for audit observations, propose and implementation of CAPA for the findings.\n\n* Responsible for the change control initiation, coordination with CFT for impact assessment and change control pre-approval, and closure of change control.\n* Tracking and implementation of CAPAs.\n* Implementation/closure of action plans, Conducting walk through and identify observations and work towards compliance.\n* Implement and adhere to Current Good Manufacturing Practices, regulations and company policies.\n\nInvolvement in every packing projects in the continuous improvement\n\n**Use Your Power for Purpose**\n\nOur breakthroughs would not reach patients without our dedicated pharmaceutical manufacturing team. We depend on agile and committed members who grasp the significance and impact of their roles in Pfizer's mission. Patients require colleagues like you who take pride in their work and continuously strive to improve outcomes. Your efforts ensure that patients and physicians have timely access to the medicines they need.\n\n**What You Will Achieve**\n\nIn this role, you will:\n\n* Work in a structured environment using established procedures and seek guidance from colleagues.\n* Ensure work is regularly reviewed for technical judgment, completeness, and accuracy.\n* Maintain compliance with current Good Manufacturing Practices (cGMP) by following site procedures.\n* Identify and implement improvements in efficiency, safety, quality, and cost for equipment and processes.\n* Develop metrics and action plans to meet customer and business needs, promoting compliance with cGMP.\n* Use project management skills to lead and participate in cross-functional teams, supervising inspection, reconciliation, dispensing, and receivals of components.\n\n**Here Is What You Need** (Minimum Requirements):\n\n* BA/BS degree with any years of experience, or Associate's degree with 4+ years of experience, or high school diploma (or equivalent) with 6+ years of relevant experience\n* Effective verbal and written communication skills\n* Proficiency in MS Office programs\n* Strong organizational skills\n* Basic understanding of manufacturing processes\n\n**Bonus Points If You Have** (Preferred Requirements):\n\n* Pharmaceutical experience in Operations Engineering\n* Experience in a highly regulated environment\n* Knowledge of cGMP and regulatory standards\n* Strong problem-solving skills\n* Ability to identify and implement cost-effective solutions\n* Experience in optimizing prod",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Agile"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate - Manufacturing Compliance at Pfizer.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Pfizer's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Pfizer Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate - Manufacturing Compliance at Pfizer — Ritik Mandal",
+        "body": "Hi Pfizer Hiring Team,\n\nI saw your recent Associate - Manufacturing Compliance opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-30T22:36:56.523253+00:00",
+      "updatedAt": "2026-12-30T22:36:56.523253+00:00"
+    },
     {
       "id": "job_1798649137_7",
       "title": "Hospitality Operations Manager",
