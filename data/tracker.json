@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-29T19:28:23.664339+00:00"
+      "lastRunAt": "2026-12-30T01:03:43.640402+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,126 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798592726_2",
+      "title": "Trade Transaction Reporting_Assoicate_Ops Risk & Regulatory Control",
+      "company": "Morgan Stanley",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-30T01:03:43.640402+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=885c3cde59013034",
+      "easyApply": false,
+      "description": "We’re seeking someone to join our team as an **Associate** in **OPS RISK & REGULATORY CONTROL** to drive down Regulatory Risk by supporting the implementation of new regulatory requirements, monitoring existing controls to assess the risk and remediate it as necessary, ensuring smooth BAU functioning as part of exception management process including understanding and resolving internal & DTCC rejections\n\n  \n  \n\nIn the Operations division, we partner with business units across the Firm to support financial transactions, devise and implement effective controls and develop client relationships.\n\n  \n  \n\nSince 1935, Morgan Stanley is known as a global leader in financial services, always evolving and innovating to better serve our clients and our communities in more than 40 countries around the world.\n\n  \n  \n\n**What you'll do in the role:**\n\n  \n\n* Execute processes/functions and/or support process management and project efforts, leveraging knowledge of the systems, markets and instruments that influence the team\n* Recognize risk in day-to-day processes to draw out the key issues and contribute to process improvements\n* Build relationships within team and internal stakeholders, sharing knowledge to contribute to team output\n* Participate in projects and initiatives, aiding in solution formulation with a focus on timely execution\n* Daily monitoring & investigation of breaks and exceptions across various internal controls.\n* Resolving reporting issues via manual remediation of reported attributes\n* Work with cross division stakeholders (TTRO, Trade Support, Technology & Business Unit) to investigate the potential reporting issues and their root cause.\n* Raising JIRAs for issues identified & getting them prioritized for delivery with CTB and Tech partners.\n* Review the existing reporting processes and control framework to identify enhancements and opportunities for continuous improvement.\n  \n\n  \n\n**What you'll bring to the role:**\n\n  \n\n* Ability to establish clear goals and priorities, and address non-standard issues within area of expertise with minimal guidance and supervision\n* Subject matter expertise in business area supported, client requirements, and ability to ensure control is not compromised to comply with client requests\n* Culture carrier across Operations, embracing the Firm's core value\n* At least 2 years' relevant experience would generally be expected to find the skills required for this role\n\n**WHAT YOU CAN EXPECT FROM MORGAN STANLEY:**\n\nAt Morgan S",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Jira",
+          "API"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Trade Transaction Reporting_Assoicate_Ops Risk & Regulatory Control at Morgan Stanley.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Morgan Stanley's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Morgan Stanley Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Trade Transaction Reporting_Assoicate_Ops Risk & Regulatory Control at Morgan Stanley — Ritik Mandal",
+        "body": "Hi Morgan Stanley Hiring Team,\n\nI saw your recent Trade Transaction Reporting_Assoicate_Ops Risk & Regulatory Control opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-30T01:03:43.640402+00:00",
+      "updatedAt": "2026-12-30T01:03:43.640402+00:00"
+    },
+    {
+      "id": "job_1798592634_1",
+      "title": "Associate Analyst - Knowledge Services",
+      "company": "Infosys",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-30T01:03:43.640402+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=198c762caad38635",
+      "easyApply": false,
+      "description": "**Key Responsibilities:**\n-------------------------\n\n  \n\n* Experienced in Retail analytics with fundamental knowledge of Data science and Data Modeling\n* Have Contributed to 2 3 end to end analytics solution implementations\n* Domain knowledge in areas such as eCommerce and Marketing analytics customer behavior analysis campaign performance measurement digital channel optimization revenue growth management RGM and Textual analytics\n* Good to have hands on experience in leveraging advanced tools and techniques such as python SQL R and visualization tools such as PowerBI and Tableau\n* Good to have syndicated data exposure such as POS Nielsen Circana IRI Etc\n\n  \n\n**Preferred Skills:**\n---------------------\n\nAnalytics",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 66,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Associate Analyst - Knowledge Services at Infosys.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Infosys's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Infosys Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate Analyst - Knowledge Services at Infosys — Ritik Mandal",
+        "body": "Hi Infosys Hiring Team,\n\nI saw your recent Associate Analyst - Knowledge Services opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-30T01:03:43.640402+00:00",
+      "updatedAt": "2026-12-30T01:03:43.640402+00:00"
+    },
+    {
+      "id": "job_1798592627_0",
+      "title": "Business Analyst",
+      "company": "HP Telecom India Ltd",
+      "location": "DL, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-30T01:03:43.640402+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=e127499dfd5f21a2",
+      "easyApply": false,
+      "description": "Business Analyst – CEO’s Office\n\n**Company:** HP Telecom India Limited  \n**Location:** Gurgaon, Haryana  \n**Job Type:** Full-time  \n**Experience:** 2–4 years  \n**Salary:** ₹5,00,000–₹6,00,000 per annum (CTC)\n\nAbout the Company\n\nHP Telecom India Limited is an NSE-listed Apple Authorised Distributor with operations across Gujarat, Madhya Pradesh, Chhattisgarh, Western Uttar Pradesh and Delhi.\n\nJob Description\n\nWe are looking for a highly analytical and business-oriented professional to join the CEO’s Office. The selected candidate will report directly to the CEO and transform sales, inventory and channel performance data into actionable business insights that support strategic decision-making.\n\nKey Responsibilities\n\n* Develop and maintain Excel reports and dashboards covering sales, inventory, targets and channel performance.\n* Identify business trends, performance gaps and potential risks, and recommend corrective actions.\n* Prepare professional presentations for CEO reviews, leadership meetings and brand partners.\n* Coordinate with Sales, Supply Chain and Finance teams to collect, validate and analyse business data.\n* Monitor business KPIs, including revenue, margins, stock days and target achievement.\n* Track action points from CEO reviews and ensure timely closure.\n* Support management in strategic planning and data-driven decision-making.\n\nRequired Skills and Qualifications\n\n* 2–4 years of experience in Business Analysis, MIS, Sales Analytics or a similar role.\n* Advanced proficiency in Microsoft Excel, including Pivot Tables, VLOOKUP/XLOOKUP, complex formulas, charts and large datasets.\n* Strong proficiency in Microsoft PowerPoint, Apple Keynote or Google Slides.\n* Good understanding of revenue, margins, inventory and business performance metrics.\n* Strong analytical, problem-solving and communication skills.\n* Excellent attention to detail and ability to handle confidential business information.\n* Ability to coordinate effectively with senior management and cross-functional teams.\n\nPreferred Qualifications\n\n* Experience in distribution, telecom, consumer electronics or retail.\n* Working knowledge of Power BI or other business intelligence and dashboard tools.\n\nHow to Apply\n\nInterested candidates can share their updated CV at **hr@hvciipl.com** with the subject line:\n\n**Business Analyst – CEO’s Office**\n\n**Work Location:** Gurgaon  \n**Salary Package:** ₹5–6 LPA CTC\n\n*Only shortlisted candidates will be contacted.*\n\nPay: ₹500,000.00 - ₹600,000.00 per ye",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for Business Analyst at HP Telecom India Ltd.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to HP Telecom India Ltd's requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "hr@hvciipl.com",
+        "hiringManagerName": "HP Telecom India Ltd Hiring Team",
+        "hiringManagerTitle": "HP Telecom India Ltd Recruiting",
+        "emailSource": "Found in job description",
+        "subject": "Business Analyst at HP Telecom India Ltd — Ritik Mandal",
+        "body": "Hi HP Telecom India Ltd Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-30T01:03:43.640402+00:00",
+      "updatedAt": "2026-12-30T01:03:43.640402+00:00"
+    },
     {
       "id": "job_1798572533_11",
       "title": "Senior Associate - HighRadius",
