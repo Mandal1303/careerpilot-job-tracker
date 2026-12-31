@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2026-12-30T22:36:56.523253+00:00"
+      "lastRunAt": "2026-12-31T03:17:57.922291+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,46 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798687082_0",
+      "title": "Senior Associate Engineer - Quality",
+      "company": "KIDDE-DEUGRA Brandschutzsysteme GmbH",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2026-12-31T03:17:57.922291+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=39d64fd4ca2206d0",
+      "easyApply": false,
+      "description": "**Date Posted:**\n\n2026-12-30&#xa;&#xa;\n\n**Country:**\n\nIndia&#xa;&#xa;\n\n**Location:**\n\nIN-KA-BENGALURU-BLDG 3 ~ Plot No 132 to 167 ~ BLDG 3, Hi-Tech Defence & Aerospace Park&#xa;&#xa;\n\n**Position Role Type:**\n\nOnsite\n\nAt RTX, the world's largest aerospace and defense company, 185,000 great minds are united by purpose and inspired to make a difference solving the world’s most complex problems. With our three market leading businesses, world-class operations and investments in research and development, we offer capabilities and opportunity no one else can. Together, we push the boundaries of known science and find new ways to connect and protect our world.\n\n  \n  \n\nCollins Aerospace is a leader in technologically advanced, intelligent solutions that help redefine the aerospace and defense industry. With a comprehensive portfolio and deep technical expertise, we help customers meet the demands of the global market. Join us and help shape the future of aerospace and defense.\n\n  \n  \n\n**Roles and Responsibilities -**\n\n* Leads the In-Process Quality for Production cell/s. Planning Final inspection for the cells.\n* Develop, deploy, enhance, drive and implement plant-wide quality improvement projects through in-depth analysis of defect trends, manufacturing yields and KPC, to ensure delighted customers and to build customer and employee confidence in the performance of our products\n* Lead Online problem resolution, support MRB (Non conforming material) review with cross functional team.\n* Oversee the performance & reporting of daily, weekly and monthly review of all quality KPI's.\n* Monitor, Analyze and improve Quality matrix, derive corrective action using the Quality tools and follow-up till closure.\n* undefined\n* Lead and direct support activities such as methods and procedures, planning and revision, gage planning and review, quality and reliability engineering, review and disposition of material variances\n* Plan and perform LPA, FOD and ESD Audits online to ensure process reliability.\n* Drive a culture of continuous improvement through practicing CORE tools.\n* Ensure compliance and adherence to QMS and Internal audit system to meet AS9100, AS9102, AS9145.\n* Provide direction for inspection and quality control of manufactured parts and materials including all dimensional, special and vendor quality control, metallurgical/chemical analysis and laboratory control\n* Manage quality inspection technicians and quality engineers/supervisors to coordinate inspection, MRB",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Senior Associate Engineer - Quality at KIDDE-DEUGRA Brandschutzsysteme GmbH.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to KIDDE-DEUGRA Brandschutzsysteme GmbH's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "KIDDE-DEUGRA Brandschutzsysteme GmbH Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Senior Associate Engineer - Quality at KIDDE-DEUGRA Brandschutzsysteme GmbH — Ritik Mandal",
+        "body": "Hi KIDDE-DEUGRA Brandschutzsysteme GmbH Hiring Team,\n\nI saw your recent Senior Associate Engineer - Quality opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2026-12-31T03:17:57.922291+00:00",
+      "updatedAt": "2026-12-31T03:17:57.922291+00:00"
+    },
     {
       "id": "job_1798670265_5",
       "title": "Senior Associate - EPM (OneStream)",
