@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2027-01-01T17:51:43.440023+00:00"
+      "lastRunAt": "2027-01-01T23:04:45.775687+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,293 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798844752_6",
+      "title": "Manager - Operations",
+      "company": "MetLife",
+      "location": "RJ, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-01T23:04:45.775687+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=ef50021a9495eb13",
+      "easyApply": false,
+      "description": "### **General Information**\n\n**Location**\n\nJaipur, Rajasthan\n\nWorking Schedule\n\nFull-Time\n\nWork Arrangement\n\nHybrid\n\nRelocation Assistance Available\n\nYes\n\nPosted Date\n\n01-Jan-2027\n\nJob ID\n\n22409\n\n### **Description and Requirements**\n\n**The Team You Will Join**\n\nJoin MetLife Global Capability Center (MGCC), a microcosm of MetLife and strategic partner to the Enterprise, bringing together diverse capabilities and expertise to deliver end-to-end solutions that advance AI-enabled technology, operational excellence, and customer-centric solutions. Established in 2007, the MGCC’s talent pool is comprised of more than 6,000 associates across Noida, Jaipur, Pune, and Hyderabad. With us, you’ll have the opportunity to work on meaningful initiatives with enterprise-wide impact, collaborate across teams and disciplines, and build expertise in an environment that encourages innovation and continuous growth.\n  \n  \nRecognized as a Great Place To Work®, the MGCC combines deep capabilities with an inclusive and collaborative culture, creating opportunities for our people to grow, contribute, and make a difference.\n\n**The Opportunity**\n\nSupport the MetLife Investment Management (MIM) Finance organization across key financial operations, including accounting, financial reporting, financial close, treasury, cash management, and expense reporting. The role involves ensuring accurate financial reporting, supporting US GAAP and IFRS compliance, strengthening financial controls, and driving process improvements through automation and enhanced reporting capabilities.\n\n**Key Responsibilities**\n\n* Lead monthly and quarterly financial close activities, ensuring accurate and timely financial reporting.\n* Create financial reports, revenue analysis, and management insights in accordance with US GAAP and IFRS.\n* Oversee financial statement reviews, NAV, disclosures, and administration and asset management fee reviews.\n* Manage treasury operations, including bank transactions, fund transfers, cash reconciliations, and cash management.\n* Develop automated reporting solutions and drive process improvements across accounting and financial operations.\n* Support implementation of new accounting standards, disclosure requirements, and financial reporting enhancements.\n* Ability to apply approved AI tools within team workflows to improve efficiency and quality while maintaining established operating practices\n\n**Required Qualifications**\n\n* Chartered Accountant or Graduate in Accounting/Commerc",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Manager - Operations at MetLife.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to MetLife's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "MetLife Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Manager - Operations at MetLife — Ritik Mandal",
+        "body": "Hi MetLife Hiring Team,\n\nI saw your recent Manager - Operations opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-01T23:04:45.775687+00:00",
+      "updatedAt": "2027-01-01T23:04:45.775687+00:00"
+    },
+    {
+      "id": "job_1798844709_5",
+      "title": "Business Analyst II",
+      "company": "Insurity",
+      "location": "Noida, Uttar Pradesh, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-01T23:04:45.775687+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4475474548",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst II at Insurity.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Insurity's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "info@insurity.com",
+        "hiringManagerName": "Insurity Hiring Team",
+        "hiringManagerTitle": "Insurity Recruiting",
+        "emailSource": "Public company site (https://insurity.com/contact)",
+        "subject": "Business Analyst II at Insurity — Ritik Mandal",
+        "body": "Hi Insurity Hiring Team,\n\nI saw your recent Business Analyst II opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-01T23:04:45.775687+00:00",
+      "updatedAt": "2027-01-01T23:04:45.775687+00:00"
+    },
+    {
+      "id": "job_1798844708_4",
+      "title": "Business Analyst II, SPTO Tools, Systems and Automation",
+      "company": "Amazon",
+      "location": "Hyderabad, Telangana, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-01T23:04:45.775687+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4501340977",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst II, SPTO Tools, Systems and Automation at Amazon.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Amazon's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Amazon Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst II, SPTO Tools, Systems and Automation at Amazon — Ritik Mandal",
+        "body": "Hi Amazon Hiring Team,\n\nI saw your recent Business Analyst II, SPTO Tools, Systems and Automation opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-01T23:04:45.775687+00:00",
+      "updatedAt": "2027-01-01T23:04:45.775687+00:00"
+    },
+    {
+      "id": "job_1798844694_3",
+      "title": "Insurance Claims Business Analyst",
+      "company": "The Hartford India",
+      "location": "Greater Hyderabad Area",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-01T23:04:45.775687+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4498770300",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Insurance Claims Business Analyst at The Hartford India.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to The Hartford India's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "The Hartford India Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Insurance Claims Business Analyst at The Hartford India — Ritik Mandal",
+        "body": "Hi The Hartford India Hiring Team,\n\nI saw your recent Insurance Claims Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-01T23:04:45.775687+00:00",
+      "updatedAt": "2027-01-01T23:04:45.775687+00:00"
+    },
+    {
+      "id": "job_1798844693_2",
+      "title": "Business Analyst",
+      "company": "TalentRabbit",
+      "location": "Bengaluru, Karnataka, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-01T23:04:45.775687+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4505797191",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Analyst at TalentRabbit.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to TalentRabbit's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "TalentRabbit Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst at TalentRabbit — Ritik Mandal",
+        "body": "Hi TalentRabbit Hiring Team,\n\nI saw your recent Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-01T23:04:45.775687+00:00",
+      "updatedAt": "2027-01-01T23:04:45.775687+00:00"
+    },
+    {
+      "id": "job_1798844691_1",
+      "title": "Business Intelligence Associate",
+      "company": "Bharathi Homes And Realtors Private Limited",
+      "location": "TN, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-01T23:04:45.775687+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=c995e00e439db522",
+      "easyApply": false,
+      "description": "### Business Intelligence Associate Job Summary: Responsible for collecting, organizing and analysing business information to support business operations, prepare reports and help management make informed decisions. Job Description: \\* Collect and organize business-related information. \\* Analyse business data and performance reports. \\* Prepare daily, weekly and monthly reports. \\* Maintain and update business records. \\* Identify trends and patterns in business information. \\* Support management with data-based insights. \\* Coordinate with different departments to collect information. \\* Assist in preparing business performance presentations. Required Skills: \\* Basic computer knowledge. \\* Good analytical and communication skills. \\* MS Excel knowledge. \\* Report preparation skills. \\* Attention to detail. Eligibility: \\* Freshers and experienced candidates can apply. \\* Basic computer knowledge preferred. \\* Full-time / Part-time opportunities. Work Location: Chennai Department: Business Intelligence & Analysis\n\nPay: ₹9,200.00 - ₹41,000.00 per month\n\nBenefits:\n\n* Cell phone reimbursement\n* Flexible schedule\n* Food provided\n* Paid sick time\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Business Intelligence Associate at Bharathi Homes And Realtors Private Limited.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Bharathi Homes And Realtors Private Limited's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Bharathi Homes And Realtors Private Limited Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Intelligence Associate at Bharathi Homes And Realtors Private Limited — Ritik Mandal",
+        "body": "Hi Bharathi Homes And Realtors Private Limited Hiring Team,\n\nI saw your recent Business Intelligence Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-01T23:04:45.775687+00:00",
+      "updatedAt": "2027-01-01T23:04:45.775687+00:00"
+    },
+    {
+      "id": "job_1798844690_0",
+      "title": "Data Analyst & Support",
+      "company": "Kyzer Software",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-01T23:04:45.775687+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=df54a01fa7908858",
+      "easyApply": false,
+      "description": "We are looking for a detail-oriented Data Analyst and Support Executive with strong data management, MS excel skills to manage data, prepare reports, maintain records and support business reporting requirements\n\n### **Responsibilities**\n\n* + Prepare daily, weekly and monthly MIS reports.\n* + Manage and analyse large volumes of data using excel tools.\n* + Create reports, dashboards, and summaries.\n* + Perform data validation, cleaning and reconciliation.\n* + Maintain accurate records and ensure data consistency.\n* + Coordinate with departments for data collection and reporting.\n\n### **Requirements**\n\n* Required Qualifications\n* + B.E./B.Tech. – Mandatory.\n* + 1–3 years of relevant experience.\n* + Strong MS Excel knowledge – Mandatory.\n* + Good analytical and problem-solving skills.\n* + Strong attention to detail and accuracy.",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Data Analyst & Support at Kyzer Software.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Kyzer Software's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Kyzer Software Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Data Analyst & Support at Kyzer Software — Ritik Mandal",
+        "body": "Hi Kyzer Software Hiring Team,\n\nI saw your recent Data Analyst & Support opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-01T23:04:45.775687+00:00",
+      "updatedAt": "2027-01-01T23:04:45.775687+00:00"
+    },
     {
       "id": "job_1798825961_6",
       "title": "Associate General Manager - Learning & Development",
