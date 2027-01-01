@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2027-01-01T09:06:12.170989+00:00"
+      "lastRunAt": "2027-01-01T17:51:43.440023+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,290 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798825961_6",
+      "title": "Associate General Manager - Learning & Development",
+      "company": "StayVista",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-01T17:51:43.440023+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=e4ebe313f687d1c9",
+      "easyApply": false,
+      "description": "**Associate General Manager - Learning & Development**\n\n**Location:** Maharashtra\n\n**About Us**\n\nStayVista is **India’s largest villa hospitality brand** and has redefined group getaways. Our handpicked luxury villas are present in every famous holiday destination across the country. We curate unique experiences paired with top-notch hospitality, creating unforgettable stays. **Here, you will be a part of our passionate team, dedicated to crafting exceptional getaways and curating one-of-a-kind homes.** We are a close-knit tribe, united by a shared love for travel and on a mission to become the most loved hospitality brand in India.\n\n**Why Work With Us?**\n\nAt StayVista, you're part of a community where your ideas and growth matter. We’re a fast-growing team that values continuous improvement. With our skill upgrade programs, you’ll keep learning and evolving, just like we do. And hey, when you’re ready for a break, our villa discounts make it easy to enjoy the luxury you help create.\n\n**Your Role**\n\nAs an **Associate General Manager at StayVista**, you will be responsible for building and driving a structured Learning & Development ecosystem for StayVista’s luxury resorts and residences, equipping frontline employees and property management teams to deliver consistent, high-quality hospitality. You will own the end-to-end L&D lifecycle, including training content development, delivery, LMS adoption, skill assessments, mystery audits and capability-building initiatives, while translating luxury hospitality standards into practical and effective learning solutions for the resort and residency operating environment.\n\n**About You**\n\n* Design and develop role-based learning modules for frontline employees, including Housekeeping, F&B, Front Office, Security, Caretakers, Property Managers and SEMs.\n* Create practical and engaging training content, including videos, SOPs, checklists, demonstration guides, quizzes and assessments.\n* Develop and deliver training programmes on grooming, communication, service etiquette, guest interaction, upselling, safety and luxury hospitality standards.\n* Conduct F&B training covering restaurant and in-room dining, table setup, menu knowledge, order taking, service sequence, food presentation and guest interaction.\n* Develop and deliver Housekeeping training covering room cleaning, bed-making, linen management, turndown service, room inspections, hygiene and luxury room-readiness standards.\n* Train Front Office teams on the compl",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "LMS"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in LMS, tailored for Associate General Manager - Learning & Development at StayVista.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to StayVista's requirements.",
+          "Highlighted hands-on delivery in LMS through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "StayVista Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate General Manager - Learning & Development at StayVista — Ritik Mandal",
+        "body": "Hi StayVista Hiring Team,\n\nI saw your recent Associate General Manager - Learning & Development opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (LMS), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-01T17:51:43.440023+00:00",
+      "updatedAt": "2027-01-01T17:51:43.440023+00:00"
+    },
+    {
+      "id": "job_1798825953_5",
+      "title": "SAP PLM Functional Associate Consultant",
+      "company": "Infosys",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-01T17:51:43.440023+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=b109be8997654b35",
+      "easyApply": false,
+      "description": "**Job Description:**\n--------------------\n\n  \n\n* We are looking for an experienced SAP PLM Functional Consultant with strong expertise in Specification Management and Recipe Development\n* The candidate will be responsible for requirement gathering solution design SAP configuration implementation and functional support\n\n  \n\n**Key Responsibilities:**\n-------------------------\n\n  \n\n* Work as an SAP PLM Functional Consultant specializing in Specification Management and Recipe Development\n* Gather and analyze business requirements and prepare functional specifications\n* Configure and customize SAP PLM solutions based on business requirements\n* Support recipe creation maintenance and optimization within SAP systems\n* Manage specification data to ensure accuracy consistency and regulatory compliance\n* Collaborate with business stakeholders technical consultants and project managers\n* Participate in system testing UAT deployment and post production support\n* Troubleshoot functional issues and provide solutions\n* Prepare functional design documents configuration documents and user manuals\n* Support end to end SAP PLM implementation activities\n\n  \n\n**Technical Requirements:**\n---------------------------\n\n  \n\n* Strong hands on experience in SAP PLM Functional Consulting\n* Expertise in Specification Management and Recipe Development\n* Good understanding of\n* SAP PLM\n* SAP PP PI\n* SAP QM\n* SAP ECC S 4HANA\n\n  \n\n**Preferred Skills:**\n---------------------\n\nTechnology->Enterprise Application - Financials->SAP S/4HANA Finance (sFin)",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "Requirement Gathering"
+        ],
+        "missingKeywords": [
+          "UAT"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Requirement Gathering, tailored for SAP PLM Functional Associate Consultant at Infosys.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Infosys's requirements.",
+          "Highlighted hands-on delivery in Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Infosys Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "SAP PLM Functional Associate Consultant at Infosys — Ritik Mandal",
+        "body": "Hi Infosys Hiring Team,\n\nI saw your recent SAP PLM Functional Associate Consultant opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-01T17:51:43.440023+00:00",
+      "updatedAt": "2027-01-01T17:51:43.440023+00:00"
+    },
+    {
+      "id": "job_1798825946_4",
+      "title": "Research Associate ( Infrastructure) - PIB - Delhi",
+      "company": "National Institute for Smart Government",
+      "location": "DL, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-01T17:51:43.440023+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=cd124b6b8bcab86a",
+      "easyApply": false,
+      "description": "Job description\n\n  \n\n**Infrastructure** **Domain** **Research** **Unit,** **Press** **Information** **Bureau** **(PIB)**\n\n  \n\n**1.** **Professional** **Background**\n\n  \n\nThe candidate should possess relevant professional experience in infrastructure sector research, public policy analysis, government communications, consulting or sector-specific journalism. Prior experience of working with Central Government ministries, government institutions, policy research organisations or sectoral think tanks would be desirable.\n\n  \n  \n\n**2.** **Domain** **Expertise** **and** **Ministerial** **Exposure**\n\n  \n\nThe candidate should have demonstrated experience in one or more of the following ministries or their respective functional areas\n\n:\n\n**Ministry** **Areas** **of Expertise**\n\n  \n\n* **Ministry** **of** **Road** **Transport** **and** **Highways:** National highways, expressways, road infrastructure development and transport policies.\n* **Ministry** **of** **Railways:** Railway infrastructure, modernisation, passenger and freight transportation.\n* **Ministry** **of** **Ports,** **Shipping** **and** **Waterways:** Port-led development, maritime infrastructure, inland waterways and logistics.\n* **Ministry** **of** **Civil** **Aviation:** Airport infrastructure, aviation policies and regional air connectivity.\n* **Ministry** **of** **Petroleum** **and** **Natural** **Gas:** Oil and gas infrastructure, energy security, biofuels and alternative fuels.\n* **Ministry** **of** **Power:** Power generation, transmission, distribution and energy transition.\n* **Ministry** **of** **Jal** **Shakti:** Water resource management, irrigation, drinking water infrastructure and sanitation.\n* **Ministry** **of** **Coal:** Coal production, mining infrastructure, mine safety and sustainable mining.\n* **Ministry** **of** **Mines:** Mineral exploration, critical minerals, mineral security and mining policies.\n* **Ministry** **of** **Housing** **and** **Urban** **Affairs:** Urban infrastructure, urban mobility, housing and sustainable urban development.\n  \n\n  \n  \n\n**3.** **Essential** **Skills** **and** **Competencies**\n\n  \n\n* Strong understanding of India's infrastructure landscape, policy framework, flagship government programmes and sectoral developments.\n* Demonstrated proficiency in qualitative and quantitative research, data interpretation and policy analysis.\n* Ability to undertake comprehensive research using authentic government sources and official databases.\n* Experience in develo",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Research Associate ( Infrastructure) - PIB - Delhi at National Institute for Smart Government.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to National Institute for Smart Government's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "National Institute for Smart Government Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Research Associate ( Infrastructure) - PIB - Delhi at National Institute for Smart Government — Ritik Mandal",
+        "body": "Hi National Institute for Smart Government Hiring Team,\n\nI saw your recent Research Associate ( Infrastructure) - PIB - Delhi opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-01T17:51:43.440023+00:00",
+      "updatedAt": "2027-01-01T17:51:43.440023+00:00"
+    },
+    {
+      "id": "job_1798825942_3",
+      "title": "Sr.- Supply Chain Analyst",
+      "company": "Halliburton",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-01T17:51:43.440023+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=143663741c4150f9",
+      "easyApply": false,
+      "description": "We are looking for the right people — people who want to innovate, achieve, grow and lead. We attract and retain the best talent by investing in our employees and empowering them to develop themselves and their careers. Experience the challenges, rewards and opportunity of working for one of the world’s largest providers of products and services to the global energy industry.\n\n**Job Duties**\n--------------\n\n* Under broad direction, facilitates and conducts analysis of supply chain data including company and industry trends in key categories and supplier groups to support supply chain teams.\n* Autonomously develops, enhances, tests and implements analytical reports to support supply chain processes and required metrics.\n* Utilizes various data sources to assemble, analyze and provide deep business insights from the data.\n* Takes ownership of reporting using internal data and industry trends, and compiles research using third party data.\n* Identifies and proposes automations and efficiency improvements, leveraging technology, that will address critical projects and business needs.\n* Leads or assists smaller scale projects and interacts with vendors to enable project outcomes.\n* Presents data findings and deep business insights to various levels of management, including direct supervisor and executive leadership.\n* Coaches and trains entry level analysts on systems, processes and tools.\n* Occasionally leads initiatives as assigned.\n* Completion of an undergraduate degree required, preferably in STEM, Supply Chain, or Business.\n* A minimum of 2 years of experience required, including data gathering and analysis.\n\n**Qualifications**\n------------------\n\n**Halliburton is an Equal Opportunity Employer. Employment decisions are made without regard to race, color, religion, disability, genetic information, pregnancy, citizenship, marital status, sex/gender, sexual preference/ orientation, gender identity, age, veteran status, national origin, or any other status protected by law or regulation**.\n\n**Location**\n\nGuru Hargovindji Marg, Mumbai, Monaghan, 400093, India\n\n**Job Details**\n\n**Requisition Number:** 214335\n  \n**Experience Level:** Experienced Hire\n  \n**Job Family:** Support Services\n  \n**Product Service Line:** Supply Chain Mgmt\n  \n**Full Time / Part Time:** Full-time\n\n**Additional Locations for this position:**\n\n**Compensation Information**\n  \nCompensation is competitive and commensurate with experience.",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Sr.- Supply Chain Analyst at Halliburton.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Halliburton's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Halliburton Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Sr.- Supply Chain Analyst at Halliburton — Ritik Mandal",
+        "body": "Hi Halliburton Hiring Team,\n\nI saw your recent Sr.- Supply Chain Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-01T17:51:43.440023+00:00",
+      "updatedAt": "2027-01-01T17:51:43.440023+00:00"
+    },
+    {
+      "id": "job_1798825928_2",
+      "title": "India Branch - Regulatory Reporting Market Operations Analyst",
+      "company": "JPMorganChase",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-01T17:51:43.440023+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=65a8fb187442ceba",
+      "easyApply": false,
+      "description": "**JOB DESCRIPTION**  \n  \n  \n\nJoin JPMorganChase and manage critical regulatory reporting for Markets Operations in India. You will deliver accurate reports on time, strengthen controls, and fix recurring issues for good. You will work with operations, treasury, product, technology, and change teams in a fast-paced, high-control environment.  \n  \nAs an Analyst in India Branch Markets Operations, you will prepare and submit non-financial regulatory reports and support related operations processes. You will check data quality, complete reconciliations, resolve exceptions, and keep audit-ready records. You will also improve processes through automation and support regulatory and system changes. Strong knowledge of India regulatory requirements is essential for this role.\n\n**Job responsibilities**\n\n* Prepare, review, and submit non-financial regulatory reports accurately and on time, including PDR, GPB, FTD, SFR, FSU, CRILC, IBS, RBS, Credit Information Company reporting, and Return on Connected Exposure/Intra-group Exposure.\n* Interpret regulations and policies, and document reporting methods and key judgements.\n* Run data quality checks, including variance analysis and break investigation, with upstream data owners.\n* Complete ledger and system reconciliations and close breaks on time.\n* Resolve issues affecting funding, settlements, positions, and reporting.\n* Manage daily queries, escalate risks early, and drive issues to closure.\n* Find root causes of recurring issues and put fixes in place.\n* Improve reporting and reconciliation processes through automation and stronger controls.\n* Support regulatory, product, and system changes, including impact assessment and testing.\nMaintain audit-ready evidence and follow up on remediation actions.  \n\n**Required qualifications, capabilities, and skills**\n\n* Bachelor's degree.\n* Minimum 3 years of experience in treasury markets operations or non-financial regulatory reporting.\n* Strong knowledge of India regulatory and reporting requirements, including Reserve Bank of India guidelines for treasury and markets operations — mandatory requirement.\n* Strong knowledge of treasury products, including government securities, corporate bonds, certificates of deposit, foreign exchange, interest rate swaps, forward rate agreements, repurchase agreements, and call money.\n* Experience managing reconciliations and resolving breaks end-to-end.\n* Strong controls mindset, with experience supporting audits and regulatory reviews.\n* Com",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "API"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for India Branch - Regulatory Reporting Market Operations Analyst at JPMorganChase.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to JPMorganChase's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "JPMorganChase Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "India Branch - Regulatory Reporting Market Operations Analyst at JPMorganChase — Ritik Mandal",
+        "body": "Hi JPMorganChase Hiring Team,\n\nI saw your recent India Branch - Regulatory Reporting Market Operations Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-01T17:51:43.440023+00:00",
+      "updatedAt": "2027-01-01T17:51:43.440023+00:00"
+    },
+    {
+      "id": "job_1798825925_1",
+      "title": "Sr. Business Analyst",
+      "company": "Violet Infosystems Private Limited",
+      "location": "MH, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-01T17:51:43.440023+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=729ba8da3a5619cb",
+      "easyApply": false,
+      "description": "**Open Position: Business Analyst**  \n**Location: Malad (West), Mumbai**  \n**Experience: 2 Years to 5 Years**  \n**Industry: IT Software**  \n**Qualification: Graduate**  \n**Only Mumbai Suburban-based location (Bhayandar to Dadar) candidates apply for the Position.**  \n**We are working 6 days, i.e., from Monday to Saturday**\n\n**Job Description: -**\n\nStrategic Leadership\n\n* Lead complex, high-impact projects and initiatives to enhance business processes and systems.\n* Mentor and guide junior Business Analysts to improve their performance and skill development.\n* Collaborate with senior management to define organizational goals and align project outcomes with strategic objectives.\n\nStakeholder Management\n\n* Facilitate workshops and discussions with stakeholders to gather high-level requirements and build consensus.\n* Establish and maintain strong relationships with key clients and stakeholders, ensuring alignment with their vision.\n* Act as a primary liaison between business units, technology teams, and support teams.\n\nAdvanced Analytical Responsibilities\n\n* Perform detailed analysis of business problems and propose innovative solutions.\n* Use data modeling, forecasting, and other analytical techniques to identify trends, risks, and opportunities.\n* Drive the adoption of business intelligence tools and dashboards to improve decision-making processes.\n\nProcess Improvement\n\n* Design and implement advanced workflow systems to streamline operations.\n* Evaluate current processes and recommend improvements for efficiency and scalability.\n* Develop and implement KPIs to monitor process performance and project success.\n\nDocumentation and Communication\n\n* Create and review comprehensive documents including BRD, FRD, use cases, test plans, and workflows.\n* Present complex information to non-technical audiences effectively.\n* Ensure documentation and reports adhere to company standards and best practices.\n\nProject Management Support\n\n* Support project managers by contributing to project planning, risk assessment, and issue resolution.\n* Monitor project progress, identify potential bottlenecks, and recommend corrective actions.\n\nQuality Assurance\n\n* Lead the end-to-end testing process, including defining test scenarios, overseeing user acceptance testing (UAT), and ensuring product quality.\n* Validate deliverables against business requirements and ensure client satisfaction post-implementation.\n\nMandatory Skills:\n\n* Strong leadership and team management abilities.\n* Exper",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Agile",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for Sr. Business Analyst at Violet Infosystems Private Limited.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Violet Infosystems Private Limited's requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Violet Infosystems Private Limited Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Sr. Business Analyst at Violet Infosystems Private Limited — Ritik Mandal",
+        "body": "Hi Violet Infosystems Private Limited Hiring Team,\n\nI saw your recent Sr. Business Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-01T17:51:43.440023+00:00",
+      "updatedAt": "2027-01-01T17:51:43.440023+00:00"
+    },
+    {
+      "id": "job_1798825924_0",
+      "title": "Business Analyst -",
+      "company": "EXL Service",
+      "location": "HR, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-01T17:51:43.440023+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=7fc3341a773f15da",
+      "easyApply": false,
+      "description": "* Job Description: Master's degree in economics, mathematics, computer science/engineering, operations research or related analytics areas; candidates with BA/BS degrees in the same fields from the top tier academic institutions are also welcome to apply\n* Outstanding written and verbal communication skills\n* Some recent experience in insurance domain/ data is must -Property & Casualty insurance is good to have\n* 5+ years experience in handling data products, data strategy type projects\n* Is able to understand cross cultural differences and can work with clients across the globe\n* Can perform data analysis and business analyst responsibilities\n* Technical = SQL, Python, Data Analysis, Database tools, Data Exploration, Data Visualisation, Insight Generation\n\n  \n\n* Responsibilities: Master's degree in economics, mathematics, computer science/engineering, operations research or related analytics areas; candidates with BA/BS degrees in the same fields from the top tier academic institutions are also welcome to apply\n* Outstanding written and verbal communication skills\n* Some recent experience in insurance domain/ data is must -Property & Casualty insurance is good to have\n* 5+ years experience in handling data products, data strategy type projects\n* Is able to understand cross cultural differences and can work with clients across the globe\n* Can perform data analysis and business analyst responsibilities\n* Technical = SQL, Python, Data Analysis, Database tools, Data Exploration, Data Visualisation, Insight Generation\n\n  \n\n* Qualifications: Strong work ethic and desire to produce quality results\n* Takes initiative & is a self-starter\n* Consistently and proactively communicates (verbally/written) to stakeholders (progress/roadblocks/etc.)\n* Superior analytical and problem-solving skills\n* Excellent planning, organizational and time management skills\n* Strong competency in MS applications including Word, Excel, PowerPoint, Outlook and other business analysis specific tools and techniques.",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 69,
+        "alignedSkills": [
+          "Business Analysis",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, SQL, tailored for Business Analyst - at EXL Service.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to EXL Service's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "EXL Service Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Business Analyst - at EXL Service — Ritik Mandal",
+        "body": "Hi EXL Service Hiring Team,\n\nI saw your recent Business Analyst - opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-01T17:51:43.440023+00:00",
+      "updatedAt": "2027-01-01T17:51:43.440023+00:00"
+    },
     {
       "id": "job_1798794420_5",
       "title": "SAP PLM Functional Associate Consultant",
