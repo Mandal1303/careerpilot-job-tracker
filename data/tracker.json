@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2027-01-01T23:04:45.775687+00:00"
+      "lastRunAt": "2027-01-02T04:19:08.283705+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,205 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798863564_4",
+      "title": "Workday HCM - Senior Associate",
+      "company": "PwC Acceleration Center India",
+      "location": "Bengaluru East, Karnataka, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-02T04:19:08.283705+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4411771916",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Workday HCM - Senior Associate at PwC Acceleration Center India.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to PwC Acceleration Center India's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "PwC Acceleration Center India Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Workday HCM - Senior Associate at PwC Acceleration Center India — Ritik Mandal",
+        "body": "Hi PwC Acceleration Center India Hiring Team,\n\nI saw your recent Workday HCM - Senior Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-02T04:19:08.283705+00:00",
+      "updatedAt": "2027-01-02T04:19:08.283705+00:00"
+    },
+    {
+      "id": "job_1798863563_3",
+      "title": "Implementation Specialist, Forms",
+      "company": "Weave",
+      "location": "India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-02T04:19:08.283705+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4507875754",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Implementation Specialist, Forms at Weave.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Weave's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Weave Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Implementation Specialist, Forms at Weave — Ritik Mandal",
+        "body": "Hi Weave Hiring Team,\n\nI saw your recent Implementation Specialist, Forms opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-02T04:19:08.283705+00:00",
+      "updatedAt": "2027-01-02T04:19:08.283705+00:00"
+    },
+    {
+      "id": "job_1798863562_2",
+      "title": "Associate Project Consultant – Delivery & Functional (AI-Enabled)",
+      "company": "WEQ Technologies",
+      "location": "Mumbai, Maharashtra, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-02T04:19:08.283705+00:00",
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4507884523",
+      "easyApply": false,
+      "description": "nan",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Associate Project Consultant – Delivery & Functional (AI-Enabled) at WEQ Technologies.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to WEQ Technologies's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "WEQ Technologies Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Associate Project Consultant – Delivery & Functional (AI-Enabled) at WEQ Technologies — Ritik Mandal",
+        "body": "Hi WEQ Technologies Hiring Team,\n\nI saw your recent Associate Project Consultant – Delivery & Functional (AI-Enabled) opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-02T04:19:08.283705+00:00",
+      "updatedAt": "2027-01-02T04:19:08.283705+00:00"
+    },
+    {
+      "id": "job_1798863558_1",
+      "title": "Strategy & Business Intelligence - Associate/Senior Associate",
+      "company": "JPMorganChase",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-02T04:19:08.283705+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=e7e32ce2b632e97c",
+      "easyApply": false,
+      "description": "**JOB DESCRIPTION**  \n  \n  \n\nAre you looking for an exciting opportunity to join a dynamic and growing team in a fast paced and challenging area? This is a unique opportunity for you to work in our team to partner with the Business to provide a comprehensive view.\n\nAs an Associate/ Senior Associate on the Global Banking Intelligence & Growth Strategy team, you will play a critical role in advancing revenue growth across the Commercial & Investment Bank. This team operates in a fast-paced, insight-driven environment, combining internal data, external market intelligence, and advanced analytical techniques—including AI and large language models—to identify high-impact opportunities across M&A, capital markets, FX, payments, and corporate banking. You will partner directly with senior business leaders to shape strategic priorities and enable more targeted, data-driven revenue growth strategies.\n\n**Job Responsibilities**\n\n* Identify actionable global banking opportunities such as sell-side M&A, take-private situations, and IPO candidates by integrating internal client indicators with external deal activity, valuation signals, and sector dynamics\n* Develop market and product insights by analyzing proprietary payment flows, public filings, and external data sources to uncover FX hedging, capital markets, and broader corporate finance opportunities\n* Create market sizing, total addressable market (TAM), wallet, and share-of-wallet models to guide banker focus and inform strategic prioritization\n* Monitor market, sector, and capital markets developments to generate timely insights that influence client engagement and product strategy\n* Design and enhance banker coverage models, prioritization frameworks, and territory strategies to optimize resource deployment and improve revenue productivity\n* Design and build analytical workflows, dashboards, and opportunity assessments that support banker decision-making at scale\n* Drive complex analytical and strategic problem-solving efforts and translate outputs into concise, actionable recommendations for executive audiences\n* Partner with leaders across Investment Banking, Corporate Banking, Payments, and Markets to ensure insights directly inform strategic agendas and client engagement\n* Lead initiatives from ideation through execution ensuring analytical rigor, clarity of outcomes, and alignment with business objectives\n\n**Required Qualifications, Capabilities, and Skills**\n\n* 5+ years of experience with a leading manage",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "API"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Strategy & Business Intelligence - Associate/Senior Associate at JPMorganChase.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to JPMorganChase's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "JPMorganChase Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Strategy & Business Intelligence - Associate/Senior Associate at JPMorganChase — Ritik Mandal",
+        "body": "Hi JPMorganChase Hiring Team,\n\nI saw your recent Strategy & Business Intelligence - Associate/Senior Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-02T04:19:08.283705+00:00",
+      "updatedAt": "2027-01-02T04:19:08.283705+00:00"
+    },
+    {
+      "id": "job_1798863556_0",
+      "title": "Sr Principal Business Analyst Consultant-Enterprise Apps",
+      "company": "Birlasoft",
+      "location": "KA, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-02T04:19:08.283705+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=4bf91d9f42688d66",
+      "easyApply": false,
+      "description": "Country/Region: IN\n\nRequisition ID: 42227\n\nWork Model:\n\nPosition Type:\n\nSalary Range:\n\nLocation: INDIA - BENGALURU - HP\n\n**Title:** **Sr Principal Business Analyst Consultant-Enterprise Apps**\n=======================================================================\n\nDescription:\n\n**Area(s) of responsibility**\n-----------------------------\n\n**Business Analyst :**\n\nWe are looking for a proactive, business-oriented Business Analyst with strong functional understanding of Contact Center and Customer Service operations, capable of identifying operational challenges and driving measurable improvements through process optimization, automation, and technology interventions.\n\n**Key Responsibilities & Required Skills:**\n\n* **Customer Service Domain Expertise:** Strong functional understanding of Contact Center and Customer Service operations, including case management, omnichannel support, agent workflows, escalations, SLAs, and customer experience management.\n\n* **Business Analysis & Discovery:** Ability to independently engage stakeholders, understand the existing operational and technology landscape, conduct deep-dive assessments, and uncover business challenges, inefficiencies, and improvement opportunities.\n\n* **Process Optimization:** Identify opportunities to streamline customer service processes, eliminate manual activities, improve agent productivity, reduce operational costs, and enhance customer experience.\n\n* **Operational KPIs & Performance Improvement:** Good understanding of Contact Center metrics such as AHT, FCR, CSAT, SLA adherence, case resolution time, agent utilization, and cost per interaction, with the ability to identify improvement levers.\n\n* **Solution Identification & Recommendations:** Translate business problems into actionable improvement initiatives, including process redesign, workflow automation, self-service capabilities, knowledge management, and technology-enabled solutions.\n\n* **Proactive & Consultative Mindset:** Demonstrate strong curiosity, analytical thinking, and ownership to proactively investigate underlying issues, challenge existing processes, identify root causes, and recommend practical solutions.\n\n* **Stakeholder Management & Communication:** Excellent verbal and written communication skills, with the ability to engage business stakeholders, conduct discovery workshops, articulate findings, document requirements, and present recommendations effectively.\n\n* **Business Requirements & Solution Collaboration:** Experience ",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "Business Analysis"
+        ],
+        "missingKeywords": [
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, tailored for Sr Principal Business Analyst Consultant-Enterprise Apps at Birlasoft.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Birlasoft's requirements.",
+          "Highlighted hands-on delivery in Business Analysis through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "tanushree.mahanty@birlasoft.com",
+        "hiringManagerName": "Birlasoft Hiring Team",
+        "hiringManagerTitle": "Birlasoft Recruiting",
+        "emailSource": "Public company site (https://birlasoft.com/contact)",
+        "subject": "Sr Principal Business Analyst Consultant-Enterprise Apps at Birlasoft — Ritik Mandal",
+        "body": "Hi Birlasoft Hiring Team,\n\nI saw your recent Sr Principal Business Analyst Consultant-Enterprise Apps opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-02T04:19:08.283705+00:00",
+      "updatedAt": "2027-01-02T04:19:08.283705+00:00"
+    },
     {
       "id": "job_1798844752_6",
       "title": "Manager - Operations",
