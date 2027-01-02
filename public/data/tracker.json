@@ -14,7 +14,7 @@
       "dailyTime": "Every 1h (24/7)",
       "timezone": "Asia/Kolkata",
       "stopOnOffer": true,
-      "lastRunAt": "2027-01-02T04:19:08.283705+00:00"
+      "lastRunAt": "2027-01-02T11:53:08.606118+00:00"
     }
   },
   "resume": {
@@ -70,6 +70,209 @@
     ]
   },
   "jobs": [
+    {
+      "id": "job_1798890801_4",
+      "title": "Events Manager",
+      "company": "Marriott International",
+      "location": "GJ, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-02T11:53:08.606118+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=1f1979f53190072e",
+      "easyApply": false,
+      "description": "**Additional Information**  \n**Job Number**27000048  \n**Job Category**Event Management  \n**Location**Dumas Road Magdalla Circle, Surat Gujar 395007, India  \n**Schedule**Full Time  \n**Located Remotely?**N  \n**Position Type** Management  \n\n**JOB SUMMARY**\n\nResponsible for preparing all event documentation and coordinates with Sales, property departments and customer to ensure consistent, high level service throughout pre-event, event and post-event phases of property events. This position primarily handles events of average complexity. Ensures their property events have a seamless turnover from sales to service back to sales. Recognizes opportunities to maximize revenue opportunities by up-selling and offering enhancements to create outstanding events.\n\n**CANDIDATE PROFILE**\n\n**Education and Experience**\n\n* High school diploma or GED; experienced (1 – 2 years of experience) in the event management or related professional area.\n\nOR\n\n* 2-year degree from an accredited university in Hotel and Restaurant Management, Hospitality, Business Administration, or related major; at least 1 year experience in the event management or related professional area required.\n\n**CORE WORK ACTIVITIES**\n\n**Managing Event Logistics and Operations**\n\n* Ensures that events progress seamlessly by following established procedures, collaborating with other employees, and ensuring accuracy.\n\n* Greets customer during the event phase and hands-off to the Event Operations team for the execution of details.\n\n* Adheres to all standards, policies, and procedures.\n\n* Ensures billing accuracy and conducts bill reviews with the clients prior to processing the final bill.\n\n* Manages group room blocks and meeting space for average to large-sized assigned groups.\n\n* Identifies operational challenges associated with his/her group and determines how to best work with the property staff and customer to solve these challenges\\ and/or develop alternative solutions.\n\n* Uses his/her judgment to integrate current trends in event management and event design.\n\n* Acts as liaison between field salesperson and customer throughout the event process (pre-event, event, post-event).\n\n* Participates in customer site inspections and assists with the sales process as necessary.\n\n* Performs other duties as assigned to meet business needs.\n\n* Solicits feedback from the property departments to identify areas for improvement to enhance the Event Planner’s experience.\n\n**Ensuring and Providing Exceptional Customer Service**",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 54,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [
+          "UAT",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Events Manager at Marriott International.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Marriott International's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Marriott International Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Events Manager at Marriott International — Ritik Mandal",
+        "body": "Hi Marriott International Hiring Team,\n\nI saw your recent Events Manager opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-02T11:53:08.606118+00:00",
+      "updatedAt": "2027-01-02T11:53:08.606118+00:00"
+    },
+    {
+      "id": "job_1798890797_3",
+      "title": "Network Engineer",
+      "company": "WeAddo",
+      "location": "AS, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-02T11:53:08.606118+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=f3eac4aa624737dc",
+      "easyApply": false,
+      "description": "**Role Description** We are looking for a technically competent and service-oriented IT Professional to support IT infrastructure, network administration, endpoint security, and day-to-day IT operations at designated client offices.\n\nThe ideal candidate should have a sound understanding of networking fundamentals, practical experience in IT/ITES projects, and the ability to troubleshoot technical issues while maintaining secure, reliable, and efficient IT infrastructure\n\nKey Responsibilities\n\n1. Network Administration & Infrastructure\n\nSupport the design, implementation, configuration, and maintenance of secure and segmented network infrastructure.\n\nConfigure, monitor, and troubleshoot routers, switches, firewalls, and related network devices (e.g. Zyxel, Cisco)\n\nManage and support LAN/WAN connectivity, VLANs, VPNs, and network segmentation.\n\nTroubleshoot network connectivity issues and help maintain network availability.\n\n2. IT Support & Troubleshooting\n\nProvide frontline technical support for end-user devices, network connectivity, and endpoint security issues.\n\nDiagnose and resolve IT incidents and service requests within the assigned scope.\n\nEscalate complex or unresolved technical issues to the appropriate authority.\n\nMaintain records of reported issues, actions taken, and resolutions.\n\n3. Server & IT Infrastructure Management\n\nAssist in managing server infrastructure and routine IT infrastructure operations.\n\nSupport system patching, asset tracking, access control, and operational maintenance.\n\nMaintain IT asset inventories and update relevant infrastructure records.\n\nFollow approved procedures for system maintenance and configuration changes.\n\n4. Information Security & Access Control\n\nSupport endpoint security and implementation of approved security practices.\n\nFollow access control policies, patch management processes, and IT security guidelines.\n\nProtect confidential information and prevent unauthorised access, disclosure, or transfer of data.\n\nReport security incidents, suspicious activities, and potential vulnerabilities through the prescribed channels.\n\n5. Network Monitoring & Documentation\n\nUse network monitoring tools to identify connectivity issues and infrastructure anomalies.\n\nMaintain technical documentation, asset registers, configuration records, and support logs.\n\nAssist in maintaining operational hygiene and continuity of IT services.\n\n6. Client Coordination & Compliance\n\nCoordinate with designated client officials and team members fo",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "Business Analysis",
+          "BRDs/FRDs",
+          "Requirement Gathering",
+          "SQL"
+        ],
+        "missingKeywords": [],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in Business Analysis, BRDs/FRDs, Requirement Gathering, SQL, tailored for Network Engineer at WeAddo.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to WeAddo's requirements.",
+          "Highlighted hands-on delivery in Business Analysis, BRDs/FRDs, Requirement Gathering through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "ankita.gauri@weaddo.com",
+        "hiringManagerName": "WeAddo Hiring Team",
+        "hiringManagerTitle": "WeAddo Recruiting",
+        "emailSource": "Found in job description",
+        "subject": "Network Engineer at WeAddo — Ritik Mandal",
+        "body": "Hi WeAddo Hiring Team,\n\nI saw your recent Network Engineer opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (Business Analysis, BRDs/FRDs, Requirement Gathering), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-02T11:53:08.606118+00:00",
+      "updatedAt": "2027-01-02T11:53:08.606118+00:00"
+    },
+    {
+      "id": "job_1798890797_2",
+      "title": "Field Operations Associate",
+      "company": "HARTEK Group",
+      "location": "PB, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-02T11:53:08.606118+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=faa52e5ce8435597",
+      "easyApply": false,
+      "description": "**Roles & Responsibilities**\n\n· **On-Ground Project Execution:** Plan, coordinate, and execute grassroots community development initiatives, health camps, and awareness drives.\n\n· **Community Mobilization & Outreach:** Engage directly with local communities, conduct field visits, and build trust to drive program participation.\n\n· **Stakeholder Coordination:** Liaise with NGOs, local Panchayats, government officials, and implementation partners for smooth field operations.\n\n· **Monitoring & Documentation:** Track field activities, maintain beneficiary records, and prepare regular progress and impact reports.\n\n**Qualifications & Requirements**\n\n· **Education:** BA/BCom/BSc Graduates in Economics, Social Work, Political Science, or any other related fields (master's is preferred).\n\n· **Experience:** Up to 2 years in field operations.\n\n· **Language Skills:** Proficient in spoken Punjabi (with working knowledge of English and Hindi).\n\n**Date of Joining:** Immediate\n\n**Last Date to Apply:** 29/01/2027\n\nPay: ₹20,000.00 - ₹25,000.00 per month\n\nWork Location: In person",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 63,
+        "alignedSkills": [
+          "ATS"
+        ],
+        "missingKeywords": [
+          "UAT"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in ATS, tailored for Field Operations Associate at HARTEK Group.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to HARTEK Group's requirements.",
+          "Highlighted hands-on delivery in ATS through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "HARTEK Group Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Field Operations Associate at HARTEK Group — Ritik Mandal",
+        "body": "Hi HARTEK Group Hiring Team,\n\nI saw your recent Field Operations Associate opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (ATS), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-02T11:53:08.606118+00:00",
+      "updatedAt": "2027-01-02T11:53:08.606118+00:00"
+    },
+    {
+      "id": "job_1798890792_1",
+      "title": "Lead Data Analyst",
+      "company": "S&P Global",
+      "location": "TS, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-02T11:53:08.606118+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=f3768540247ddc38",
+      "easyApply": false,
+      "description": "**About the Role:**\n===================\n\n**Grade Level (for internal use):**\n\n08\n\n**About the Role**\n\nAs a member of the Content Customer Success team at S&P Global, you will provide timely and effective support to clients on data collection and curation methodologies, contributing directly to client satisfaction and our Net Promoter Score (NPS). Working at the intersection of client support, data operations, and product knowledge, you will help consolidate customer query processes into a unified framework while building deep expertise in Fundamentals data. This role is an excellent opportunity to develop your client engagement skills, gain exposure to automation and emerging technologies, and deliver tangible impact on the client experience.\n\n  \n  \n\n**The Team**\n\nThe Content Customer Success team at S&P Global is dedicated to delivering timely, accurate, and effective support to clients, with a shared commitment to data quality and continuous improvement in client satisfaction. The team works closely with Client Support, Data Management and Operations, and Product Management to address customer inquiries and drive outstanding service outcomes. As an integrated member of this team, you will contribute to a collaborative environment that values data-driven thinking, process excellence, and a client-first culture.\n\n  \n  \n\n**Responsibilities and Impact**\n\n* Maintain and monitor KPIs for client query management — ensuring turnaround times (TAT) are consistently met and quality responses are delivered, with a client-first approach to every interaction.\n* Build and apply working knowledge of Fundamentals data products, features, and updates to effectively resolve client inquiries and contribute to outstanding service delivery.\n* Collaborate with Operations, Data Management, and cross-functional teams to investigate and resolve complex data queries, reducing wait times and minimizing hand-offs.\n* Support the integration of LEAN principles and automation into daily workflows, contributing to process improvement initiatives that optimize capacity and enhance operational efficiency.\n* Participate in data extraction and trend analysis activities, applying analytical skills to surface patterns and support data-driven decision-making.\n* Mentor and onboard new team members on datasets and processes, contributing to team capability development and a culture of knowledge sharing.\n\n**What We're Looking For**\n\n**Basic Required Qualifications**\n\n* An S&P Global employee at t",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 57,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "API",
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Lead Data Analyst at S&P Global.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to S&P Global's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "reportfraud@spglobal.com",
+        "hiringManagerName": "S&P Global Hiring Team",
+        "hiringManagerTitle": "S&P Global Recruiting",
+        "emailSource": "Found in job description",
+        "subject": "Lead Data Analyst at S&P Global — Ritik Mandal",
+        "body": "Hi S&P Global Hiring Team,\n\nI saw your recent Lead Data Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-02T11:53:08.606118+00:00",
+      "updatedAt": "2027-01-02T11:53:08.606118+00:00"
+    },
+    {
+      "id": "job_1798890792_0",
+      "title": "Data Analyst",
+      "company": "Epicbliss Solutions",
+      "location": "Remote, India",
+      "postedAgo": "Last 24h",
+      "postedAt": "2027-01-02T11:53:08.606118+00:00",
+      "linkedinUrl": "https://in.indeed.com/viewjob?jk=9a468e796643843c",
+      "easyApply": false,
+      "description": "We are looking for a **Data Analyst** with 4 to 5+ years of experience.\n\n**JD:**\n\n* Experience: 5+ Years\n* Role: Data Analyst\n\nCandidates must have strong hands-on experience in **SQL, Excel, Power BI, and Snowflake development**, with the ability to create database tables and build data models.\n\n**Key Requirements:**\n\n* Strong SQL skills, including complex queries, joins, and data extraction.\n* Hands-on experience with Snowflake development.\n* Experience creating and managing dbt models and tables.\n* Strong understanding of data modelling and database concepts.\n* Experience in data cleaning, validation, transformation, and analysis.\n* Hands-on experience creating dashboards and reports using Power BI.\n* Strong Excel skills, including Pivot Tables and VLOOKUP.\n* Ability to identify trends, patterns, and business insights.\n* Experience working with stakeholders to understand business requirements.\n* Good analytical, problem-solving, and communication skills.\n\nIf interested, please share your updated CV, contact details, and expected monthly salary in INR.\n\nPay: ₹50,000.00 - ₹55,000.00 per month\n\nWork Location: Remote",
+      "status": "pending_approval",
+      "alignment": {
+        "matchScore": 60,
+        "alignedSkills": [
+          "SQL"
+        ],
+        "missingKeywords": [
+          "Power BI",
+          "Excel"
+        ],
+        "tailoredSummary": "Business Analyst & SaaS Implementation specialist with 3+ years of experience in SQL, tailored for Data Analyst at Epicbliss Solutions.",
+        "tailoredBullets": [
+          "Aligned enterprise SaaS implementation track record (Flipkart, Deloitte, Pearson) to Epicbliss Solutions's requirements.",
+          "Highlighted hands-on delivery in SQL through UAT and go-live."
+        ],
+        "approvalStatus": "pending"
+      },
+      "coldEmail": {
+        "to": "",
+        "hiringManagerName": "Hiring Team",
+        "hiringManagerTitle": "Epicbliss Solutions Recruiting",
+        "emailSource": "No public email found — apply via LinkedIn/Careers portal",
+        "subject": "Data Analyst at Epicbliss Solutions — Ritik Mandal",
+        "body": "Hi Epicbliss Solutions Hiring Team,\n\nI saw your recent Data Analyst opening and wanted to reach out directly. With 3+ years of experience as a Business Analyst & Implementation Associate delivering enterprise SaaS rollouts for Flipkart, Deloitte, and Pearson (SQL), I'd love to connect.\n\nBest regards,\nRitik Mandal\nmandalritik3421@gmail.com",
+        "approvalStatus": "pending"
+      },
+      "notes": "Auto-discovered via open-source 24h cloud runner.",
+      "createdAt": "2027-01-02T11:53:08.606118+00:00",
+      "updatedAt": "2027-01-02T11:53:08.606118+00:00"
+    },
     {
       "id": "job_1798863564_4",
       "title": "Workday HCM - Senior Associate",
